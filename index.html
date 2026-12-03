@@ -225,7 +225,7 @@ body.sec .bar{display:none}
 .btn{cursor:pointer;background:none;color:inherit;font-family:inherit}
 .toast{font-size:14px;color:var(--mut);min-height:20px}
 footer.band{border-top:1px solid var(--line);margin-top:40px;font-size:14px;color:var(--mut)}
-footer p{max-width:80ch}
+footer p{max-width:80ch;margin:6px 0}footer .frow{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;max-width:none;margin-bottom:10px}footer .frow b{color:var(--ink)}
 @media(max-width:700px){.trip{grid-template-columns:4.4em minmax(0,1fr)}.act{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center}.price{text-align:left}.cal div{min-height:64px;padding:3px}.cal button{font-size:0;height:8px;padding:0;border-left:0;background:var(--red)}.cal div.hd{cursor:pointer}#cdet{scroll-margin-top:72px}.cal div.hd.sel{outline:2px solid var(--red);outline-offset:-2px}.dep{grid-template-columns:minmax(0,6em) minmax(0,1fr)}.dep .act2{grid-column:2}}
 @media(max-width:600px){.tabs button{padding:8px 10px}.hero img.logo{top:auto;bottom:12px;right:16px;width:64px}.credit{left:16px;right:auto;max-width:calc(100% - 104px)}.statsband .stats{gap:14px;flex-wrap:nowrap;justify-content:space-between}.statsband .stat b{font-size:28px}.statsband .stat span{font-size:13px;line-height:1.25;display:block}}
 .brand{position:absolute;z-index:2;top:clamp(16px,3vw,36px);right:max(3vw,16px);display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -300,9 +300,9 @@ footer p{max-width:80ch}
 </div></section>
 
 <section class="boardband" aria-labelledby="bh"><div class="wrap">
- <div class="boardhead"><h2 id="bh"></h2><span id="stand"></span></div>
+ <div class="boardhead"><h2 id="bh"></h2><a href="#liste" class="btn p" data-i="all_trips2"></a></div>
  <div id="board"></div>
- <p style="margin:16px 0 0;display:flex;gap:10px;flex-wrap:wrap"><a href="#liste" class="btn p" data-i="all_trips2"></a><button type="button" class="btn p" id="ball"></button></p>
+ <p style="margin:16px 0 0"><button type="button" class="btn p" id="ball"></button></p>
 </div></section>
 
 <nav class="bar" aria-label="Filter"><div class="wrap">
@@ -324,9 +324,9 @@ footer p{max-width:80ch}
 <main class="band" style="padding-top:8px"><div class="wrap" id="view"></div></main>
 
 <footer class="band"><div class="wrap">
+ <p class="frow"><img src="img/logo-160.png" width="56" height="56" alt="" style="flex:none"><b id="stand"></b><span data-i="f3"></span></p>
  <p><b data-i="f1b"></b> <span data-i="f1"></span></p>
- <p style="display:flex;gap:14px;align-items:center"><img src="img/logo-160.png" width="56" height="56" alt="" style="flex:none"><span data-i="f2"></span></p>
- <p><span data-i="f3"></span> <a href="impressum.html" data-i="imp"></a></p>
+ <p><span data-i="f2"></span> <a href="impressum.html" data-i="imp"></a></p>
 </div></footer>
 
 <div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-labelledby="ovdom">
