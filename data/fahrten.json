@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-22",
+ "stand": "2026-12-03",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -1079,29 +1079,31 @@
    "o": "rhb",
    "t": "Engadiner Dampffahrt nach Scuol",
    "d": [
-    "2027-01-02"
+    "2027-01-02",
+    "2027-02-13",
+    "2027-10-30"
    ],
    "r": "Samedan–Scuol-Tarasp",
    "tr": "Dampf",
    "th": [
     "Familie"
    ],
-   "x": "Winterfahrt dem Inn entlang; 1. Klasse im Belle-Époque-Coupé ab CHF 20 Aufpreis.",
+   "x": "Fahrt dem Inn entlang durchs Engadin; 1. Klasse im Belle-Époque-Coupé ab CHF 22 Aufpreis.",
    "b": "https://www.rhb.ch/en/nostalgic-trips/steam-trainride-scuol/",
    "s": "v",
    "id": "rhb-engadiner-dampffahrt-nach-scuol",
    "i18n": {
     "fr": {
      "t": "Train à vapeur de l’Engadine à Scuol",
-     "x": "Voyage hivernal le long de l’Inn ; 1re classe dans le coupé Belle Époque dès CHF 20 de supplément."
+     "x": "Voyage le long de l’Inn à travers l’Engadine ; 1re classe dans le coupé Belle Époque dès CHF 22 de supplément."
     },
     "it": {
      "t": "Corsa a vapore engadinese a Scuol",
-     "x": "Viaggio invernale lungo l’Inn; 1a classe nel compartimento Belle Époque da CHF 20 di supplemento."
+     "x": "Viaggio lungo l’Inn attraverso l’Engadina; 1a classe nel compartimento Belle Époque da CHF 22 di supplemento."
     },
     "en": {
      "t": "Engadine steam trip to Scuol",
-     "x": "Winter journey along the Inn; 1st class in the Belle Époque coupé from CHF 20 extra."
+     "x": "Journey along the Inn through the Engadine; 1st class in the Belle Époque coupé from CHF 22 extra."
     }
    }
   },
@@ -1374,7 +1376,7 @@
     "Bergstrecke"
    ],
    "x": "18 km Zahnradstrecke vorbei am Rhonegletscher. Halbtax und GA geben Ermässigung.",
-   "b": "https://www.dfb.ch",
+   "b": "https://www.dfb.ch/de/pages/fahrten-und-sonderangebote-buchen",
    "s": "v",
    "id": "dfb-dampfbahn-furka-bergstrecke-saison-2027",
    "i18n": {
@@ -2336,6 +2338,254 @@
      "r": "St. Moritz–Poschiavo, returning to Pontresina",
      "x": "Historic summer train over the Bernina Pass on ten days in high season, every Wednesday and Thursday; partly with the Bernina railcars ABe 4/4 I 30 and 34, the «Kessler twins». Ordinary tickets are valid.",
      "pr": "Ordinary ticket"
+    }
+   }
+  },
+  {
+   "id": "dvzo-dampfzuege-bauma-hinwil-2027",
+   "o": "dvzo",
+   "t": "Dampfzüge Bauma–Hinwil 2027",
+   "d": [
+    "2027-05-02",
+    "2027-05-16",
+    "2027-06-06",
+    "2027-06-20",
+    "2027-07-04",
+    "2027-07-18",
+    "2027-09-05",
+    "2027-09-12",
+    "2027-09-19",
+    "2027-09-26",
+    "2027-10-03",
+    "2027-10-10",
+    "2027-10-17",
+    "2027-10-24",
+    "2027-10-31"
+   ],
+   "h": "09.30",
+   "r": "Bauma–Bäretswil–Hinwil",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Museumsdampfzüge im Zürcher Oberland, von Mai bis Juli am 1. und 3. Sonntag, im September und Oktober jeden Sonntag; sechs Abfahrten pro Richtung, einzelne Kurse mit Buffetwagen. Billette in Bauma und auf dem Perron in Hinwil, keine Anmeldung nötig.",
+   "pr": "einfach CHF 20, retour CHF 40, Kinder bis 16 gratis",
+   "b": "https://dvzo.ch/dampfzuege/",
+   "s": "v",
+   "st": "zug",
+   "i18n": {
+    "fr": {
+     "t": "Trains à vapeur Bauma–Hinwil 2027",
+     "x": "Trains à vapeur historiques dans l’Oberland zurichois, de mai à juillet les 1er et 3e dimanches, en septembre et octobre chaque dimanche ; six départs par sens, certains avec voiture-buffet. Billets à Bauma et sur le quai à Hinwil, sans inscription.",
+     "pr": "aller simple CHF 20, aller-retour CHF 40, enfants jusqu’à 16 ans gratuits"
+    },
+    "it": {
+     "t": "Treni a vapore Bauma–Hinwil 2027",
+     "x": "Treni storici a vapore nell’Oberland zurighese, da maggio a luglio la 1a e la 3a domenica, in settembre e ottobre ogni domenica; sei partenze per direzione, alcune con carrozza buffet. Biglietti a Bauma e sul marciapiede a Hinwil, senza iscrizione.",
+     "pr": "corsa semplice CHF 20, andata e ritorno CHF 40, bambini fino a 16 anni gratis"
+    },
+    "en": {
+     "t": "Steam trains Bauma–Hinwil 2027",
+     "x": "Heritage steam trains in the Zurich Oberland, on the 1st and 3rd Sunday from May to July and every Sunday in September and October; six departures each way, some with a buffet car. Tickets at Bauma and on the platform at Hinwil, no booking needed.",
+     "pr": "single CHF 20, return CHF 40, children up to 16 free"
+    }
+   }
+  },
+  {
+   "id": "dvzo-samichlaus-express-2027",
+   "o": "dvzo",
+   "t": "Samichlaus-Express 2027",
+   "d": [
+    "2027-11-27",
+    "2027-11-28"
+   ],
+   "r": "Bauma–Bäretswil und zurück",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Rund anderthalbstündige Kinderfahrt ab der Bahnhofhalle Bauma mit Besuch des Samichlaus; mehrere Abfahrten pro Tag. Familienbillette mit Geschenksäckli über Ticketino.",
+   "pr": "Familienbillett ab CHF 59",
+   "b": "https://www.ticketino.com/de/OrganizerShopEmbed/2677605/eventgroup/Samichlaus-Express/4170",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Samichlaus-Express 2027",
+     "r": "Bauma–Bäretswil aller-retour",
+     "x": "Course d’environ une heure et demie pour les enfants depuis la halle de la gare de Bauma, avec visite de saint Nicolas ; plusieurs départs par jour. Billets familiaux avec sac-cadeau via Ticketino.",
+     "pr": "billet familial dès CHF 59"
+    },
+    "it": {
+     "t": "Samichlaus-Express 2027",
+     "r": "Bauma–Bäretswil andata e ritorno",
+     "x": "Corsa di circa un’ora e mezza per bambini dalla sala della stazione di Bauma, con visita di San Nicolao; più partenze al giorno. Biglietti famiglia con sacchetto regalo tramite Ticketino.",
+     "pr": "biglietto famiglia da CHF 59"
+    },
+    "en": {
+     "t": "Samichlaus Express 2027",
+     "r": "Bauma–Bäretswil and back",
+     "x": "Children’s trip of about an hour and a half from the Bauma station hall, with a visit from St Nicholas; several departures a day. Family tickets with gift bag via Ticketino.",
+     "pr": "family ticket from CHF 59"
+    }
+   }
+  },
+  {
+   "id": "zmb-oeffentliche-dampffahrten-2027",
+   "o": "zmb",
+   "t": "Öffentliche Dampffahrten im Sihltal 2027",
+   "d": [
+    "2027-04-25",
+    "2027-05-30",
+    "2027-06-27",
+    "2027-07-25",
+    "2027-08-29",
+    "2027-09-26",
+    "2027-10-31"
+   ],
+   "h": "11.10",
+   "r": "Sihlwald–Zürich Wiedikon–Sihlbrugg–Sihlwald",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "An einem Sonntag pro Monat fährt der Dampfzug «Schnaaggi-Schaaggi» zweimal von Sihlwald nach Zürich Wiedikon und über Sihlbrugg zurück. Billette im Zug und an SBB/ZVV-Automaten; GA und Halbtax gelten nicht.",
+   "pr": "einfach CHF 20, retour CHF 40, Kinder 6–16 CHF 10/20",
+   "b": "https://www.museumsbahn.ch/fahrten/oeffentliche-fahrten/",
+   "s": "v",
+   "st": "zug",
+   "i18n": {
+    "fr": {
+     "t": "Courses à vapeur publiques dans la vallée de la Sihl 2027",
+     "r": "Sihlwald–Zurich Wiedikon–Sihlbrugg–Sihlwald",
+     "x": "Un dimanche par mois, le train à vapeur «Schnaaggi-Schaaggi» circule deux fois de Sihlwald à Zurich Wiedikon et revient par Sihlbrugg. Billets dans le train et aux automates CFF/ZVV ; AG et demi-tarif non valables.",
+     "pr": "aller simple CHF 20, aller-retour CHF 40, enfants 6–16 ans CHF 10/20"
+    },
+    "it": {
+     "t": "Corse a vapore pubbliche nella valle della Sihl 2027",
+     "r": "Sihlwald–Zurigo Wiedikon–Sihlbrugg–Sihlwald",
+     "x": "Una domenica al mese il treno a vapore «Schnaaggi-Schaaggi» corre due volte da Sihlwald a Zurigo Wiedikon e ritorna via Sihlbrugg. Biglietti sul treno e ai distributori FFS/ZVV; AG e metà-prezzo non valgono.",
+     "pr": "corsa semplice CHF 20, andata e ritorno CHF 40, bambini 6–16 anni CHF 10/20"
+    },
+    "en": {
+     "t": "Public steam trips in the Sihl valley 2027",
+     "r": "Sihlwald–Zurich Wiedikon–Sihlbrugg–Sihlwald",
+     "x": "One Sunday a month the steam train «Schnaaggi-Schaaggi» runs twice from Sihlwald to Zurich Wiedikon and back via Sihlbrugg. Tickets on board and at SBB/ZVV machines; GA and Half Fare not valid.",
+     "pr": "single CHF 20, return CHF 40, children 6–16 CHF 10/20"
+    }
+   }
+  },
+  {
+   "id": "zmb-osterhasenfahrt-2027",
+   "o": "zmb",
+   "t": "Fahrt zum Osterhasen",
+   "d": [
+    "2027-03-28"
+   ],
+   "h": "10.44",
+   "r": "Zürich Wiedikon–Sihlwald und zurück",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Dampfzug mit historischem Triebwagen von 1924 zum Osterhasen in den Sihlwald, Rückfahrt ab Sihlwald 13.12; jedes Kind erhält ein Osterpäckli. Billette über Ticketcorner.",
+   "pr": "CHF 39, Kinder bis 16 CHF 29",
+   "b": "https://www.ticketcorner.ch/artist/osterhasenfahrt/",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Course du lapin de Pâques",
+     "r": "Zurich Wiedikon–Sihlwald aller-retour",
+     "x": "Train à vapeur renforcé d’une automotrice historique de 1924 vers le lapin de Pâques dans la forêt de la Sihl, retour de Sihlwald à 13h12 ; chaque enfant reçoit un petit paquet de Pâques. Billets via Ticketcorner.",
+     "pr": "CHF 39, enfants jusqu’à 16 ans CHF 29"
+    },
+    "it": {
+     "t": "Corsa del coniglio pasquale",
+     "r": "Zurigo Wiedikon–Sihlwald andata e ritorno",
+     "x": "Treno a vapore con automotrice storica del 1924 verso il coniglio pasquale nel bosco della Sihl, ritorno da Sihlwald alle 13.12; ogni bambino riceve un pacchetto pasquale. Biglietti tramite Ticketcorner.",
+     "pr": "CHF 39, bambini fino a 16 anni CHF 29"
+    },
+    "en": {
+     "t": "Easter Bunny trip",
+     "r": "Zurich Wiedikon–Sihlwald and back",
+     "x": "Steam train with a historic 1924 railcar to meet the Easter Bunny in the Sihl forest, returning from Sihlwald at 13.12; every child gets an Easter bag. Tickets via Ticketcorner.",
+     "pr": "CHF 39, children up to 16 CHF 29"
+    }
+   }
+  },
+  {
+   "id": "zmb-nostalgie-rundreise-2027",
+   "o": "zmb",
+   "t": "Zürcher Nostalgie-Rundreise",
+   "d": [
+    "2027-04-25",
+    "2027-09-26"
+   ],
+   "h": "09.20",
+   "r": "Zürich Bürkliplatz–Wädenswil (Schiff)–Sihlwald (Postauto)–Zürich Wiedikon (Dampfzug)",
+   "tr": "Dampf",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Rundreise mit Kursschiff nach Wädenswil, Postauto über den Albis nach Sihlwald und Dampfzug zurück nach Zürich Wiedikon, auf Wunsch mit Mittagessen im Spiiswägeli. Nur im ZMB-Webshop buchbar, findet ab 10 Teilnehmenden statt.",
+   "pr": "CHF 100 mit Mittagessen, CHF 77 ohne (Erwachsene, Vollpreis)",
+   "b": "https://www.museumsbahn.ch/fahrten/nostalgie-rundreise/",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Circuit nostalgique zurichois",
+     "r": "Zurich Bürkliplatz–Wädenswil (bateau)–Sihlwald (car postal)–Zurich Wiedikon (train à vapeur)",
+     "x": "Circuit en bateau de ligne jusqu’à Wädenswil, en car postal par l’Albis jusqu’à Sihlwald et en train à vapeur jusqu’à Zurich Wiedikon, avec repas de midi en option dans la voiture-restaurant. Réservation uniquement sur la boutique en ligne de la ZMB, a lieu dès 10 participants.",
+     "pr": "CHF 100 avec repas, CHF 77 sans (adultes, plein tarif)"
+    },
+    "it": {
+     "t": "Giro nostalgico zurighese",
+     "r": "Zurigo Bürkliplatz–Wädenswil (battello)–Sihlwald (autopostale)–Zurigo Wiedikon (treno a vapore)",
+     "x": "Giro con battello di linea fino a Wädenswil, autopostale sull’Albis fino a Sihlwald e treno a vapore fino a Zurigo Wiedikon, su richiesta con pranzo nella carrozza ristorante. Prenotabile solo nel negozio online della ZMB, si svolge con almeno 10 partecipanti.",
+     "pr": "CHF 100 con pranzo, CHF 77 senza (adulti, prezzo intero)"
+    },
+    "en": {
+     "t": "Zurich nostalgia round trip",
+     "r": "Zurich Bürkliplatz–Wädenswil (boat)–Sihlwald (PostBus)–Zurich Wiedikon (steam train)",
+     "x": "Round trip by scheduled boat to Wädenswil, PostBus over the Albis to Sihlwald and steam train back to Zurich Wiedikon, with optional lunch in the dining car. Bookable only in the ZMB web shop; runs with at least 10 participants.",
+     "pr": "CHF 100 with lunch, CHF 77 without (adults, full fare)"
+    }
+   }
+  },
+  {
+   "id": "zmb-samichlausfahrt-2027",
+   "o": "zmb",
+   "t": "Samichlausfahrt 2027",
+   "d": [
+    "2027-12-04"
+   ],
+   "r": "Zürich Wiedikon–Sihlwald und zurück",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Fahrt mit «Schnaaggi-Schaaggi» zum Samichlaus in den Sihlwald nach Spezialfahrplan. Zeiten und Preise sind noch nicht publiziert.",
+   "b": "https://www.museumsbahn.ch/fahrten/oeffentliche-fahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Course de saint Nicolas 2027",
+     "r": "Zurich Wiedikon–Sihlwald aller-retour",
+     "x": "Course avec «Schnaaggi-Schaaggi» vers saint Nicolas dans la forêt de la Sihl selon horaire spécial. Horaires et prix pas encore publiés."
+    },
+    "it": {
+     "t": "Corsa di San Nicolao 2027",
+     "r": "Zurigo Wiedikon–Sihlwald andata e ritorno",
+     "x": "Corsa con «Schnaaggi-Schaaggi» verso San Nicolao nel bosco della Sihl secondo orario speciale. Orari e prezzi non ancora pubblicati."
+    },
+    "en": {
+     "t": "St Nicholas trip 2027",
+     "r": "Zurich Wiedikon–Sihlwald and back",
+     "x": "Trip with «Schnaaggi-Schaaggi» to meet St Nicholas in the Sihl forest on a special timetable. Times and prices not yet published."
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-22",
+ "stand": "2026-12-03",
  "quellen": {
   "stiftung": {
    "n": "Stiftung Bahnkultur RhB",
@@ -63,6 +63,54 @@
     "en": {
      "t": "Our new website is live",
      "x": "We will report regularly on the meetings of the Board of Trustees. Our website will also cover all activities of the members of Historic RhB on an ongoing basis. In addition, we aim to provide continuous and as complete information as possible on all heritage trips of the RhB, of Historic RhB members and of other Swiss operators."
+    }
+   }
+  },
+  {
+   "q": [
+    "club1889"
+   ],
+   "d": "2026-11-29",
+   "t": "Restaurierung eines Erst-/Zweitklasswagens der Landquart–Davos-Bahn startet",
+   "x": "Der Club 1889 lässt einen ehemaligen A.B.-Wagen der Schmalspurbahn Landquart–Davos bei Historail in Winterthur wieder aufbauen, auf einem Rahmen aus dem Bahnmuseum Albula. Der Wagen soll den Gründerzug mit Dampflok Nr. 1 «Rhætia» ergänzen und mehr Polsterplätze in den Dampfzügen bieten.",
+   "u": "https://www.historic-rhb.ch/details/72.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Début de la restauration d’une voiture de 1re/2e classe du Landquart–Davos",
+     "x": "Le Club 1889 fait reconstruire chez Historail à Winterthour une ancienne voiture A.B. du chemin de fer à voie étroite Landquart–Davos, sur un châssis provenant du musée ferroviaire de l’Albula. La voiture doit compléter le train des fondateurs avec la locomotive à vapeur n° 1 «Rhætia» et offrir davantage de places rembourrées dans les trains à vapeur."
+    },
+    "it": {
+     "t": "Al via il restauro di una carrozza di 1a/2a classe della Landquart–Davos",
+     "x": "Il Club 1889 fa ricostruire presso Historail a Winterthur un’ex carrozza A.B. della ferrovia a scartamento ridotto Landquart–Davos, su un telaio proveniente dal Museo ferroviario dell’Albula. La carrozza completerà il treno dei fondatori con la locomotiva a vapore n. 1 «Rhætia» e offrirà più posti imbottiti nei treni a vapore."
+    },
+    "en": {
+     "t": "Restoration of a Landquart–Davos first/second-class coach begins",
+     "x": "Club 1889 is having a former A.B. coach of the Landquart–Davos narrow-gauge railway rebuilt by Historail in Winterthur, on an underframe from the Albula Railway Museum. The coach is to complete the founders’ train with steam locomotive No. 1 «Rhætia» and add more upholstered seats to the steam trains."
+    }
+   }
+  },
+  {
+   "q": [
+    "hrhb"
+   ],
+   "d": "2026-11-22",
+   "t": "FairFoto Contest 2026 prämiert",
+   "x": "Im Bahnmuseum Albula wurden die besten Fotografien der RhB ausgezeichnet; 33 Fotografinnen und Fotografen aus vier Ländern hatten 90 Bilder in vier Kategorien eingereicht. Der nächste Wettbewerb ist für November 2027 angekündigt.",
+   "u": "https://www.historic-rhb.ch/details/71.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "FairFoto Contest 2026 : les lauréats",
+     "x": "Les meilleures photographies du RhB ont été primées au musée ferroviaire de l’Albula ; 33 photographes de quatre pays avaient soumis 90 images dans quatre catégories. Le prochain concours est annoncé pour novembre 2027."
+    },
+    "it": {
+     "t": "FairFoto Contest 2026: i premiati",
+     "x": "Al Museo ferroviario dell’Albula sono state premiate le migliori fotografie della FR; 33 fotografi di quattro paesi avevano presentato 90 immagini in quattro categorie. Il prossimo concorso è annunciato per novembre 2027."
+    },
+    "en": {
+     "t": "FairFoto Contest 2026 winners",
+     "x": "The best photographs of the RhB were awarded at the Albula Railway Museum; 33 photographers from four countries had submitted 90 pictures in four categories. The next contest is announced for November 2027."
     }
    }
   },
