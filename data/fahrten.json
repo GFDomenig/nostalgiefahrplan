@@ -778,7 +778,7 @@
    }
   },
   "abc": {
-   "n": "Albula-Bahn-Club Bergün",
+   "n": "Albula-Bahn-Club",
    "k": "GR",
    "w": "https://www.albula-bahn-club.ch",
    "p": "Modellanlage Bergün–Preda im Ortsmuseum Bergün.",
@@ -816,7 +816,7 @@
    }
   },
   "fds": {
-   "n": "Freunde der Schmalspurbahnen",
+   "n": "Verein Freunde der Schmalspurbahn",
    "k": "GR",
    "w": "https://schmalspur.ch",
    "p": "RhB-Modulanlagen und Exkursionen zu Schmalspurbahnen.",
@@ -854,7 +854,7 @@
    }
   },
   "dfrhb": {
-   "n": "Verein Dampffreunde der Rhätischen Bahn",
+   "n": "Verein Dampffreunde der RhB",
    "k": "GR",
    "w": "https://www.dampfvereinrhb.ch",
    "p": "Unterstützt Dampffahrten und den Erhalt historischer RhB-Fahrzeuge.",
@@ -873,7 +873,7 @@
    }
   },
   "vps": {
-   "n": "Verein Pro Salonwagen RhB",
+   "n": "Verein Pro Salonwagen",
    "k": "GR",
    "w": "https://www.verein-pro-salonwagen.ch",
    "p": "Erhält die Salonwagen der RhB.",

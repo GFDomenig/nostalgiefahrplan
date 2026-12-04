@@ -84,7 +84,7 @@
   {
    "k": "abc",
    "typ": "mitglied",
-   "n": "Albula-Bahn-Club Bergün",
+   "n": "Albula-Bahn-Club",
    "rf": "verein",
    "g": "1986",
    "s": "Bergün/Bravuogn",
@@ -140,7 +140,7 @@
   {
    "k": "fds",
    "typ": "mitglied",
-   "n": "Freunde der Schmalspurbahnen",
+   "n": "Verein Freunde der Schmalspurbahn",
    "rf": "verein",
    "g": "1988",
    "s": "Thusis",
@@ -197,7 +197,7 @@
   {
    "k": "igzl",
    "typ": "mitglied",
-   "n": "Interessengemeinschaft Zügen-Landwasser",
+   "n": "IG Zügen-Landwasser",
    "rf": "ig",
    "g": "2008",
    "s": "Davos Wiesen",
@@ -227,7 +227,7 @@
   {
    "k": "dfrhb",
    "typ": "mitglied",
-   "n": "Verein Dampffreunde der Rhätischen Bahn",
+   "n": "Verein Dampffreunde der RhB",
    "rf": "verein",
    "g": "1977",
    "s": "Bonaduz",
@@ -255,7 +255,7 @@
   {
    "k": "vps",
    "typ": "mitglied",
-   "n": "Verein Pro Salonwagen RhB",
+   "n": "Verein Pro Salonwagen",
    "rf": "verein",
    "g": "1996",
    "s": "Chur",
