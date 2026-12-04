@@ -755,6 +755,159 @@
     "en": {
      "p": "Nostalgia train and Zügabeizli in the Zügen gorge near Davos Wiesen. Winter break until spring 2027; dates to follow."
     }
+   },
+   "mit": "igzl"
+  },
+  "club1889": {
+   "n": "Club 1889",
+   "k": "GR",
+   "w": "https://www.club1889.ch",
+   "p": "Restauriert historische Fahrzeuge der RhB.",
+   "hr": true,
+   "mit": "club1889",
+   "i18n": {
+    "fr": {
+     "p": "Restaure des véhicules historiques des RhB."
+    },
+    "it": {
+     "p": "Restaura veicoli storici della FR."
+    },
+    "en": {
+     "p": "Restores historic RhB vehicles."
+    }
+   }
+  },
+  "abc": {
+   "n": "Albula-Bahn-Club Bergün",
+   "k": "GR",
+   "w": "https://www.albula-bahn-club.ch",
+   "p": "Modellanlage Bergün–Preda im Ortsmuseum Bergün.",
+   "hr": true,
+   "mit": "abc",
+   "i18n": {
+    "fr": {
+     "p": "Maquette Bergün–Preda au musée local de Bergün."
+    },
+    "it": {
+     "p": "Plastico Bergün–Preda nel museo locale di Bergün."
+    },
+    "en": {
+     "p": "Bergün–Preda model layout in the Bergün village museum."
+    }
+   }
+  },
+  "bma": {
+   "n": "Stiftung Bahnmuseum Albula",
+   "k": "GR",
+   "w": "https://www.bahnmuseum-albula.ch",
+   "p": "Betreibt das Bahnmuseum Albula in Bergün.",
+   "hr": true,
+   "mit": "bma",
+   "i18n": {
+    "fr": {
+     "p": "Exploite le musée ferroviaire de l'Albula à Bergün."
+    },
+    "it": {
+     "p": "Gestisce il Museo ferroviario dell'Albula a Bergün."
+    },
+    "en": {
+     "p": "Runs the Albula Railway Museum in Bergün."
+    }
+   }
+  },
+  "fds": {
+   "n": "Freunde der Schmalspurbahnen",
+   "k": "GR",
+   "w": "https://schmalspur.ch",
+   "p": "RhB-Modulanlagen und Exkursionen zu Schmalspurbahnen.",
+   "hr": true,
+   "mit": "fds",
+   "i18n": {
+    "fr": {
+     "p": "Modules RhB et excursions vers des lignes à voie étroite."
+    },
+    "it": {
+     "p": "Moduli FR ed escursioni sulle ferrovie a scartamento ridotto."
+    },
+    "en": {
+     "p": "RhB model modules and narrow-gauge excursions."
+    }
+   }
+  },
+  "gc": {
+   "n": "Stiftung Grün & Chrom",
+   "k": "GR",
+   "w": "https://www.gruen-und-chrom.ch",
+   "p": "Fokussiert auf historische Fahrzeuge aus der grünen Epoche.",
+   "hr": true,
+   "mit": "gc",
+   "i18n": {
+    "fr": {
+     "p": "Se consacre aux véhicules historiques de l'époque verte."
+    },
+    "it": {
+     "p": "Si concentra sui veicoli storici dell'epoca verde."
+    },
+    "en": {
+     "p": "Focuses on historic vehicles from the green era."
+    }
+   }
+  },
+  "dfrhb": {
+   "n": "Verein Dampffreunde der Rhätischen Bahn",
+   "k": "GR",
+   "w": "https://www.dampfvereinrhb.ch",
+   "p": "Unterstützt Dampffahrten und den Erhalt historischer RhB-Fahrzeuge.",
+   "hr": true,
+   "mit": "dfrhb",
+   "i18n": {
+    "fr": {
+     "p": "Soutient les trains à vapeur et la préservation de véhicules historiques des RhB."
+    },
+    "it": {
+     "p": "Sostiene le corse a vapore e la conservazione di veicoli storici della FR."
+    },
+    "en": {
+     "p": "Supports steam trips and the preservation of historic RhB vehicles."
+    }
+   }
+  },
+  "vps": {
+   "n": "Verein Pro Salonwagen RhB",
+   "k": "GR",
+   "w": "https://www.verein-pro-salonwagen.ch",
+   "p": "Erhält die Salonwagen der RhB.",
+   "hr": true,
+   "mit": "vps",
+   "i18n": {
+    "fr": {
+     "p": "Préserve les voitures-salons des RhB."
+    },
+    "it": {
+     "p": "Conserva le carrozze salone della FR."
+    },
+    "en": {
+     "p": "Preserves the RhB saloon cars."
+    }
+   }
+  },
+  "welterbe": {
+   "n": "Verein Welterbe Rhätische Bahn",
+   "k": "GR",
+   "w": "https://www.rhb.ch/de/unesco-welterbe-rhb/verein-welterbe-rhb",
+   "p": "Koordiniert das UNESCO-Welterbe Albula/Bernina.",
+   "hr": true,
+   "mit": "welterbe",
+   "i18n": {
+    "fr": {
+     "p": "Coordonne le patrimoine mondial UNESCO Albula/Bernina."
+    },
+    "it": {
+     "p": "Coordina il patrimonio mondiale UNESCO Albula/Bernina."
+    },
+    "en": {
+     "p": "Coordinates the Albula/Bernina UNESCO World Heritage site."
+    }
    }
   }
  },
