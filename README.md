@@ -1,6 +1,6 @@
 # Bahnkultur Historic RhB
 
-Portal zur historischen Bahnkultur: öffentliche Fahrten historischer Eisenbahnen in Graubünden und der ganzen Schweiz mit Direktlinks zur Buchung, News der Stiftung Bahnkultur RhB und der Mitglieder von Historic RhB, Karte der Strecken. (Repository-Name: nostalgiefahrplan)
+Portal zur historischen Bahnkultur: öffentliche Veranstaltungen (Fahrten und Anlässe) historischer Eisenbahnen und Vereine in Graubünden und der ganzen Schweiz mit Direktlinks zur Buchung, News der Stiftung Bahnkultur RhB und der Mitglieder von Historic RhB, Karte der Strecken. (Repository-Name: nostalgiefahrplan)
 
 Pilotbetrieb unter https://fahrplan.belimmo.ch (für Suchmaschinen gesperrt). Geplanter definitiver Betrieb unter www.bahnkultur-rhb.ch.
 
@@ -18,7 +18,8 @@ Pilotbetrieb unter https://fahrplan.belimmo.ch (für Suchmaschinen gesperrt). Ge
 
 - `stand`: Datum der letzten Prüfung (JJJJ-MM-TT)
 - `veranstalter`: Kürzel → `n` Name, `k` Kanton(e), `w` Website, `p` übliches Angebot, `hr` true = gehört zu Historic RhB (rot hervorgehoben), `geo` Liste von [Breite, Länge] der wichtigsten Stationen für die schematische Karte
-- `fahrten`: Liste von Fahrten
+- `fahrten`: Liste der Veranstaltungen (Fahrten und andere Anlässe; auf der Webseite unter «Veranstaltungen»)
+  - `art` optional: `anlass` für Veranstaltungen ohne Fahrt (z. B. Tag der offenen Tür, Ausstellung, Vortrag, Museumstag, öffentlicher Werkstattbesuch, Fest); fehlt das Feld, ist es eine Fahrt. Bei `anlass` steht in `r` der Ort, `tr` entfällt.
   - `id` feste Kennung für die Detailseite (#fahrt-id); einmal vergeben nie ändern, da Links geteilt werden
   - `o` Kürzel des Veranstalters, `t` Titel, `r` Strecke
   - `d` Liste von Daten oder `rg` [von, bis] mit `wd` (Wochentage) für Saisonbetrieb
@@ -47,10 +48,10 @@ Eigene News der Stiftung: Eintrag mit `"q":["stiftung"]` ergänzen; er erscheint
 
 ## Aktualisierung
 
-Wöchentlich prüft eine geplante Aufgabe die Websites der Veranstalter, passt `data/fahrten.json` an und eröffnet einen Pull Request. Nach Durchsicht und Merge ist die Änderung innert Minuten online.
+Täglich prüft eine geplante Aufgabe die Websites der Veranstalter, passt `data/fahrten.json` an und eröffnet einen Pull Request. Nach Durchsicht und Merge ist die Änderung innert Minuten online.
 
-Regeln für Aktualisierungen (Fahrten und News):
-1. Nur Fahrten aufnehmen, deren Datum aus einer Quelle stammt; nichts aus Regelmässigkeiten hochrechnen.
+Regeln für Aktualisierungen (Veranstaltungen und News):
+1. Öffentliche Fahrten und öffentliche Anlässe der Veranstalter aufnehmen, besonders der Mitglieder von Historic RhB. Nur Veranstaltungen aufnehmen, deren Datum aus einer Quelle stammt; nichts aus Regelmässigkeiten hochrechnen.
 2. Angaben der Veranstalter-Website gehen vor Tourismusportalen. Widersprüche im Pull Request nennen.
 3. Beschreibungen in eigenen Worten, höchstens zwei Sätze.
 4. Vergangene Fahrten werden nie gelöscht. Sie bleiben in der Datei und sind über den Kalender jederzeit abrufbar (Archiv); die Fahrtenliste zeigt nur kommende Fahrten.
