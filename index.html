@@ -144,7 +144,9 @@ h2 .hrb{font-size:15px;padding:5px 9px;top:-6px}
 .note{font-size:14px;color:var(--mut)}
 .chip.hr{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
 label.hrchk{background:var(--red);border:1px solid var(--red);border-radius:6px;padding:0 14px;min-width:142px;min-height:0;height:43px;box-sizing:border-box;align-self:center;justify-content:center;font-size:15px;line-height:1.2;color:#fff;font-weight:600;cursor:pointer}label.hrchk input{accent-color:#fff}label.hrchk:has(input:checked){background:#9e0016;box-shadow:inset 0 0 0 2px #fff}
-body.opv #q,body.opv #tr,body.opv #th,body.opv #op,body.opv .hrchk,#op,body.calv #q,body.calv #kt,body.calv #th{display:none!important}
+body.opv #q,body.opv #tr,body.opv #th,body.opv #op,body.opv .hrchk,#op,body.calv #q,body.calv #kt,body.calv #th,body.lv #kt,body.lv #th{display:none!important}
+body.lv #q{margin-left:auto}body.calv #tr{margin-left:auto}
+#tr{appearance:none;-webkit-appearance:none;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--red);color:#fff;font-weight:600;font-size:15px;height:43px;min-height:0;padding:0 34px 0 14px;cursor:pointer}#tr:hover{background-color:#b81715}#tr option{background:var(--bg);color:var(--ink);font-weight:400}
 .opsel{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:18px 0 0;padding:12px 16px;border-left:4px solid var(--red);background:var(--soft);border-radius:4px}.opsel b{font-size:18px}
 body.home .bar,body.home main.band{display:none}
 body:not(.home) .statsband,body:not(.home) .newsband,body:not(.home) .boardband{display:none}
@@ -415,13 +417,13 @@ const opts=()=>{const sel=(id,first,list)=>{const e=document.getElementById(id);
  sel("op",L("op_all"),Object.entries(OPS).sort((a,b)=>a[1].n.localeCompare(b[1].n,"de")).map(([k,o])=>[k,o.n]))};
 const standTxt=()=>{const p=DATA.stand.split('-');document.getElementById('stand').textContent=L("stand")+' '+(+p[2])+'. '+MO()[p[1]-1]+' '+p[0]};
 const match=t=>{const o=OPS[t.o];
- const cv=st.v==="kalender";
+ const cv=st.v==="kalender"||st.v==="liste";
  if(st.kt&&!cv&&!o.k.split("/").includes(st.kt)&&o.k!=="national")return false;
  if(st.op&&st.v==="liste"&&t.o!==st.op)return false;
  if(st.hr&&!HR(t.o))return false;
  if(st.tr&&t.tr!==st.tr)return false;
  if(st.th&&!cv&&!(t.th||[]).includes(st.th))return false;
- if(st.q&&!cv){const h=(t.t+" "+LT(t,"t")+" "+o.n+" "+t.r+" "+LT(t,"r")+" "+(t.x||"")+" "+(LT(t,"x")||"")).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
+ if(st.q&&st.v!=="kalender"){const h=(t.t+" "+LT(t,"t")+" "+o.n+" "+t.r+" "+LT(t,"r")+" "+(t.x||"")+" "+(LT(t,"x")||"")).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
  return true};
 const chips=t=>{let c=t.art==="anlass"||!t.tr?`<span class="chip">${L("anlass")}</span>`:`<span class="chip ${t.tr==="Dampf"?"dampf":t.tr==="Elektro"?"elektro":""}">${TRL(t.tr)}</span>`;
  (t.th||[]).forEach(x=>c+=`<span class="chip">${THL(x)}</span>`);
@@ -599,7 +601,7 @@ const stats=()=>{const up=OCC.filter(oc=>oc.end>=TODAY);document.getElementById(
 const render=()=>{const v=document.getElementById("view");
  document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===st.v));
  const isD=st.v.startsWith("fahrt-"),isF=st.v==="fahrzeuge"||st.v.startsWith("fz-"),isO=st.v==="ueber"||st.v.startsWith("org-"),isM=st.v==="mitglieder";
- document.body.classList.toggle("nv",st.v==="news"||isD);document.body.classList.toggle("sec",isF||isO||isM||st.v==="news");document.body.classList.toggle("home",!!st.home);document.body.classList.toggle("opv",st.v==="veranstalter");document.body.classList.toggle("calv",st.v==="kalender");
+ document.body.classList.toggle("nv",st.v==="news"||isD);document.body.classList.toggle("sec",isF||isO||isM||st.v==="news");document.body.classList.toggle("home",!!st.home);document.body.classList.toggle("opv",st.v==="veranstalter");document.body.classList.toggle("calv",st.v==="kalender");document.body.classList.toggle("lv",st.v==="liste");
  const sec=isM?"mit":isF?"fz":isO?"ueber":st.v==="news"?"news":"fahrten";{const key=st.home?"home":sec;if(LASTSEC!==undefined&&LASTSEC!==key&&!isD&&!/^(fz|org)-/.test(st.v)){window.scrollTo({top:0});requestAnimationFrame(()=>window.scrollTo({top:0}))}LASTSEC=key}setHero(st.home?"def":sec);document.getElementById("htitle").textContent=st.home?"Historic RhB":L("ht_"+(["news","fz","ueber","mit"].includes(sec)?sec:"fahrten"));document.querySelectorAll(".tlinks a,.tbrand").forEach(a=>{if(!st.home&&a.dataset.s===sec&&a.closest(".tlinks"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
  if(MAP){MAP.remove();MAP=null}
  v.innerHTML=isM?vMit():isD?vDetail(st.v.slice(6)):st.v==="fahrzeuge"?vFz():st.v.startsWith("fz-")?vFzD(st.v.slice(3)):st.v==="ueber"?vUe():st.v.startsWith("org-")?vOrg(st.v.slice(4)):st.v==="liste"?vList():st.v==="kalender"?vCal():st.v==="karte"?vMap():st.v==="news"?vNews():vOps();
