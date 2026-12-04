@@ -48,7 +48,7 @@ h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-
 .nteaser{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}@media(max-width:900px){.nteaser{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.nteaser{grid-template-columns:1fr}}
 .ncard{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 16px 14px;overflow:hidden;display:flex;flex-direction:column;gap:4px;text-decoration:none}
 .ncard:hover{border-color:var(--ink)}
-.nq{font-size:13px;color:var(--mut)}
+.nq{font-size:13px;color:var(--mut)}.nq.nsrc{font-size:15px;font-weight:700;color:var(--ink)}
 .ncard b,.nitem h3{font:600 20px/1.15 "Barlow Condensed",sans-serif}
 .ncard p,.nitem p{margin:0;font-size:15px}
 .ncard.st,.stbox{border:2px solid var(--red);background:color-mix(in srgb,var(--red) 6%,var(--bg))}
@@ -397,7 +397,7 @@ const statics=()=>{document.documentElement.lang=LG==="de"?"de-CH":LG;
 statics();
 Promise.all([fetch('data/fahrten.json',{cache:'no-cache'}).then(r=>r.json()),fetch('data/news.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({quellen:{},news:[]})),fetch('data/fahrzeuge.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({fahrzeuge:[]})),fetch('data/organisationen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({org:[]}))]).then(([DATA,ND,FD,OD])=>{
 const FZ=FD.fahrzeuge,ORG=OD.org,OK={};ORG.forEach(o=>OK[o.k]=o);
-const OPS=DATA.veranstalter,T=DATA.fahrten,NQ=ND.quellen,NN=ND.news.slice().sort((a,b)=>(b.d||'').localeCompare(a.d||''));
+const OPS=DATA.veranstalter,T=DATA.fahrten,NQ=ND.quellen,NN=ND.news.filter(n=>{const a=n.a||n.d;if(!a)return true;const y=new Date();return (+a.slice(0,4)+1)+a.slice(4)>new Date(y-y.getTimezoneOffset()*6e4).toISOString().slice(0,10)}).sort((a,b)=>(b.d||'').localeCompare(a.d||''));
 const _n=new Date(),TODAY=_n.getFullYear()+'-'+String(_n.getMonth()+1).padStart(2,'0')+'-'+String(_n.getDate()).padStart(2,'0');
 const pd=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
 const fd=s=>{const d=pd(s);return d.getDate()+"."+(d.getMonth()+1)+"."};
@@ -463,11 +463,11 @@ const nLogo=k=>{const o=OK[k];return o&&o.lg?`<img src="${o.lg}" alt="">`:`<span
 const teaser=()=>{const l=[...NN.filter(n=>n.q.includes("stiftung")).slice(0,1),...NN.filter(n=>n.d&&!n.q.includes("stiftung"))].slice(0,6);
  document.getElementById("nteaser").innerHTML=l.map(n=>{const isS=n.q.includes("stiftung"),k=n.q[0];return `<a class="ncard${isS?" st":""}" href="${n.u||"#news"}"><span class="sthead">${nLogo(k)}${isS?L("st_head"):L("msg_from",{s:esc(nSrc(n))})}</span><span class="nq">${esc(nDate(n))}</span><b>${esc(LT(n,"t"))}</b><p>${esc(LT(n,"x"))}</p></a>`}).join("")};
 let nf="";
-const nItem=n=>`<article class="nitem"><div class="dt">${esc(nDate(n))||`<small>${L("no_date")}</small>`}</div><div><div class="nq">${esc(nSrc(n))}${n.s==="d"?` · <span class="chip d3">${L("d3")}</span>`:''}</div><h3 style="margin:2px 0 4px">${esc(LT(n,"t"))}</h3><p>${esc(LT(n,"x"))}</p></div><div class="nact">${n.u?`<a class="btn p it" href="${n.u}">${L("read")}</a>`:""}</div></article>`;
-const vNews=()=>{const sn=NN.filter(n=>n.q.includes("stiftung")),o=NN.filter(n=>!n.q.includes("stiftung")&&(!nf||n.q.includes(nf)));
+const nItem=n=>`<article class="nitem"><div class="dt">${esc(nDate(n))||`<small>${L("no_date")}</small>`}</div><div><div class="nq nsrc">${esc(nSrc(n))}${n.s==="d"?` · <span class="chip d3">${L("d3")}</span>`:''}</div><h3 style="margin:2px 0 4px">${esc(LT(n,"t"))}</h3><p>${esc(LT(n,"x"))}</p></div><div class="nact">${n.u?`<a class="btn p it" href="${n.u}">${L("read")}</a>`:""}</div></article>`;
+const vNews=()=>{const sn=NN.filter(n=>n.q.includes("stiftung")),o=NN.filter(n=>!n.q.includes("stiftung"));
  const vs=Object.entries(NQ).filter(([k])=>k!=="stiftung");
  return `<section class="stbox"><img src="img/logo-160.png?v=rot1" width="72" height="72" alt=""><div><span class="stlabel">${L("st_label")}</span><h2>Stiftung Bahnkultur RhB</h2>${sn.length?sn.map(nItem).join(""):`<p class="note" style="margin:0">${L("st_empty")}</p>`}</div></section>
- <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 4px"><h2 class="month" style="margin:0;border:0;flex:1 1 auto">${L("clubs")}</h2><select id="nf" aria-label="${esc(L("senders"))}"><option value="">${L("senders")}</option>${vs.map(([k,q])=>`<option value="${k}"${k===nf?" selected":""}>${esc(q.n)}</option>`).join("")}</select></div>
+ <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 4px"><h2 class="month" style="margin:0;border:0;flex:1 1 auto">${L("clubs")}</h2></div>
  ${o.map(nItem).join("")||`<p class="empty">${L("no_msg")}</p>`}
  <h2 class="month">${L("clubs_all")}</h2><div class="vlist">${vs.map(([k,q])=>`<a href="${q.w}">${esc(q.n)}</a>`).join("")}</div>`};
 const upN=id=>OCC.filter(oc=>T[oc.i].o===id&&oc.end>=TODAY).length;
@@ -613,7 +613,6 @@ const render=()=>{const v=document.getElementById("view");
  if(st.v==="fahrzeuge"&&PEND){const h=document.getElementById("fzg-"+PEND);PEND=null;if(h){const b=document.querySelector(".bar"),off=document.getElementById("top").offsetHeight+(getComputedStyle(b).display==="none"||getComputedStyle(b).position!=="sticky"?0:b.offsetHeight);window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off-12})}}
  if(isM)bindMit();
  const oc0=document.getElementById("opclr");if(oc0)oc0.onclick=()=>{st.op="";document.getElementById("op").value="";render()};
- if(st.v==="news")document.getElementById("nf").onchange=e=>{nf=e.target.value;render()};
  if(st.v==="kalender"){document.getElementById("pm").onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()-1,1);render()};
   document.getElementById("nm").onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()+1,1);render()};
   const PH=matchMedia("(max-width:700px)");

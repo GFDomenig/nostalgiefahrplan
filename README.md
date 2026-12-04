@@ -34,7 +34,7 @@ Pilotbetrieb unter https://fahrplan.belimmo.ch (für Suchmaschinen gesperrt). Ge
 - `stand`: Datum der letzten Prüfung
 - `quellen`: Kürzel → `n` Name, `w` Website bzw. News-Seite. `stiftung` = Stiftung Bahnkultur RhB (wird hervorgehoben)
 - `news`: Liste von Meldungen
-  - `q` Liste der Absender-Kürzel, `t` Titel, `x` Zusammenfassung in eigenen Worten (höchstens zwei Sätze), `u` Link zur Meldung
+  - `q` Liste der Absender-Kürzel, `t` Titel, `x` Zusammenfassung in eigenen Worten (höchstens zwei Sätze), `u` Link zur Meldung, `a` Datum der Aufnahme in die Liste (JJJJ-MM-TT; bei jeder neuen Meldung setzen)
   - `d` Datum (JJJJ-MM-TT, optional), `dl` abweichende Datumsanzeige (optional)
   - `s` Quelle: `v` Absender selbst, `d` Drittquelle
 
@@ -56,7 +56,7 @@ Regeln für Aktualisierungen (Veranstaltungen und News):
 3. Beschreibungen in eigenen Worten, höchstens zwei Sätze.
 4. Vergangene Fahrten werden nie gelöscht. Sie bleiben in der Datei und sind über den Kalender jederzeit abrufbar (Archiv); die Fahrtenliste zeigt nur kommende Fahrten.
 5. `stand` auf das Prüfdatum setzen.
-6. News: keine Texte oder Bilder übernehmen, nur eigene Zusammenfassung mit Link. Meldungen älter als 12 Monate entfernen. Bei Meldungen ohne Datum kein Datum erfinden.
+6. News: keine Texte oder Bilder übernehmen, nur eigene Zusammenfassung mit Link. Meldungen 12 Monate nach ihrer Aufnahme (`a`) entfernen; die Webseite blendet sie ab dann ohnehin aus. Bei Meldungen ohne Datum kein Datum erfinden.
 8. Neue oder geänderte Einträge erhalten Übersetzungen in `i18n` (fr, it, en).
 7. News der Stiftung (`stiftung`) nie automatisch erfassen oder ändern; sie kommen nur vom Stiftungsrat.
 
