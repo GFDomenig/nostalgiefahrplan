@@ -25,7 +25,7 @@
    COLOUR white ground, near-black ink, Swiss signal red accent, charcoal board
    TYPE Barlow Condensed (signage) + Barlow
    LAYOUT title strip, full-width board, sticky filters, list/calendar/operators */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#efefef);--mut:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--soft:light-dark(#f4f4f2,#1b1b1b);--red:#d0021b;--board:#1b1d1f;--boardink:#f5f5f0;--steam:light-dark(#3b3b3b,#d6d6d6);--elec:light-dark(#0a5bd3,#6aa4ff)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#efefef);--mut:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--soft:light-dark(#f4f4f2,#1b1b1b);--red:#e11d1b;--board:#1b1d1f;--boardink:#f5f5f0;--steam:light-dark(#3b3b3b,#d6d6d6);--elec:light-dark(#0a5bd3,#6aa4ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:120px}
@@ -152,7 +152,7 @@ body:not(.home) .statsband,body:not(.home) .newsband,body:not(.home) .boardband{
 .op.hro{border:2px solid var(--red)}
 #map{height:min(72vh,640px);border-radius:10px;border:1px solid var(--line);margin-top:16px;z-index:0}
 .maplegend{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px;font-size:14px;color:var(--mut)}
-.mcnt{background:#1b1d1f;color:#fff;border:2px solid #fff;border-radius:50%;font:700 13px/22px Barlow,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.4)}.mcnt.hr{background:#d0021b}
+.mcnt{background:#1b1d1f;color:#fff;border:2px solid #fff;border-radius:50%;font:700 13px/22px Barlow,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.4)}.mcnt.hr{background:#e11d1b}
 .mpl{list-style:none;padding:0;margin:6px 0 2px}.mpl li{padding:3px 0;border-top:1px solid #eee}.mpl li span{display:block;font-size:13px;color:#666}
 .m30{list-style:none;padding:0;margin:8px 0 0}.m30 li{display:grid;grid-template-columns:150px 1fr;gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}.m30 .d{font-weight:600;grid-row:span 2}.m30 .o{font-size:14px;color:var(--mut)}
 @media(max-width:600px){.m30 li{grid-template-columns:1fr}.m30 .d{grid-row:auto}}
@@ -160,7 +160,7 @@ body:not(.home) .statsband,body:not(.home) .newsband,body:not(.home) .boardband{
 .bar{top:60px!important}
 html{scroll-padding-top:120px}
 .topin{display:flex;align-items:center;gap:18px;width:100%;box-sizing:border-box;padding:0 max(5vw,16px);min-height:60px}
-.tbrand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:600 18px "Barlow Condensed",sans-serif;white-space:nowrap;background:var(--red);padding:5px 14px 5px 6px;border-radius:24px}.tbrand:hover{background:#a8001a}
+.tbrand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:600 18px "Barlow Condensed",sans-serif;white-space:nowrap;background:var(--red);padding:5px 14px 5px 6px;border-radius:24px}.tbrand:hover{background:#b81715}
 .tlinks{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .tlinks::-webkit-scrollbar{display:none}
 .tlinks a{flex:none;color:#e9e9e4;text-decoration:none;font:600 17px "Barlow Condensed",sans-serif;padding:9px 13px;border-radius:6px;white-space:nowrap;border-bottom:3px solid transparent}
@@ -217,7 +217,7 @@ body.sec .bar{display:none}
 .det{max-width:860px;padding-top:12px}
 .mods{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.btn.dis{opacity:.6;cursor:default}
 .btn.trs{font-weight:600}
-.back.bk{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:9px 14px;border-radius:6px;font-size:15px;font-weight:600;text-decoration:none;font-family:Barlow,sans-serif}.back.bk:hover{background:#a8001a}
+.back.bk{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:9px 14px;border-radius:6px;font-size:15px;font-weight:600;text-decoration:none;font-family:Barlow,sans-serif}.back.bk:hover{background:#b81715}
 .det .back{display:inline-block;margin:6px 0 14px;font-weight:600;text-decoration:none}
 .det h2{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:6px 0 8px}
 .det .meta{font-size:17px}
@@ -272,7 +272,7 @@ footer p{max-width:80ch;margin:6px 0}footer .frow{display:flex;gap:6px 18px;alig
 }
 @media(max-width:720px){.tlinks{flex:1 1 auto!important;justify-content:space-between}.tlinks a{font-size:20px;padding:9px 2px}.tlinks a.mitl{padding:5px 5px;border-color:rgba(255,255,255,.25)}.tbrand img{width:32px!important;height:32px!important}.topin{gap:10px!important}}@media(max-width:410px){.tlinks a{font-size:19px;padding:9px 1px}}
 @media(max-width:380px){.tlinks a{font-size:18px;padding:9px 0}.tbrand img{width:28px!important;height:28px!important}.topin{gap:7px!important}}
-.tov{display:flex;gap:8px;align-items:center;flex:none}.tov[hidden]{display:none}.tov .btn{margin:0;padding:7px 12px;font-size:15px;line-height:1.2;font-family:Barlow,sans-serif;font-weight:600;border-radius:6px;cursor:pointer;color:#fff}.tov .btn:hover{background:#a8001a;border-color:#a8001a}@media(max-width:1100px){.topin{flex-wrap:wrap;align-content:center}.topin:has(.tov:not([hidden])){padding-top:6px}.tov{order:3;width:100%;padding:0 0 8px}}@media(max-width:720px){.tov .btn{flex:1 1 0;white-space:normal;padding:7px 8px}}body:not(.home) .hero .lede{display:none}.mtx .more{display:none;margin-top:12px}@media(max-width:700px){.mtx.col p~p,.mtx.col p~h3{display:none}.mtx.col .more{display:inline-block}.mtx.open p~p,.mtx.open p~h3{display:block}.mtx.open .more{display:none}}.mtx.kern p~p{display:none}.mtx.kern .more{display:inline-block}.mtx.kern.open p~p{display:block}.mtx.kern.open .more{display:none}#inst{position:fixed;left:10px;right:10px;bottom:10px;z-index:900;display:flex;gap:12px;align-items:center;background:var(--board);color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3);font-size:15px;line-height:1.35;max-width:560px;margin:0 auto}#inst img{width:40px;height:40px;border-radius:9px;flex:none}#inst .x{background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 6px;flex:none}#inst .btn{flex:none}#inst[hidden],#instgo[hidden]{display:none!important}
+.tov{display:flex;gap:8px;align-items:center;flex:none}.tov[hidden]{display:none}.tov .btn{margin:0;padding:7px 12px;font-size:15px;line-height:1.2;font-family:Barlow,sans-serif;font-weight:600;border-radius:6px;cursor:pointer;color:#fff}.tov .btn:hover{background:#b81715;border-color:#b81715}@media(max-width:1100px){.topin{flex-wrap:wrap;align-content:center}.topin:has(.tov:not([hidden])){padding-top:6px}.tov{order:3;width:100%;padding:0 0 8px}}@media(max-width:720px){.tov .btn{flex:1 1 0;white-space:normal;padding:7px 8px}}body:not(.home) .hero .lede{display:none}.mtx .more{display:none;margin-top:12px}@media(max-width:700px){.mtx.col p~p,.mtx.col p~h3{display:none}.mtx.col .more{display:inline-block}.mtx.open p~p,.mtx.open p~h3{display:block}.mtx.open .more{display:none}}.mtx.kern p~p{display:none}.mtx.kern .more{display:inline-block}.mtx.kern.open p~p{display:block}.mtx.kern.open .more{display:none}#inst{position:fixed;left:10px;right:10px;bottom:10px;z-index:900;display:flex;gap:12px;align-items:center;background:var(--board);color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.3);font-size:15px;line-height:1.35;max-width:560px;margin:0 auto}#inst img{width:40px;height:40px;border-radius:9px;flex:none}#inst .x{background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 6px;flex:none}#inst .btn{flex:none}#inst[hidden],#instgo[hidden]{display:none!important}
 </style>
 <script src="js/i18n.js?v=20261204b"></script>
 </head>
@@ -496,7 +496,7 @@ const sch=v=>{const c=v.col||"#4a5157",m=/(\d)\/(\d)/.exec(v.nr)||[0,0,0],dr=+m[
  const win=(x0,x1,y,h,n)=>{let o="",w=(x1-x0)/n;for(let i=0;i<n;i++)o+=`<rect x="${(x0+i*w+3).toFixed(1)}" y="${y}" width="${(w-6).toFixed(1)}" height="${h}" rx="2" fill="#dfe8ee" stroke="rgba(0,0,0,.25)"/>`;return o};
  let g="";
  if(k==="dampf"){const lead=tot-dr,x0=lead?112:96;
-  g+=`<rect x="24" y="60" width="214" height="5" fill="#2a2d31"/><rect x="234" y="56" width="8" height="12" fill="#c8102e"/><rect x="18" y="56" width="8" height="12" fill="#c8102e"/>`;
+  g+=`<rect x="24" y="60" width="214" height="5" fill="#2a2d31"/><rect x="234" y="56" width="8" height="12" fill="#e11d1b"/><rect x="18" y="56" width="8" height="12" fill="#e11d1b"/>`;
   g+=`<rect x="70" y="30" width="150" height="28" rx="12" fill="${c}"/><rect x="200" y="14" width="12" height="18" fill="${c}"/><rect x="197" y="11" width="18" height="5" fill="#2a2d31"/><path d="M145 30 q8 -14 16 0z" fill="${c}"/>`;
   g+=`<rect x="26" y="14" width="50" height="46" rx="3" fill="${c}"/><rect x="22" y="10" width="58" height="6" rx="2" fill="#2a2d31"/><rect x="36" y="22" width="14" height="14" rx="2" fill="#dfe8ee"/><rect x="56" y="22" width="12" height="14" rx="2" fill="#dfe8ee"/>`;
   for(let i=0;i<dr;i++)g+=W(x0+i*24,11);if(dr>1)g+=`<rect x="${x0}" y="66" width="${(dr-1)*24}" height="3" fill="#b9bcbf"/>`;
@@ -568,7 +568,7 @@ let MAP=null;
 const M30=()=>{const e=pd(TODAY);e.setDate(e.getDate()+30);const E=e.getFullYear()+'-'+String(e.getMonth()+1).padStart(2,'0')+'-'+String(e.getDate()).padStart(2,'0');
  return OCC.filter(oc=>oc.end>=TODAY&&oc.day<=E&&match(T[oc.i]))};
 const dLab=oc=>{const s=oc.day<TODAY?TODAY:oc.day,d=pd(s);return WD()[d.getDay()]+" "+fd(s)+(oc.end>oc.day?" – "+fd(oc.end):"")};
-const vMap=()=>{const m=M30();return `<p class="note" style="margin:16px 0 0">${L("map_30",{n:m.length})}</p><div id="map" role="img" aria-label="${esc(L("map_aria"))}"></div><div class="maplegend"><span><i style="background:#d0021b"></i>${L("map_hr")}</span><span><i style="background:#1b1d1f"></i>${L("map_other")}</span><span><i style="background:#b9bcbf"></i>${L("map_none")}</span><span>${L("map_note")}</span></div>
+const vMap=()=>{const m=M30();return `<p class="note" style="margin:16px 0 0">${L("map_30",{n:m.length})}</p><div id="map" role="img" aria-label="${esc(L("map_aria"))}"></div><div class="maplegend"><span><i style="background:#e11d1b"></i>${L("map_hr")}</span><span><i style="background:#1b1d1f"></i>${L("map_other")}</span><span><i style="background:#b9bcbf"></i>${L("map_none")}</span><span>${L("map_note")}</span></div>
  <h3 style="margin-top:28px">${L("map_list")}</h3>${m.length?`<ul class="m30">${m.map(oc=>{const t=T[oc.i];return `<li><span class="d">${dLab(oc)}</span><a href="#fahrt-${t.id}">${esc(LT(t,"t"))}</a><span class="o">${esc(OPS[t.o].n)}${t.h?" · "+esc(t.h):""}</span></li>`}).join("")}</ul>`:`<p class="empty">${L("map_empty")}</p>`}`};
 const drawMap=()=>{if(!window.L){document.getElementById("map").innerHTML=`<p class="empty" style="padding:20px">${L("map_fail")}</p>`;return}
  MAP=window.L.map("map",{scrollWheelZoom:false}).setView([46.8,8.25],8);
@@ -579,7 +579,7 @@ const drawMap=()=>{if(!window.L){document.getElementById("map").innerHTML=`<p cl
  idle.forEach(([k,o])=>{const pop=`<b>${esc(o.n)}</b>${L("map_none_p")}<br><a href="${o.w}">${L("website")}</a>`;
   if(o.geo.length>1)window.L.polyline(o.geo,{color:"#9a9ea2",weight:3,opacity:.55,dashArray:"4 6"}).bindPopup(pop).addTo(MAP);
   window.L.circleMarker(o.geo[0],{radius:5,color:"#fff",weight:1.5,fillColor:"#b9bcbf",fillOpacity:1}).bindPopup(pop).bindTooltip(o.n).addTo(MAP)});
- const all=[];act.forEach(([k,o,f])=>{const c=o.hr?"#d0021b":"#1b1d1f",MX=8;
+ const all=[];act.forEach(([k,o,f])=>{const c=o.hr?"#e11d1b":"#1b1d1f",MX=8;
   const li=f.slice(0,MX).map(oc=>{const t=T[oc.i];return `<li><span>${dLab(oc)}</span><a href="#fahrt-${t.id}">${esc(LT(t,"t"))}</a></li>`}).join("");
   const pop=`<b>${esc(o.n)}</b>${L("map_30p",{n:f.length})}<ul class="mpl">${li}</ul>${f.length>MX?`<a class="btn p" href="#liste" data-op="${k}">${L("map_more",{n:f.length-MX})}</a> `:""}<a href="${o.w}">${L("website")}</a>`;
   if(o.geo.length>1)window.L.polyline(o.geo,{color:c,weight:o.hr?6:4,opacity:.9}).bindPopup(pop,{maxWidth:320}).addTo(MAP);
