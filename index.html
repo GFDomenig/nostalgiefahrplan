@@ -144,7 +144,7 @@ h2 .hrb{font-size:15px;padding:5px 9px;top:-6px}
 .note{font-size:14px;color:var(--mut)}
 .chip.hr{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
 label.hrchk{background:var(--red);border:1px solid var(--red);border-radius:6px;padding:0 14px;min-width:142px;min-height:0;height:43px;box-sizing:border-box;align-self:center;justify-content:center;font-size:15px;line-height:1.2;color:#fff;font-weight:600;cursor:pointer}label.hrchk input{accent-color:#fff}label.hrchk:has(input:checked){background:#9e0016;box-shadow:inset 0 0 0 2px #fff}
-body.opv #q,body.opv #tr,body.opv #th,body.opv #op,body.opv .hrchk,#op{display:none!important}
+body.opv #q,body.opv #tr,body.opv #th,body.opv #op,body.opv .hrchk,#op,body.calv #q,body.calv #kt,body.calv #th{display:none!important}
 .opsel{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:18px 0 0;padding:12px 16px;border-left:4px solid var(--red);background:var(--soft);border-radius:4px}.opsel b{font-size:18px}
 body.home .bar,body.home main.band{display:none}
 body:not(.home) .statsband,body:not(.home) .newsband,body:not(.home) .boardband{display:none}
@@ -415,12 +415,13 @@ const opts=()=>{const sel=(id,first,list)=>{const e=document.getElementById(id);
  sel("op",L("op_all"),Object.entries(OPS).sort((a,b)=>a[1].n.localeCompare(b[1].n,"de")).map(([k,o])=>[k,o.n]))};
 const standTxt=()=>{const p=DATA.stand.split('-');document.getElementById('stand').textContent=L("stand")+' '+(+p[2])+'. '+MO()[p[1]-1]+' '+p[0]};
 const match=t=>{const o=OPS[t.o];
- if(st.kt&&!o.k.split("/").includes(st.kt)&&o.k!=="national")return false;
+ const cv=st.v==="kalender";
+ if(st.kt&&!cv&&!o.k.split("/").includes(st.kt)&&o.k!=="national")return false;
  if(st.op&&st.v==="liste"&&t.o!==st.op)return false;
  if(st.hr&&!HR(t.o))return false;
  if(st.tr&&t.tr!==st.tr)return false;
- if(st.th&&!(t.th||[]).includes(st.th))return false;
- if(st.q){const h=(t.t+" "+LT(t,"t")+" "+o.n+" "+t.r+" "+LT(t,"r")+" "+(t.x||"")+" "+(LT(t,"x")||"")).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
+ if(st.th&&!cv&&!(t.th||[]).includes(st.th))return false;
+ if(st.q&&!cv){const h=(t.t+" "+LT(t,"t")+" "+o.n+" "+t.r+" "+LT(t,"r")+" "+(t.x||"")+" "+(LT(t,"x")||"")).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
  return true};
 const chips=t=>{let c=t.art==="anlass"||!t.tr?`<span class="chip">${L("anlass")}</span>`:`<span class="chip ${t.tr==="Dampf"?"dampf":t.tr==="Elektro"?"elektro":""}">${TRL(t.tr)}</span>`;
  (t.th||[]).forEach(x=>c+=`<span class="chip">${THL(x)}</span>`);
