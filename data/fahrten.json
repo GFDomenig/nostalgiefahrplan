@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -2586,6 +2586,45 @@
      "t": "St Nicholas trip 2027",
      "r": "Zurich Wiedikon–Sihlwald and back",
      "x": "Trip with «Schnaaggi-Schaaggi» to meet St Nicholas in the Sihl forest on a special timetable. Times and prices not yet published."
+    }
+   }
+  },
+  {
+   "o": "sbbh",
+   "t": "Mit dem «Trans Europ Express» nach Mailand",
+   "d": [
+    "2027-10-01"
+   ],
+   "r": "Zürich–Bern–Brig–Domodossola–Mailand",
+   "tr": "Elektro",
+   "th": [
+    "Kulinarik",
+    "Bergstrecke"
+   ],
+   "x": "Fahrt im historischen TEE-Triebzug RAe TEE II 1053 über Bern und den Simplon nach Mailand, mit reserviertem Platz in der 1. Klasse und Dreigangmenü. Datum und Zeiten werden bis Frühling 2027 definitiv bestätigt; Billette ab Frühling 2027 über Ticketcorner.",
+   "pr": "1. Klasse retour CHF 899, einfach CHF 549",
+   "b": "https://sbbhistoric.ch/produkt/mit-dem-trans-europ-express-nach-mailand-271001/",
+   "s": "v",
+   "st": "anm",
+   "id": "sbbh-mit-dem-trans-europ-express-nach-mailand",
+   "i18n": {
+    "fr": {
+     "t": "En «Trans Europ Express» à Milan",
+     "r": "Zurich–Berne–Brigue–Domodossola–Milan",
+     "x": "Voyage à bord de la rame TEE historique RAe TEE II 1053 via Berne et le Simplon jusqu’à Milan, avec place réservée en 1re classe et menu de trois plats. Date et horaires seront confirmés d’ici au printemps 2027 ; billets dès le printemps 2027 via Ticketcorner.",
+     "pr": "1re classe aller-retour CHF 899, aller simple CHF 549"
+    },
+    "it": {
+     "t": "Con il «Trans Europ Express» a Milano",
+     "r": "Zurigo–Berna–Briga–Domodossola–Milano",
+     "x": "Viaggio sull’elettrotreno storico TEE RAe TEE II 1053 via Berna e il Sempione fino a Milano, con posto riservato in prima classe e menu di tre portate. Data e orari saranno confermati entro la primavera 2027; biglietti dalla primavera 2027 tramite Ticketcorner.",
+     "pr": "1a classe andata e ritorno CHF 899, solo andata CHF 549"
+    },
+    "en": {
+     "t": "By «Trans Europ Express» to Milan",
+     "r": "Zurich–Bern–Brig–Domodossola–Milan",
+     "x": "Journey in the historic TEE trainset RAe TEE II 1053 via Bern and the Simplon to Milan, with a reserved first-class seat and a three-course meal. Date and times to be confirmed by spring 2027; tickets from spring 2027 via Ticketcorner.",
+     "pr": "1st class return CHF 899, one way CHF 549"
     }
    }
   }
