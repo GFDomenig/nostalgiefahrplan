@@ -2410,6 +2410,39 @@
    }
   },
   {
+   "id": "etz-samichlausfahrten-2026",
+   "o": "etz",
+   "t": "Samichlausfahrten und Adventsfenster Ramsen",
+   "d": [
+    "2026-12-12"
+   ],
+   "r": "Etzwilen–Ramsen–Singen",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Samichlausfahrten mit Adventsfenster im Bahnhof Ramsen. Programm, Fahrplan und Preise auf der Website der Museumsbahn.",
+   "b": "https://www.etzwilen-singen.ch/2024/09/10/sonderfahrt-2026-12-12/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Courses de saint Nicolas et fenêtre de l’Avent à Ramsen",
+     "r": "Etzwilen–Ramsen–Singen",
+     "x": "Courses de saint Nicolas avec fenêtre de l’Avent en gare de Ramsen. Programme, horaire et prix sur le site du chemin de fer-musée."
+    },
+    "it": {
+     "t": "Corse di San Nicolao e finestra dell’Avvento a Ramsen",
+     "r": "Etzwilen–Ramsen–Singen",
+     "x": "Corse di San Nicolao con finestra dell’Avvento alla stazione di Ramsen. Programma, orario e prezzi sul sito della ferrovia museo."
+    },
+    "en": {
+     "t": "St Nicholas trips and Advent window in Ramsen",
+     "r": "Etzwilen–Ramsen–Singen",
+     "x": "St Nicholas trips with an Advent window at Ramsen station. Programme, timetable and fares on the museum railway’s website."
+    }
+   }
+  },
+  {
    "id": "etz-museumsbahnfahrten-2027",
    "o": "etz",
    "t": "Museumsbahnfahrten 2027",

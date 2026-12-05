@@ -425,7 +425,7 @@ const match=t=>{const o=OPS[t.o];
  if(st.th&&!cv&&!(t.th||[]).includes(st.th))return false;
  if(st.q&&!cv){const h=(t.t+" "+LT(t,"t")+" "+o.n+" "+t.r+" "+LT(t,"r")+" "+(t.x||"")+" "+(LT(t,"x")||"")).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
  return true};
-const chips=t=>{let c=t.art==="anlass"||!t.tr?`<span class="chip">${L("anlass")}</span>`:`<span class="chip ${t.tr==="Dampf"?"dampf":t.tr==="Elektro"?"elektro":""}">${TRL(t.tr)}</span>`;
+const chips=t=>{let c=t.art==="anlass"?`<span class="chip">${L("anlass")}</span>`:!t.tr?"":`<span class="chip ${t.tr==="Dampf"?"dampf":t.tr==="Elektro"?"elektro":""}">${TRL(t.tr)}</span>`;
  (t.th||[]).forEach(x=>c+=`<span class="chip">${THL(x)}</span>`);
  if(t.st==="voll")c+=`<span class="chip voll">${L("full")}</span>`;
  if(t.st==="zug")c+=`<span class="chip">${L("train")}</span>`;
@@ -483,7 +483,7 @@ const vDetail=id=>{const i=TID[id];if(i===undefined)return `<p class="empty">${L
  return `<div class="det"><a class="back bk" href="#liste">${L("back_s")}</a>
  <div class="chips">${chips(t)}</div><h2>${esc(tt)}${HR(t.o)?` <span class="hrb">Historic RhB</span>`:""}</h2><div class="meta">${esc(o.n)}</div>
  ${x?`<p class="desc" style="font-size:17px">${esc(x)}</p>`:""}
- <div class="facts"><div><span>${L("route")}</span><b>${esc(LT(t,"r"))}</b></div>${t.h?`<div><span>${L("dep")}</span><b>${tm(t)}</b></div>`:""}<div><span>${L("traction")}</span><b>${TRL(t.tr)}</b></div>${pr?`<div><span>${L("price")}</span><b>${esc(pr)}</b></div>`:""}</div>
+ <div class="facts"><div><span>${L("route")}</span><b>${esc(LT(t,"r"))}</b></div>${t.h?`<div><span>${L("dep")}</span><b>${tm(t)}</b></div>`:""}${t.tr?`<div><span>${L("traction")}</span><b>${TRL(t.tr)}</b></div>`:""}${pr?`<div><span>${L("price")}</span><b>${esc(pr)}</b></div>`:""}</div>
  <h3 style="margin:0">${t.rg?L("season"):t.d.length>1?L("dates"):L("date")}</h3><div class="dates">${dates}</div>
  <div class="acts"><a class="btn p it" href="${t.b}">${L("info_t")}</a>
  ${past?"":`<button class="btn" id="icsb">${L("cal")} (${fd(nd)})</button>`}
