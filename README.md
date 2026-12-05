@@ -18,7 +18,7 @@ Pilotbetrieb unter https://fahrplan.belimmo.ch (für Suchmaschinen gesperrt). Ge
 
 - `stand`: Datum der letzten Prüfung (JJJJ-MM-TT)
 - `veranstalter`: Kürzel → `n` Name, `k` Kanton(e), `w` Website, `p` übliches Angebot, `hr` true = gehört zu Historic RhB (rot hervorgehoben), `geo` Liste von [Breite, Länge] der wichtigsten Stationen für die schematische Karte
-- `fahrten`: Liste der Veranstaltungen (Fahrten und andere Anlässe; auf der Webseite unter «Veranstaltungen»)
+- `fahrten`: Liste der Veranstaltungen (Fahrten und andere Anlässe; auf der Webseite unter «Events»)
   - `art` optional: `anlass` für Veranstaltungen ohne Fahrt (z. B. Tag der offenen Tür, Ausstellung, Vortrag, Museumstag, öffentlicher Werkstattbesuch, Fest); fehlt das Feld, ist es eine Fahrt. Bei `anlass` steht in `r` der Ort, `tr` entfällt.
   - `id` feste Kennung für die Detailseite (#fahrt-id); einmal vergeben nie ändern, da Links geteilt werden
   - `o` Kürzel des Veranstalters, `t` Titel, `r` Strecke
