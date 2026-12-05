@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -907,6 +907,31 @@
     },
     "en": {
      "p": "Coordinates the Albula/Bernina UNESCO World Heritage site."
+    }
+   }
+  },
+  "hrhb": {
+   "n": "Verein Historic RhB (Dachverband)",
+   "k": "GR",
+   "w": "https://www.historic-rhb.ch/events-und-fahrten.html",
+   "p": "Dachverband der Vereine und Stiftungen von Historic RhB mit Sitz in Bergün; organisiert eigene Anlässe wie das internationale Modellbahntreffen.",
+   "geo": [
+    [
+     46.6297,
+     9.7456
+    ]
+   ],
+   "hr": true,
+   "mit": "hrhb",
+   "i18n": {
+    "fr": {
+     "p": "Organisation faîtière des associations et fondations de Historic RhB, basée à Bergün ; organise ses propres manifestations, comme la rencontre internationale de modélisme ferroviaire."
+    },
+    "it": {
+     "p": "Associazione mantello delle associazioni e fondazioni di Historic RhB con sede a Bergün; organizza propri eventi come l’incontro internazionale di fermodellismo."
+    },
+    "en": {
+     "p": "Umbrella organisation of the Historic RhB associations and foundations, based in Bergün; organises its own events such as the international model railway meeting."
     }
    }
   }
@@ -2778,6 +2803,165 @@
      "r": "Zurich–Bern–Brig–Domodossola–Milan",
      "x": "Journey in the historic TEE trainset RAe TEE II 1053 via Bern and the Simplon to Milan, with a reserved first-class seat and a three-course meal. Date and times to be confirmed by spring 2027; tickets from spring 2027 via Ticketcorner.",
      "pr": "1st class return CHF 899, one way CHF 549"
+    }
+   }
+  },
+  {
+   "id": "hrhb-modellbahntreffen-berguen-2027",
+   "o": "hrhb",
+   "art": "anlass",
+   "t": "2. grosses internationales Modellbahntreffen Bergün",
+   "d": [
+    "2027-05-28",
+    "2027-05-29",
+    "2027-05-30"
+   ],
+   "h": "10.00",
+   "r": "Bergün: Platz der Bahnfreunde, Bahnmuseum Albula, Ortsmuseum und Mehrzweckhalle",
+   "th": [
+    "Familie"
+   ],
+   "x": "Modellbahnausstellung mit Ausstellern aus dem In- und Ausland an mehreren Orten im Dorf, täglich 10 bis 17 Uhr. Weitere Informationen und Vorverkauf ab Februar 2027; vergünstigtes Kombi-Angebot mit RailAway.",
+   "pr": "CHF 15, Kinder 6–16 Jahre CHF 11, unter 6 Jahren gratis",
+   "b": "https://www.historic-rhb.ch/eventreader/75.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "2e grande rencontre internationale de modélisme ferroviaire à Bergün",
+     "r": "Bergün : Platz der Bahnfreunde, musée ferroviaire de l’Albula, musée local et salle polyvalente",
+     "x": "Exposition de modélisme ferroviaire avec des exposants de Suisse et de l’étranger en plusieurs lieux du village, tous les jours de 10 h à 17 h. Informations et prévente dès février 2027 ; offre combinée à prix réduit avec RailAway.",
+     "pr": "CHF 15, enfants de 6 à 16 ans CHF 11, gratuit pour les moins de 6 ans"
+    },
+    "it": {
+     "t": "2° grande incontro internazionale di fermodellismo a Bergün",
+     "r": "Bergün: Platz der Bahnfreunde, Museo ferroviario dell’Albula, museo locale e sala multiuso",
+     "x": "Esposizione di fermodellismo con espositori dalla Svizzera e dall’estero in diversi luoghi del paese, tutti i giorni dalle 10 alle 17. Informazioni e prevendita da febbraio 2027; offerta combinata scontata con RailAway.",
+     "pr": "CHF 15, bambini 6–16 anni CHF 11, gratis sotto i 6 anni"
+    },
+    "en": {
+     "t": "2nd large international model railway meeting in Bergün",
+     "r": "Bergün: Platz der Bahnfreunde, Albula Railway Museum, local museum and multi-purpose hall",
+     "x": "Model railway exhibition with exhibitors from Switzerland and abroad at several venues in the village, daily 10 am to 5 pm. Further information and advance sales from February 2027; discounted combined offer with RailAway.",
+     "pr": "CHF 15, children aged 6–16 CHF 11, under 6 free"
+    }
+   }
+  },
+  {
+   "id": "sbbh-sbb-railshow-2027",
+   "o": "sbbh",
+   "art": "anlass",
+   "t": "SBB Railshow – 125 Jahre SBB",
+   "d": [
+    "2027-05-29",
+    "2027-05-30"
+   ],
+   "h": "09.00",
+   "r": "Rangierbahnhof Limmattal (Dietikon/Spreitenbach)",
+   "th": [
+    "Familie"
+   ],
+   "x": "Grosses Bahnfest zum 125-Jahr-Jubiläum der SBB mit einer Parade historischer und moderner Fahrzeuge und einem Rahmenprogramm für Gross und Klein. Zutritt nur mit Ticket, Anreise mit dem öffentlichen Verkehr.",
+   "pr": "CHF 20, Kinder 6–16 Jahre CHF 10",
+   "b": "https://sbbhistoric.ch/produkt/sbb-railshow-270529/",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "SBB Railshow – 125 ans des CFF",
+     "r": "Gare de triage du Limmattal (Dietikon/Spreitenbach)",
+     "x": "Grande fête ferroviaire pour les 125 ans des CFF, avec une parade de véhicules historiques et modernes et un programme pour petits et grands. Entrée uniquement avec billet, accès en transports publics.",
+     "pr": "CHF 20, enfants de 6 à 16 ans CHF 10"
+    },
+    "it": {
+     "t": "SBB Railshow – 125 anni FFS",
+     "r": "Stazione di smistamento del Limmattal (Dietikon/Spreitenbach)",
+     "x": "Grande festa ferroviaria per i 125 anni delle FFS, con una parata di veicoli storici e moderni e un programma per grandi e piccini. Accesso solo con biglietto, arrivo con i mezzi pubblici.",
+     "pr": "CHF 20, bambini 6–16 anni CHF 10"
+    },
+    "en": {
+     "t": "SBB Railshow – 125 years of SBB",
+     "r": "Limmattal marshalling yard (Dietikon/Spreitenbach)",
+     "x": "Major railway festival for SBB’s 125th anniversary, with a parade of historic and modern rolling stock and a programme for all ages. Admission by ticket only; travel by public transport.",
+     "pr": "CHF 20, children aged 6–16 CHF 10"
+    }
+   }
+  },
+  {
+   "id": "sbbh-erlebnis-depot-erstfeld-2027",
+   "o": "sbbh",
+   "art": "anlass",
+   "t": "Erlebnis Depot Erstfeld",
+   "d": [
+    "2027-04-03",
+    "2027-05-01",
+    "2027-06-05",
+    "2027-07-03",
+    "2027-08-07"
+   ],
+   "h": "10.00",
+   "r": "Depot Erstfeld (Treffpunkt Lindenstrasse 32, Erstfeld)",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Tag im historischen Depot mit der Ausstellung «Berg. Strecke.» zur Gotthardstrecke, einer Fahrzeugführung am Nachmittag und kostenlosen Lokbewegungen am Vormittag. Ohne Anmeldung, beschränkte Plätze; Shuttle ab Treffpunkt.",
+   "pr": "Ausstellung CHF 10, Führung CHF 15, Lokbewegungen gratis",
+   "b": "https://sbbhistoric.ch/produkt/erlebnis-depot-erstfeld-270403/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Découverte du dépôt d’Erstfeld",
+     "r": "Dépôt d’Erstfeld (rendez-vous Lindenstrasse 32, Erstfeld)",
+     "x": "Journée au dépôt historique avec l’exposition «Berg. Strecke.» sur la ligne du Gothard, une visite guidée des véhicules l’après-midi et des mouvements de locomotives gratuits le matin. Sans inscription, places limitées ; navette depuis le point de rendez-vous.",
+     "pr": "Exposition CHF 10, visite guidée CHF 15, mouvements de locomotives gratuits"
+    },
+    "it": {
+     "t": "Esperienza deposito di Erstfeld",
+     "r": "Deposito di Erstfeld (ritrovo Lindenstrasse 32, Erstfeld)",
+     "x": "Giornata nel deposito storico con la mostra «Berg. Strecke.» sulla linea del Gottardo, una visita guidata ai veicoli nel pomeriggio e movimenti di locomotive gratuiti al mattino. Senza iscrizione, posti limitati; navetta dal punto di ritrovo.",
+     "pr": "Mostra CHF 10, visita guidata CHF 15, movimenti di locomotive gratuiti"
+    },
+    "en": {
+     "t": "Erstfeld depot experience",
+     "r": "Erstfeld depot (meeting point Lindenstrasse 32, Erstfeld)",
+     "x": "A day at the historic depot with the «Berg. Strecke.» exhibition on the Gotthard line, a guided rolling-stock tour in the afternoon and free locomotive movements in the morning. No booking needed, limited places; shuttle from the meeting point.",
+     "pr": "Exhibition CHF 10, guided tour CHF 15, locomotive movements free"
+    }
+   }
+  },
+  {
+   "id": "emb-oeffentliche-fahrtage-2027",
+   "o": "emb",
+   "t": "Öffentliche Fahrtage 2027",
+   "d": [
+    "2027-03-29",
+    "2027-05-09",
+    "2027-06-12",
+    "2027-06-13",
+    "2027-07-11",
+    "2027-08-08",
+    "2027-09-12",
+    "2027-10-10"
+   ],
+   "r": "Huttwil–Sumiswald-Grünen–Wasen i.E.",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Die Museumsbahn fährt 2027 an rund einem Sonntag pro Monat, teils mit Themen wie Saisonstart an Ostern, Muttertagsbrunch, Gotthelfmärit Sumiswald (12.6.) oder slowUp (12.9., nur Sumiswald-Grünen–Huttwil). Details und Preise folgen.",
+   "b": "https://emmentalbahn.ch/index.php/fahrplaene",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Journées de circulation publiques 2027",
+     "x": "Le train-musée circule en 2027 environ un dimanche par mois, parfois avec un thème : ouverture de saison à Pâques, brunch de la fête des mères, Gotthelfmärit à Sumiswald (12.6) ou slowUp (12.9, seulement Sumiswald-Grünen–Huttwil). Détails et prix suivront."
+    },
+    "it": {
+     "t": "Giornate di circolazione pubbliche 2027",
+     "x": "Nel 2027 la ferrovia museo circola circa una domenica al mese, talvolta con un tema: apertura della stagione a Pasqua, brunch per la festa della mamma, Gotthelfmärit a Sumiswald (12.6) o slowUp (12.9, solo Sumiswald-Grünen–Huttwil). Dettagli e prezzi seguiranno."
+    },
+    "en": {
+     "t": "Public operating days 2027",
+     "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
     }
    }
   }

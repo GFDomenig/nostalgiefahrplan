@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quellen": {
   "stiftung": {
    "n": "Stiftung Bahnkultur RhB",
@@ -66,6 +66,31 @@
     }
    },
    "a": "2026-11-22"
+  },
+  {
+   "q": [
+    "gc"
+   ],
+   "t": "Fünf Jahre ohne Ge 6/6 II im Betrieb",
+   "d": "2026-12-04",
+   "x": "Die Stiftung erinnert daran, dass Ende November 2021 die letzten betriebsfähigen Ge 6/6 II der RhB ausgemustert wurden.",
+   "u": "https://www.gruen-und-chrom.ch",
+   "s": "v",
+   "a": "2026-12-05",
+   "i18n": {
+    "fr": {
+     "t": "Cinq ans sans Ge 6/6 II en service",
+     "x": "La fondation rappelle que les dernières Ge 6/6 II des RhB encore en état de marche ont été retirées du service fin novembre 2021."
+    },
+    "it": {
+     "t": "Cinque anni senza Ge 6/6 II in servizio",
+     "x": "La fondazione ricorda che a fine novembre 2021 le ultime Ge 6/6 II della Ferrovia retica ancora in esercizio sono state ritirate dal servizio."
+    },
+    "en": {
+     "t": "Five years without a Ge 6/6 II in service",
+     "x": "The foundation recalls that the RhB’s last operational Ge 6/6 II locomotives were withdrawn at the end of November 2021."
+    }
+   }
   },
   {
    "q": [
