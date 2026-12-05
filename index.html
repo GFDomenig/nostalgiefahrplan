@@ -273,9 +273,9 @@ footer p{max-width:80ch;margin:6px 0}footer .frow{display:flex;gap:6px 18px;alig
 @media(max-width:600px){
  .brand{position:static}
  .brand img.logo{position:absolute;top:14px;right:14px;width:58px;z-index:2}
- .langs{position:absolute;z-index:3;right:12px;bottom:12px;top:auto;gap:2px;padding:4px}
+ .langs{position:absolute;z-index:3;right:12px;bottom:34px;top:auto;gap:2px;padding:4px}
  .herotext{max-width:calc(100% - 100px)}
- .credit{left:12px;right:auto;bottom:66px;max-width:calc(100% - 24px)}
+ .credit{left:auto!important;right:12px!important;bottom:6px!important;max-width:calc(100% - 24px)!important;font-size:12px}
 }
 @media(max-width:720px){.tlinks{flex:1 1 auto!important;justify-content:space-between}.tlinks a{font-size:20px;padding:9px 2px}.tlinks a.mitl{padding:5px 5px;border-color:rgba(255,255,255,.25)}.tbrand img{width:32px!important;height:32px!important}.topin{gap:10px!important}}@media(max-width:410px){.tlinks a{font-size:19px;padding:9px 1px}}
 @media(max-width:380px){.tlinks a{font-size:18px;padding:9px 0}.tbrand img{width:28px!important;height:28px!important}.topin{gap:7px!important}}
@@ -392,7 +392,7 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a|
  let k=kind(a.href);if(k==="int")return;if(a.dataset.ext)k="ext";
  if(k==="emb"){e.preventDefault();openOv(a.href)}else if(k==="ext"&&!noask){e.preventDefault();openDlg(a.href)}else{a.target="_blank";a.rel="noopener"}},false);
 const statics=()=>{document.documentElement.lang=LG==="de"?"de-CH":LG;
- document.querySelectorAll("[data-i]").forEach(e=>e.textContent=L(e.dataset.i));
+ document.querySelectorAll("[data-i]").forEach(e=>{const t=L(e.dataset.i);e.textContent=e.classList.contains("credit")&&t.includes("©")?t.slice(t.indexOf("©")):t});
  document.getElementById("heroimg").alt=L("alt");document.getElementById("top").setAttribute("aria-label",L("nav_aria"));document.getElementById("logo").alt=L("logo");
  document.getElementById("q").placeholder=L("q");document.getElementById("q").setAttribute("aria-label",L("q"));
  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===LG));
@@ -628,7 +628,7 @@ document.getElementById("dayx").onclick=closeDay;dayw.addEventListener("click",e
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!dayw.hidden&&document.getElementById("dlgw").hidden)closeDay()});
 var LASTSEC;let PEND=null;document.addEventListener("click",e=>{const a=e.target.closest("a[data-g]");if(a)PEND=a.dataset.g},true);
 const HERO={def:{f:"titel",w:[800,1200,2400],c:"credit",pos:"62% 58%"},news:{f:"news",w:[800,1200,2400],c:"credit_news",pos:"50% 72%"},fahrten:{f:"fahrten",w:[800,1200,2400],c:"credit_fahrten",pos:"55% 60%"},ueber:{f:"ueber",w:[800,1144],c:"credit_ueber",pos:"50% 62%",nodark:1},fz:{f:"fz",w:[800,1144],c:"credit_fz",pos:"60% 55%"},mit:{f:"mit",w:[800,1182],c:"credit_mit",pos:"40% 62%",nodark:1}};
-const setHero=sec=>{const h=HERO[sec]||HERO.def,i=document.getElementById("heroimg");const ss=h.w.map(w=>`img/${h.f}-${w}.jpg ${w}w`).join(", ");if(i.getAttribute("srcset")!==ss){i.setAttribute("srcset",ss);i.src=`img/${h.f}-${h.w[1]||h.w[0]}.jpg`}i.style.objectPosition=h.pos;document.querySelector(".hero").classList.toggle("nodark",!!h.nodark);const c=document.querySelector(".hero .credit");c.dataset.i=h.c;c.textContent=L(h.c)};
+const setHero=sec=>{const h=HERO[sec]||HERO.def,i=document.getElementById("heroimg");const ss=h.w.map(w=>`img/${h.f}-${w}.jpg ${w}w`).join(", ");if(i.getAttribute("srcset")!==ss){i.setAttribute("srcset",ss);i.src=`img/${h.f}-${h.w[1]||h.w[0]}.jpg`}i.style.objectPosition=h.pos;document.querySelector(".hero").classList.toggle("nodark",!!h.nodark);const c=document.querySelector(".hero .credit");c.dataset.i=h.c;const ct=L(h.c);c.textContent=ct.includes("©")?ct.slice(ct.indexOf("©")):ct};
 let MIT=null;
 const b64=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
 const unlock=async pw=>{const e=await fetch("data/mitglieder.enc.json",{cache:"no-cache"}).then(r=>r.json());const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
