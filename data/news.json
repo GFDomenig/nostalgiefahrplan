@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06",
+ "stand": "2026-12-07",
  "quellen": {
   "stiftung": {
    "n": "Stiftung Bahnkultur RhB",
@@ -116,6 +116,31 @@
     }
    },
    "a": "2026-11-29"
+  },
+  {
+   "q": [
+    "club1889"
+   ],
+   "d": "2026-11-29",
+   "t": "Lok-1-Seite «Rhætia» vollständig überarbeitet",
+   "x": "Zum Abschluss der Hauptrevision der Dampflok Nr. 1 «Rhætia» hat der Club 1889 deren Seite auf seiner Website neu gestaltet. Sie bündelt Geschichte, Depotberichte und den Revisionsbericht der RhB-Hauptwerkstätte und dankt Freiwilligen, Gönnern und Sponsoren.",
+   "u": "https://club1889.ch/rhaetia-einweihung/detailview/page/146123",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Page de la loco n° 1 «Rhætia» entièrement remaniée",
+     "x": "Pour marquer la fin de la révision générale de la locomotive à vapeur n° 1 «Rhætia», le Club 1889 a refait la page qui lui est consacrée sur son site. Elle réunit l’histoire, les rapports du dépôt et le rapport de révision de l’atelier principal des RhB, et remercie bénévoles, donateurs et sponsors."
+    },
+    "it": {
+     "t": "Pagina della loco n. 1 «Rhætia» completamente rinnovata",
+     "x": "Per la conclusione della revisione generale della locomotiva a vapore n. 1 «Rhætia», il Club 1889 ha rifatto la pagina dedicata sul proprio sito. Raccoglie storia, rapporti del deposito e il rapporto di revisione dell’officina principale della RhB e ringrazia volontari, sostenitori e sponsor."
+    },
+    "en": {
+     "t": "Loco No. 1 «Rhætia» page fully revised",
+     "x": "To mark the completion of the major overhaul of steam locomotive No. 1 «Rhætia», Club 1889 has redesigned its page on the club website. It brings together the history, depot reports and the RhB main workshop’s overhaul report, and thanks volunteers, patrons and sponsors."
+    }
+   },
+   "a": "2026-12-07"
   },
   {
    "q": [
