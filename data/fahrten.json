@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05",
+ "stand": "2026-12-07",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -3030,6 +3030,40 @@
     "en": {
      "t": "Public operating days 2027",
      "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
+    }
+   }
+  },
+  {
+   "id": "bma-adventsfenster-2026",
+   "o": "bma",
+   "art": "anlass",
+   "t": "Adventsfenster im Bahnmuseum Albula",
+   "d": [
+    "2026-12-10"
+   ],
+   "r": "Bergün: Bahnmuseum Albula",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Das Bahnmuseum Albula gestaltet eines der Bergüner Adventsfenster. Die Fenster im Dorf werden gemäss Bergün Filisur Tourismus jeweils um 17.30 Uhr mit einem kleinen Apéro eröffnet; Einzelheiten beim Museum.",
+   "b": "https://www.myswitzerland.com/en/experiences/events/adventsfenster-bahnmuseum-albula/",
+   "s": "d",
+   "i18n": {
+    "fr": {
+     "t": "Fenêtre de l’Avent au Bahnmuseum Albula",
+     "r": "Bergün : Bahnmuseum Albula",
+     "x": "Le Bahnmuseum Albula décore l’une des fenêtres de l’Avent de Bergün. Selon Bergün Filisur Tourismus, les fenêtres du village sont inaugurées à 17 h 30 avec un petit apéritif ; détails auprès du musée."
+    },
+    "it": {
+     "t": "Finestra dell’Avvento al Bahnmuseum Albula",
+     "r": "Bergün: Bahnmuseum Albula",
+     "x": "Il Bahnmuseum Albula allestisce una delle finestre dell’Avvento di Bergün. Secondo Bergün Filisur Tourismus le finestre del paese vengono inaugurate alle 17.30 con un piccolo aperitivo; dettagli presso il museo."
+    },
+    "en": {
+     "t": "Advent window at the Albula Railway Museum",
+     "r": "Bergün: Albula Railway Museum",
+     "x": "The Albula Railway Museum hosts one of Bergün’s Advent windows. According to Bergün Filisur Tourismus, the village windows are opened at 5.30 pm with a small aperitif; details from the museum."
     }
    }
   }
