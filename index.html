@@ -133,7 +133,7 @@ h2 .hrb{font-size:15px;padding:5px 9px;top:-6px}
 .dayd .dh{display:flex;align-items:center;gap:12px;justify-content:space-between;position:sticky;top:-18px;background:var(--bg);padding:6px 0;z-index:1}
 .dayd .dh h2{margin:0}
 .dayd .x{border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:var(--ink);padding:0 4px}
-.calnav{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.calnav{display:flex;align-items:center;gap:8px;margin-bottom:12px}.calnav.bot{justify-content:flex-end;margin:16px 0 4px}
 .calnav b{font:600 26px "Barlow Condensed",sans-serif;flex:1;line-height:1.15;order:-1}
 .calnav button{background:var(--red);border:1px solid var(--red);color:#fff;border-radius:6px;height:43px;width:160px;padding:0 12px;font:600 15px/1.2 Barlow,sans-serif;cursor:pointer}.calnav button:hover{background:#b81715;border-color:#b81715}
 @media(max-width:700px){.calnav{flex-wrap:wrap}.calnav button{flex:1 1 0;width:auto}.calnav b{flex-basis:100%;order:1}}
@@ -460,7 +460,7 @@ const calM=(y,m)=>{const first=new Date(y,m,1),off=(first.getDay()+6)%7,days=new
  for(let d=1;d<=days;d++){const l=[...new Set(byDay[d]||[])],ds=`${y}-${String(m+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`,mx=l.length>4?3:4;g+=`<div${l.length?` class="hd" data-ds="${ds}" data-l="${l.join(",")}"`:""}><span class="n">${d}</span>${l.slice(0,mx).map(i=>`<button class="ce" data-i="${i}" title="${esc(LT(T[i],"t"))}">${esc(calT(T[i]))}</button>`).join("")}${l.length>mx?`<button class="calmore" data-ds="${ds}" aria-label="${esc(L("cal_all"))}">+${l.length-mx}</button>`:""}</div>`}
  const mn=MO()[m];return `<h2 class="month calm">${mn.charAt(0).toUpperCase()+mn.slice(1)} ${y}</h2><div class="cal">${g}</div>`};
 const vCal=()=>{const y=st.cm.getFullYear(),m=st.cm.getMonth(),n=new Date(y,m+1,1),M=MO(),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
- return `<div class="calnav"><button id="pm">${L("prev")}</button><b>${cap(M[m])} ${y} – ${cap(M[n.getMonth()])} ${n.getFullYear()}</b><button id="nm">${L("next_m")}</button></div>${calM(y,m)}${calM(n.getFullYear(),n.getMonth())}<div id="cdet"></div>`};
+ return `<div class="calnav"><button id="pm" class="pmb">${L("prev")}</button><b>${cap(M[m])} ${y} – ${cap(M[n.getMonth()])} ${n.getFullYear()}</b><button id="nm" class="nmb">${L("next_m")}</button></div>${calM(y,m)}${calM(n.getFullYear(),n.getMonth())}<div class="calnav bot"><button class="pmb">${L("prev")}</button><button class="nmb">${L("next_m")}</button></div><div id="cdet"></div>`};
 const nDate=n=>n.dl?n.dl:n.d?fd(n.d)+pd(n.d).getFullYear():"";
 const nSrc=n=>n.q.map(k=>NQ[k]?NQ[k].n:k).join(" · ");
 const nLogo=k=>{const o=OK[k];return o&&o.lg?`<img src="${o.lg}" alt="">`:`<span class="nlg">${esc(o?o.ab:k)}</span>`};
@@ -617,8 +617,8 @@ const render=()=>{const v=document.getElementById("view");
  if(st.v==="fahrzeuge"&&PEND){const h=document.getElementById("fzg-"+PEND);PEND=null;if(h){const b=document.querySelector(".bar"),off=document.getElementById("top").offsetHeight+(getComputedStyle(b).display==="none"||getComputedStyle(b).position!=="sticky"?0:b.offsetHeight);window.scrollTo({top:h.getBoundingClientRect().top+scrollY-off-12})}}
  if(isM)bindMit();
  const oc0=document.getElementById("opclr");if(oc0)oc0.onclick=()=>{st.op="";document.getElementById("op").value="";render()};
- if(st.v==="kalender"){document.getElementById("pm").onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()-1,1);render()};
-  document.getElementById("nm").onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()+1,1);render()};
+ if(st.v==="kalender"){v.querySelectorAll(".pmb").forEach(b=>b.onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()-1,1);render()});
+  v.querySelectorAll(".nmb").forEach(b=>b.onclick=()=>{st.cm=new Date(st.cm.getFullYear(),st.cm.getMonth()+1,1);render()});
   const PH=matchMedia("(max-width:700px)");
   v.querySelectorAll(".cal .hd").forEach(c=>c.onclick=e=>{if(!PH.matches&&!e.target.closest(".calmore"))return;e.stopPropagation();openDay(c)});
   v.querySelectorAll(".cal button.ce").forEach(b=>b.onclick=()=>{if(PH.matches)return;const i=+b.dataset.i,oc=OCC.find(o=>o.i===i&&o.end>=TODAY)||OCC.find(o=>o.i===i);document.getElementById("cdet").innerHTML=tripHTML(oc)+more(T[i]);document.getElementById("cdet").scrollIntoView({behavior:"smooth",block:"nearest"})})}};
