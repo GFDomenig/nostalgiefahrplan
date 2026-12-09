@@ -2247,20 +2247,23 @@
    "kat": "gueter",
    "bj": "1959",
    "b": "rhb",
-   "st": "abg",
+   "st": "ausst",
    "col": "#8a8f94",
    "len": 7.79,
    "gr": "gueter",
-   "p": "Zweiachsiger Zementtransportwagen der RhB. Der Silowagen kam 1959 als OB1 8017 in Betrieb, hiess ab 1969 Uce 8017 und ab 2003 Uc 8017; seit 2014 trägt er die Bezeichnung Xc 931 21. Der Wagen ist zurzeit abgestellt und für Historic RhB designiert. Das Fahrzeug ist Eigentum der Rhätischen Bahn und wird unter ihrer Marke Historic RhB geführt.",
+   "p": "Zweiachsiger Zementtransportwagen der RhB. Der Silowagen kam 1959 als OB1 8017 in Betrieb, hiess ab 1969 Uce 8017 und ab 2003 Uc 8017; seit 2014 trägt er die Bezeichnung Xc 931 21. Der Wagen ist zurzeit leihweise im Verkehrshaus der Schweiz in Luzern ausgestellt; er ist für Historic RhB designiert. Das Fahrzeug ist Eigentum der Rhätischen Bahn und wird unter ihrer Marke Historic RhB geführt.",
    "i18n": {
     "fr": {
-     "p": "Wagon à deux essieux des RhB pour le transport de ciment. Ce wagon-silo fut mis en service en 1959 sous le numéro OB1 8017, s’appela Uce 8017 dès 1969 et Uc 8017 dès 2003 ; depuis 2014, il est désigné Xc 931 21. Le wagon est actuellement garé et désigné pour Historic RhB. Le véhicule appartient aux Chemins de fer rhétiques et circule sous leur marque Historic RhB."
+     "p": "Wagon à deux essieux des RhB pour le transport de ciment. Ce wagon-silo fut mis en service en 1959 sous le numéro OB1 8017, s’appela Uce 8017 dès 1969 et Uc 8017 dès 2003 ; depuis 2014, il est désigné Xc 931 21. Le wagon est actuellement exposé en prêt au Musée suisse des transports à Lucerne ; il est désigné pour Historic RhB. Le véhicule appartient aux Chemins de fer rhétiques et circule sous leur marque Historic RhB.",
+     "stx": "Musée suisse des transports, Lucerne (prêt)"
     },
     "it": {
-     "p": "Carro a due assi della RhB per il trasporto di cemento. Il carro silo entrò in servizio nel 1959 come OB1 8017, dal 1969 si chiamò Uce 8017 e dal 2003 Uc 8017; dal 2014 è designato Xc 931 21. Il carro è attualmente accantonato e designato per Historic RhB. Il veicolo è di proprietà della Ferrovia retica e circola con il suo marchio Historic RhB."
+     "p": "Carro a due assi della RhB per il trasporto di cemento. Il carro silo entrò in servizio nel 1959 come OB1 8017, dal 1969 si chiamò Uce 8017 e dal 2003 Uc 8017; dal 2014 è designato Xc 931 21. Il carro è attualmente esposto in prestito al Museo svizzero dei trasporti di Lucerna ed è designato per Historic RhB. Il veicolo è di proprietà della Ferrovia retica e circola con il suo marchio Historic RhB.",
+     "stx": "Museo svizzero dei trasporti, Lucerna (in prestito)"
     },
     "en": {
-     "p": "Two-axle cement wagon of the RhB. The silo wagon entered service in 1959 as OB1 8017, became Uce 8017 in 1969 and Uc 8017 in 2003; since 2014 it has been designated Xc 931 21. The wagon is currently stored and designated for Historic RhB. The vehicle is owned by the Rhaetian Railway and runs under its Historic RhB brand."
+     "p": "Two-axle cement wagon of the RhB. The silo wagon entered service in 1959 as OB1 8017, became Uce 8017 in 1969 and Uc 8017 in 2003; since 2014 it has been designated Xc 931 21. The wagon is currently on loan for display at the Swiss Museum of Transport in Lucerne and is designated for Historic RhB. The vehicle is owned by the Rhaetian Railway and runs under its Historic RhB brand.",
+     "stx": "Swiss Museum of Transport, Lucerne (on loan)"
     }
    },
    "m": [
@@ -2271,7 +2274,8 @@
    "zu": "hrhb",
    "img": "img/fz/uce-8017",
    "imgc": "U. Finke",
-   "hst": "Flug- und Fahrzeugwerke Altenrhein (FFA) / Maschinenbau und Bahnbedarf (MBA), Dübendorf"
+   "hst": "Flug- und Fahrzeugwerke Altenrhein (FFA) / Maschinenbau und Bahnbedarf (MBA), Dübendorf",
+   "stx": "Verkehrshaus der Schweiz, Luzern (Leihgabe)"
   },
   {
    "id": "os-8658",
