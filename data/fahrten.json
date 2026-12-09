@@ -3073,12 +3073,12 @@
    "d": [
     "2027-03-05"
    ],
-   "r": "Zollikofen–Biel–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Biel–Zollikofen",
+   "r": "Zollikofen–Biel–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Biel–Zollikofen, zurück 20.57",
    "tr": "Elektro",
    "th": [
     "Kulinarik"
    ],
-   "x": "Abendfahrt im historischen Triebwagen der BLS-Stiftung mit Apéro, Treberwurst-Essen, Weinbegleitung und Dessert an Bord. Ein- und Ausstieg nur in Zollikofen und Biel.",
+   "x": "Abendfahrt im historischen Triebwagen der BLS-Stiftung mit Apéro, Treberwurst-Essen, Weinbegleitung und Dessert an Bord; Biel ab 18.01, zurück 20.26. Ein- und Ausstieg nur in Zollikofen und Biel.",
    "pr": "CHF 150",
    "b": "https://shop.e-guma.ch/bls-stiftung/de/events/treberwurst-im-blauen-pfeil-2996910",
    "s": "v",
@@ -3086,23 +3086,24 @@
    "i18n": {
     "fr": {
      "t": "Voyage saucisse au marc en «Flèche bleue» 2027",
-     "r": "Zollikofen–Bienne–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Bienne–Zollikofen",
-     "x": "Course du soir dans l’automotrice historique de la Fondation BLS avec apéritif, repas de saucisse au marc, accord mets-vins et dessert à bord. Montée et descente uniquement à Zollikofen et Bienne.",
+     "r": "Zollikofen–Bienne–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Bienne–Zollikofen, retour 20.57",
+     "x": "Course du soir dans l’automotrice historique de la Fondation BLS avec apéritif, repas de saucisse au marc, accord mets-vins et dessert à bord ; départ de Bienne 18.01, retour 20.26. Montée et descente uniquement à Zollikofen et Bienne.",
      "pr": "CHF 150"
     },
     "it": {
      "t": "Viaggio della salsiccia al marc con la «Freccia blu» 2027",
-     "r": "Zollikofen–Bienne–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Bienne–Zollikofen",
-     "x": "Corsa serale nell’automotrice storica della Fondazione BLS con aperitivo, cena a base di salsiccia al marc, vini abbinati e dessert a bordo. Salita e discesa solo a Zollikofen e Bienne.",
+     "r": "Zollikofen–Bienne–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Bienne–Zollikofen, ritorno 20.57",
+     "x": "Corsa serale nell’automotrice storica della Fondazione BLS con aperitivo, cena a base di salsiccia al marc, vini abbinati e dessert a bordo; partenza da Bienne 18.01, ritorno 20.26. Salita e discesa solo a Zollikofen e Bienne.",
      "pr": "CHF 150"
     },
     "en": {
      "t": "Treberwurst trip on the «Blue Arrow» 2027",
-     "r": "Zollikofen–Biel–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Biel–Zollikofen",
-     "x": "Evening trip in the BLS Foundation’s historic railcar with aperitif, Treberwurst dinner, paired wines and dessert on board. Boarding and alighting only at Zollikofen and Biel.",
+     "r": "Zollikofen–Biel–Vallon de Saint-Imier–La Chaux-de-Fonds–Neuchâtel–Biel–Zollikofen, return 20.57",
+     "x": "Evening trip in the BLS Foundation’s historic railcar with aperitif, Treberwurst dinner, paired wines and dessert on board; Biel dep. 18.01, return 20.26. Boarding and alighting only at Zollikofen and Biel.",
      "pr": "CHF 150"
     }
-   }
+   },
+   "h": "17.31"
   }
  ]
 }
