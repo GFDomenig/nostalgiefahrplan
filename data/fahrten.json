@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -1268,7 +1268,7 @@
     "Familie"
    ],
    "x": "Fahrt dem Inn entlang durchs Engadin; 1. Klasse im Belle-Époque-Coupé ab CHF 22 Aufpreis.",
-   "b": "https://www.rhb.ch/en/nostalgic-trips/steam-trainride-scuol/",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/dampfzug-engadin-scuol/",
    "s": "v",
    "id": "rhb-engadiner-dampffahrt-nach-scuol",
    "i18n": {
@@ -1302,7 +1302,7 @@
    ],
    "x": "Mit G 4/5 108; Mittagshalt in Zernez.",
    "pr": "2026: CHF 90, Halbtax/GA CHF 70",
-   "b": "https://www.rhb.ch/en/nostalgic-trips/steam-train-ride-zernez/",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/dampfzug-engadin-zernez/",
    "s": "v",
    "id": "rhb-engadiner-dampffahrt-nach-zernez",
    "i18n": {
