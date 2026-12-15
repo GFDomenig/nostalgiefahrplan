@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-15",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -513,7 +513,7 @@
    "n": "Historische Mittel-Thurgau-Bahn",
    "k": "TG",
    "w": "https://www.mthb.ch",
-   "p": "«Mostindien-Express» am letzten Sonntag Mai–Oktober ab Romanshorn; Ausflüge mit dem «Thurgauer Zug». Billette im Zug, ohne GA/Halbtax.",
+   "p": "«Mostindien-Express» am letzten Sonntag April–Oktober ab Romanshorn; Ausflüge mit dem «Thurgauer Zug». Billette im Zug, ohne GA/Halbtax.",
    "geo": [
     [
      47.648,
@@ -531,13 +531,13 @@
    "hr": false,
    "i18n": {
     "fr": {
-     "p": "«Mostindien-Express» le dernier dimanche de mai à octobre depuis Romanshorn ; excursions avec le «Thurgauer Zug». Billets dans le train, sans AG/demi-tarif."
+     "p": "«Mostindien-Express» le dernier dimanche d’avril à octobre depuis Romanshorn ; excursions avec le «Thurgauer Zug». Billets dans le train, sans AG/demi-tarif."
     },
     "it": {
-     "p": "«Mostindien-Express» l’ultima domenica da maggio a ottobre da Romanshorn; gite con il «Thurgauer Zug». Biglietti sul treno, senza AG/metà-prezzo."
+     "p": "«Mostindien-Express» l’ultima domenica da aprile a ottobre da Romanshorn; gite con il «Thurgauer Zug». Biglietti sul treno, senza AG/metà-prezzo."
     },
     "en": {
-     "p": "«Mostindien-Express» on the last Sunday May–October from Romanshorn; excursions with the «Thurgauer Zug». Tickets on board, no GA/Half Fare."
+     "p": "«Mostindien-Express» on the last Sunday April–October from Romanshorn; excursions with the «Thurgauer Zug». Tickets on board, no GA/Half Fare."
     }
    }
   },
@@ -573,7 +573,7 @@
    "n": "Sursee-Triengen-Bahn",
    "k": "LU",
    "w": "https://www.sursee-triengen-bahn.ch",
-   "p": "Dampfzug am letzten Sonntag Mai–Oktober, Sursee ab 11.20, 14.20, 16.20 Uhr. Daten 2027 folgen.",
+   "p": "Dampfzug an einzelnen letzten Sonntagen im Monat, Sursee ab 11.20, 14.20, 16.20 Uhr. 2027 an fünf Tagen zwischen April und Oktober.",
    "geo": [
     [
      47.171,
@@ -587,13 +587,13 @@
    "hr": false,
    "i18n": {
     "fr": {
-     "p": "Train à vapeur le dernier dimanche de mai à octobre, départs de Sursee à 11.20, 14.20 et 16.20. Dates 2027 à suivre."
+     "p": "Train à vapeur certains derniers dimanches du mois, départs de Sursee à 11.20, 14.20 et 16.20. En 2027, cinq jours entre avril et octobre."
     },
     "it": {
-     "p": "Treno a vapore l’ultima domenica da maggio a ottobre, partenze da Sursee alle 11.20, 14.20 e 16.20. Date 2027 in arrivo."
+     "p": "Treno a vapore in alcune ultime domeniche del mese, partenze da Sursee alle 11.20, 14.20 e 16.20. Nel 2027 in cinque giorni tra aprile e ottobre."
     },
     "en": {
-     "p": "Steam train on the last Sunday May–October, departures from Sursee at 11.20, 14.20 and 16.20. 2027 dates to follow."
+     "p": "Steam train on selected last Sundays of the month, departures from Sursee at 11.20, 14.20 and 16.20. In 2027 on five days between April and October."
     }
    }
   },
@@ -1329,33 +1329,38 @@
    "d": [
     "2027-01-16"
    ],
-   "r": "Ostschweiz–Glarnerland",
+   "r": "Romanshorn–Winterthur–Zürich HB–Bilten/Glarus, zurück in Romanshorn 19.35",
    "tr": "Elektro",
    "th": [
     "Kulinarik"
    ],
-   "x": "Winterliche Nostalgiefahrt mit Glarner Spezialitäten.",
-   "b": "https://www.eurovapor.ch/fahrten-und-mehr/jahresprogramm-2026/glarnertag-2027/",
+   "x": "Winterfahrt im «Möhl’s Apfelsaft-Express» mit Mittagessen in Glarus, wahlweise mit Schoggimuseum in Bilten oder freiem Aufenthalt; die Schabziger-Führung ist ausgebucht. Zürich HB ab 09.15, Buchungsschluss 6. Januar 2027.",
+   "b": "https://www.eurovapor.ch/fahrten-und-mehr/jahresprogramm-2027/glarnertag-2027/",
    "s": "v",
    "st": "anm",
    "id": "ev-glarner-schabziger-und-schoggiland",
    "i18n": {
     "fr": {
      "t": "Schabziger et chocolat glaronais",
-     "r": "Suisse orientale–pays glaronais",
-     "x": "Voyage nostalgique hivernal avec spécialités glaronaises."
+     "r": "Romanshorn–Winterthour–Zurich HB–Bilten/Glaris, retour à Romanshorn 19.35",
+     "x": "Voyage hivernal dans le «Möhl’s Apfelsaft-Express» avec repas de midi à Glaris, au choix avec musée du chocolat à Bilten ou temps libre ; la visite Schabziger est complète. Départ de Zurich HB 9h15, réservation jusqu’au 6 janvier 2027.",
+     "pr": "dès CHF 120 (2e classe), repas compris"
     },
     "it": {
      "t": "Schabziger e cioccolato glaronesi",
-     "r": "Svizzera orientale–Glarona",
-     "x": "Viaggio nostalgico invernale con specialità glaronesi."
+     "r": "Romanshorn–Winterthur–Zurigo HB–Bilten/Glarona, ritorno a Romanshorn 19.35",
+     "x": "Viaggio invernale nel «Möhl’s Apfelsaft-Express» con pranzo a Glarona, a scelta con museo del cioccolato a Bilten o tempo libero; la visita Schabziger è esaurita. Partenza da Zurigo HB 9.15, prenotazione entro il 6 gennaio 2027.",
+     "pr": "da CHF 120 (2a classe), pranzo incluso"
     },
     "en": {
      "t": "Glarus Schabziger and chocolate",
-     "r": "Eastern Switzerland–Glarus",
-     "x": "Winter nostalgia trip with Glarus specialities."
+     "r": "Romanshorn–Winterthur–Zurich HB–Bilten/Glarus, back in Romanshorn 19.35",
+     "x": "Winter trip on the «Möhl’s Apfelsaft-Express» with lunch in Glarus, with a choice of the chocolate museum in Bilten or free time; the Schabziger tour is fully booked. Zurich HB dep. 09.15, book by 6 January 2027.",
+     "pr": "from CHF 120 (2nd class) incl. lunch"
     }
-   }
+   },
+   "h": "07.23",
+   "pr": "ab CHF 120 (2. Klasse) inkl. Mittagessen"
   },
   {
    "o": "rigi",
@@ -3106,6 +3111,552 @@
     }
    },
    "h": "17.31"
+  },
+  {
+   "id": "trac-attaque-du-train-vapeur-2027",
+   "o": "trac",
+   "t": "Dampfzug der Freiberge mit Zugüberfall 2027",
+   "d": [
+    "2027-05-15",
+    "2027-06-05",
+    "2027-08-28",
+    "2027-09-19",
+    "2027-09-25"
+   ],
+   "h": "13.20",
+   "r": "Pré-Petitjean–Saignelégier und zurück, an 16.30",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Dampffahrt durch die Freiberge mit inszeniertem Überfall durch Banditen; Zustieg auch in Saignelégier um 13.51. Reservation bei den Chemins de fer du Jura obligatorisch.",
+   "pr": "CHF 38, Halbtax/GA CHF 33, Kinder 6–16 CHF 19",
+   "b": "https://www.les-cj.ch/files/3/fiche-informative-attaque-du-train-vapeur-2027.pdf",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur des Franches-Montagnes avec attaque du train 2027",
+     "r": "Pré-Petitjean–Saignelégier et retour, arrivée 16.30",
+     "x": "Voyage à vapeur à travers les Franches-Montagnes avec attaque du train par des hors-la-loi ; montée possible aussi à Saignelégier à 13h51. Réservation obligatoire auprès des Chemins de fer du Jura.",
+     "pr": "CHF 38, demi-tarif/AG CHF 33, enfants 6–16 ans CHF 19"
+    },
+    "it": {
+     "t": "Treno a vapore delle Franches-Montagnes con assalto al treno 2027",
+     "r": "Pré-Petitjean–Saignelégier e ritorno, arrivo 16.30",
+     "x": "Viaggio a vapore nelle Franches-Montagnes con assalto inscenato dai banditi; salita possibile anche a Saignelégier alle 13.51. Prenotazione obbligatoria presso i Chemins de fer du Jura.",
+     "pr": "CHF 38, metà-prezzo/AG CHF 33, ragazzi 6–16 anni CHF 19"
+    },
+    "en": {
+     "t": "Franches-Montagnes steam train with train robbery 2027",
+     "r": "Pré-Petitjean–Saignelégier and back, arr. 16.30",
+     "x": "Steam trip through the Franches-Montagnes with a staged robbery by outlaws; boarding also at Saignelégier at 13.51. Booking with Chemins de fer du Jura required.",
+     "pr": "CHF 38, Half Fare/GA CHF 33, children 6–16 CHF 19"
+    }
+   }
+  },
+  {
+   "id": "trac-attaque-du-train-repas-2027",
+   "o": "trac",
+   "t": "Dampfzug der Freiberge mit Zugüberfall und Mittagessen 2027",
+   "d": [
+    "2027-06-06",
+    "2027-08-29"
+   ],
+   "h": "11.25",
+   "r": "Pré-Petitjean–Saignelégier–Glovelier und zurück, an 16.30",
+   "tr": "Dampf",
+   "th": [
+    "Familie",
+    "Kulinarik"
+   ],
+   "x": "Längere Dampffahrt bis Glovelier mit inszeniertem Überfall und kaltem Menü im Zug; Zustieg auch in Saignelégier um 11.51. Reservation bei den Chemins de fer du Jura obligatorisch.",
+   "pr": "CHF 48, Halbtax/GA CHF 42, Kinder 6–16 CHF 24; Menü CHF 32, Kindermenü CHF 16",
+   "b": "https://www.les-cj.ch/files/3/fiche-informative-attaque-du-train-repas-2027.pdf",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur des Franches-Montagnes avec attaque et repas 2027",
+     "r": "Pré-Petitjean–Saignelégier–Glovelier et retour, arrivée 16.30",
+     "x": "Voyage à vapeur prolongé jusqu’à Glovelier avec attaque du train et menu froid à bord ; montée possible aussi à Saignelégier à 11h51. Réservation obligatoire auprès des Chemins de fer du Jura.",
+     "pr": "CHF 48, demi-tarif/AG CHF 42, enfants 6–16 ans CHF 24 ; menu CHF 32, menu enfant CHF 16"
+    },
+    "it": {
+     "t": "Treno a vapore delle Franches-Montagnes con assalto e pranzo 2027",
+     "r": "Pré-Petitjean–Saignelégier–Glovelier e ritorno, arrivo 16.30",
+     "x": "Viaggio a vapore più lungo fino a Glovelier con assalto al treno e menu freddo a bordo; salita possibile anche a Saignelégier alle 11.51. Prenotazione obbligatoria presso i Chemins de fer du Jura.",
+     "pr": "CHF 48, metà-prezzo/AG CHF 42, ragazzi 6–16 anni CHF 24; menu CHF 32, menu bambini CHF 16"
+    },
+    "en": {
+     "t": "Franches-Montagnes steam train with robbery and lunch 2027",
+     "r": "Pré-Petitjean–Saignelégier–Glovelier and back, arr. 16.30",
+     "x": "Longer steam trip to Glovelier with a staged robbery and a cold lunch on board; boarding also at Saignelégier at 11.51. Booking with Chemins de fer du Jura required.",
+     "pr": "CHF 48, Half Fare/GA CHF 42, children 6–16 CHF 24; menu CHF 32, children’s menu CHF 16"
+    }
+   }
+  },
+  {
+   "id": "trac-train-whisky-2027",
+   "o": "trac",
+   "t": "Whisky-Dampfzug 2027",
+   "d": [
+    "2027-05-16"
+   ],
+   "h": "11.14",
+   "r": "Pré-Petitjean–Saignelégier–Le Noirmont–La Chaux-de-Fonds und zurück, an 16.36",
+   "tr": "Dampf",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Dampffahrt nach La Chaux-de-Fonds mit Degustation von Whisky und Rum, auf Wunsch mit Mittagessen im Zug. Ab 18 Jahren, Reservation bei den Chemins de fer du Jura obligatorisch.",
+   "pr": "CHF 48, Halbtax/GA CHF 42; Menü CHF 32, Degustation à discrétion CHF 76",
+   "b": "https://www.les-cj.ch/files/3/fiche-informative-train-whisky-2027.pdf",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur spécial whisky 2027",
+     "r": "Pré-Petitjean–Saignelégier–Le Noirmont–La Chaux-de-Fonds et retour, arrivée 16.36",
+     "x": "Voyage à vapeur jusqu’à La Chaux-de-Fonds avec dégustation de whisky et de rhum, repas à bord en option. Dès 18 ans, réservation obligatoire auprès des Chemins de fer du Jura.",
+     "pr": "CHF 48, demi-tarif/AG CHF 42 ; menu CHF 32, dégustation à volonté CHF 76"
+    },
+    "it": {
+     "t": "Treno a vapore del whisky 2027",
+     "r": "Pré-Petitjean–Saignelégier–Le Noirmont–La Chaux-de-Fonds e ritorno, arrivo 16.36",
+     "x": "Viaggio a vapore fino a La Chaux-de-Fonds con degustazione di whisky e rum, pranzo a bordo facoltativo. Dai 18 anni, prenotazione obbligatoria presso i Chemins de fer du Jura.",
+     "pr": "CHF 48, metà-prezzo/AG CHF 42; menu CHF 32, degustazione a volontà CHF 76"
+    },
+    "en": {
+     "t": "Whisky steam train 2027",
+     "r": "Pré-Petitjean–Saignelégier–Le Noirmont–La Chaux-de-Fonds and back, arr. 16.36",
+     "x": "Steam trip to La Chaux-de-Fonds with whisky and rum tasting, lunch on board optional. Ages 18 and over, booking with Chemins de fer du Jura required.",
+     "pr": "CHF 48, Half Fare/GA CHF 42; menu CHF 32, unlimited tasting CHF 76"
+    }
+   }
+  },
+  {
+   "id": "trac-train-raclette-2027",
+   "o": "trac",
+   "t": "Raclette-Dampfzug 2027",
+   "d": [
+    "2027-09-18"
+   ],
+   "h": "17.20",
+   "r": "Pré-Petitjean–Saignelégier und zurück, an 22.40",
+   "tr": "Dampf",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Abendliche Dampffahrt mit Raclette à discrétion im Zug; Zustieg auch in Saignelégier um 17.40. Reservation bei den Chemins de fer du Jura obligatorisch.",
+   "pr": "CHF 38, Halbtax/GA CHF 33, Kinder 6–16 CHF 19; Raclette CHF 26, Kinder CHF 13",
+   "b": "https://www.les-cj.ch/files/3/fiche-informative-train-raclette-2027.pdf",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur spécial raclette 2027",
+     "r": "Pré-Petitjean–Saignelégier et retour, arrivée 22.40",
+     "x": "Voyage à vapeur en soirée avec raclette à volonté à bord ; montée possible aussi à Saignelégier à 17h40. Réservation obligatoire auprès des Chemins de fer du Jura.",
+     "pr": "CHF 38, demi-tarif/AG CHF 33, enfants 6–16 ans CHF 19 ; raclette CHF 26, enfants CHF 13"
+    },
+    "it": {
+     "t": "Treno a vapore della raclette 2027",
+     "r": "Pré-Petitjean–Saignelégier e ritorno, arrivo 22.40",
+     "x": "Viaggio serale a vapore con raclette a volontà a bordo; salita possibile anche a Saignelégier alle 17.40. Prenotazione obbligatoria presso i Chemins de fer du Jura.",
+     "pr": "CHF 38, metà-prezzo/AG CHF 33, ragazzi 6–16 anni CHF 19; raclette CHF 26, bambini CHF 13"
+    },
+    "en": {
+     "t": "Raclette steam train 2027",
+     "r": "Pré-Petitjean–Saignelégier and back, arr. 22.40",
+     "x": "Evening steam trip with unlimited raclette on board; boarding also at Saignelégier at 17.40. Booking with Chemins de fer du Jura required.",
+     "pr": "CHF 38, Half Fare/GA CHF 33, children 6–16 CHF 19; raclette CHF 26, children CHF 13"
+    }
+   }
+  },
+  {
+   "id": "trac-tage-der-offenen-tuer-2027",
+   "o": "trac",
+   "art": "anlass",
+   "t": "Tage der offenen Tür im Depot La Traction 2027",
+   "d": [
+    "2027-06-19",
+    "2027-06-20"
+   ],
+   "r": "Pré-Petitjean: Depot La Traction",
+   "th": [
+    "Familie"
+   ],
+   "x": "Der Verein La Traction öffnet sein Depot in den Freibergen für das Publikum. Programm und Zeiten beim Veranstalter.",
+   "b": "https://www.la-traction.ch/services/Portes-ouvertes",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Portes ouvertes au dépôt de La Traction 2027",
+     "r": "Pré-Petitjean : dépôt de La Traction",
+     "x": "L’association La Traction ouvre son dépôt des Franches-Montagnes au public. Programme et horaires auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Porte aperte al deposito La Traction 2027",
+     "r": "Pré-Petitjean: deposito La Traction",
+     "x": "L’associazione La Traction apre al pubblico il suo deposito nelle Franches-Montagnes. Programma e orari presso l’organizzatore."
+    },
+    "en": {
+     "t": "Open days at the La Traction depot 2027",
+     "r": "Pré-Petitjean: La Traction depot",
+     "x": "The La Traction association opens its Franches-Montagnes depot to the public. Programme and times from the organiser."
+    }
+   }
+  },
+  {
+   "id": "oebb-treberwurst-roter-pfeil-2027",
+   "o": "oebb",
+   "t": "Mit dem Roten Pfeil zum Treberwurstessen am Bielersee",
+   "d": [
+    "2027-01-31"
+   ],
+   "h": "08.25",
+   "r": "Balsthal–Oensingen–Solothurn–Burgdorf–Lyss–Neuchâtel–Twann, zurück ab Ligerz, Balsthal an 17.40",
+   "tr": "Elektro",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Fahrt im Triebwagen RCe 2/4 607 von 1938 mit Apéro, dazu Kellerbesuch und Treberwurst-Essen im Weingut Mürset in Twann; Solothurn ab 09.10. Durchführung ab 30 Personen.",
+   "pr": "CHF 149 ab Balsthal/Oensingen, CHF 139 ab Solothurn, inkl. Essen",
+   "b": "https://www.oebb.ch/neuigkeiten/Newsmeldung?filterCategory=3&newsid=281",
+   "s": "v",
+   "st": "anm",
+   "i18n": {
+    "fr": {
+     "t": "En «Flèche rouge» pour la saucisse au marc au lac de Bienne",
+     "r": "Balsthal–Oensingen–Soleure–Berthoud–Lyss–Neuchâtel–Douanne, retour de Gléresse, arrivée à Balsthal 17.40",
+     "x": "Voyage dans l’automotrice RCe 2/4 607 de 1938 avec apéritif, puis visite de cave et repas de saucisse au marc au domaine Mürset à Douanne ; départ de Soleure 9h10. Course assurée dès 30 personnes.",
+     "pr": "CHF 149 depuis Balsthal/Oensingen, CHF 139 depuis Soleure, repas compris"
+    },
+    "it": {
+     "t": "Con la «Freccia rossa» per la salsiccia al marc sul lago di Bienne",
+     "r": "Balsthal–Oensingen–Soletta–Burgdorf–Lyss–Neuchâtel–Twann, ritorno da Ligerz, arrivo a Balsthal 17.40",
+     "x": "Viaggio nell’automotrice RCe 2/4 607 del 1938 con aperitivo, poi visita della cantina e pranzo con salsiccia al marc presso il vigneto Mürset a Twann; partenza da Soletta 9.10. Si effettua con almeno 30 persone.",
+     "pr": "CHF 149 da Balsthal/Oensingen, CHF 139 da Soletta, pranzo incluso"
+    },
+    "en": {
+     "t": "«Red Arrow» trip to a Treberwurst lunch on Lake Biel",
+     "r": "Balsthal–Oensingen–Solothurn–Burgdorf–Lyss–Neuchâtel–Twann, return from Ligerz, Balsthal arr. 17.40",
+     "x": "Trip in railcar RCe 2/4 607 of 1938 with aperitif, followed by a cellar visit and Treberwurst lunch at the Mürset winery in Twann; Solothurn dep. 09.10. Runs with at least 30 participants.",
+     "pr": "CHF 149 from Balsthal/Oensingen, CHF 139 from Solothurn, lunch included"
+    }
+   }
+  },
+  {
+   "id": "st-oeffentliche-dampffahrten-2027",
+   "o": "st",
+   "t": "Öffentliche Dampffahrten Sursee–Triengen 2027",
+   "d": [
+    "2027-04-25",
+    "2027-05-30",
+    "2027-08-29",
+    "2027-09-26",
+    "2027-10-31"
+   ],
+   "h": "10.30",
+   "r": "Triengen–Büron–Geuensee–Sursee und zurück",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Dampfzüge durchs Surental, ab Triengen 10.30, 13.30 und 15.30, ab Sursee 11.20, 14.20 und 16.20. Billette im Zug; bei grosser Trockenheit können Fahrten ausfallen.",
+   "pr": "einfach CHF 15, retour CHF 25, Tageskarte CHF 40, Kinder bis 16 in Begleitung gratis",
+   "b": "https://sursee-triengen-bahn.ch/dampfzug/fahrten/fahrdaten/index.html",
+   "s": "v",
+   "st": "zug",
+   "i18n": {
+    "fr": {
+     "t": "Trains à vapeur publics Sursee–Triengen 2027",
+     "r": "Triengen–Büron–Geuensee–Sursee et retour",
+     "x": "Trains à vapeur dans le Surental, départs de Triengen à 10h30, 13h30 et 15h30, de Sursee à 11h20, 14h20 et 16h20. Billets dans le train ; annulations possibles en cas de forte sécheresse.",
+     "pr": "aller simple CHF 15, aller-retour CHF 25, carte journalière CHF 40, enfants jusqu’à 16 ans accompagnés gratuits"
+    },
+    "it": {
+     "t": "Corse a vapore pubbliche Sursee–Triengen 2027",
+     "r": "Triengen–Büron–Geuensee–Sursee e ritorno",
+     "x": "Treni a vapore nel Surental, partenze da Triengen alle 10.30, 13.30 e 15.30, da Sursee alle 11.20, 14.20 e 16.20. Biglietti sul treno; in caso di forte siccità le corse possono essere annullate.",
+     "pr": "andata CHF 15, andata e ritorno CHF 25, carta giornaliera CHF 40, ragazzi fino a 16 anni accompagnati gratis"
+    },
+    "en": {
+     "t": "Public steam trains Sursee–Triengen 2027",
+     "r": "Triengen–Büron–Geuensee–Sursee and back",
+     "x": "Steam trains through the Suhre valley, from Triengen at 10.30, 13.30 and 15.30, from Sursee at 11.20, 14.20 and 16.20. Tickets on board; trips may be cancelled in severe drought.",
+     "pr": "single CHF 15, return CHF 25, day ticket CHF 40, accompanied children up to 16 free"
+    }
+   }
+  },
+  {
+   "id": "mthb-winterdampf-2027",
+   "o": "mthb",
+   "t": "Winterdampf mit dem «Mostindien-Express»",
+   "d": [
+    "2027-02-20",
+    "2027-02-21"
+   ],
+   "r": "Strecke beim Veranstalter",
+   "tr": "Dampf",
+   "x": "Zweitägige Dampffahrt der Historischen Mittel-Thurgau-Bahn. Strecke, Zeiten und Preise folgen (Planungsstand Dezember 2026).",
+   "b": "https://www.mthb.ch/fahrten-veranstaltungen/oeffentliche-fahrten.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Vapeur d’hiver avec le «Mostindien-Express»",
+     "r": "Parcours auprès de l’organisateur",
+     "x": "Voyage à vapeur de deux jours de l’Historische Mittel-Thurgau-Bahn. Parcours, horaires et prix suivront (état de la planification : décembre 2026)."
+    },
+    "it": {
+     "t": "Vapore d’inverno con il «Mostindien-Express»",
+     "r": "Percorso presso l’organizzatore",
+     "x": "Viaggio a vapore di due giorni della Historische Mittel-Thurgau-Bahn. Percorso, orari e prezzi seguiranno (stato della pianificazione: dicembre 2026)."
+    },
+    "en": {
+     "t": "Winter steam with the «Mostindien-Express»",
+     "r": "Route from the organiser",
+     "x": "Two-day steam trip by the Historische Mittel-Thurgau-Bahn. Route, times and fares to follow (planning status December 2026)."
+    }
+   }
+  },
+  {
+   "id": "mthb-osterhasenfahrt-2027",
+   "o": "mthb",
+   "t": "Osterhasenfahrt 2027",
+   "d": [
+    "2027-03-29"
+   ],
+   "r": "Strecke beim Veranstalter",
+   "th": [
+    "Familie"
+   ],
+   "x": "Extrazug zum Osterhasen am Ostermontag. Strecke, Zeiten und Preise folgen.",
+   "b": "https://www.mthb.ch/fahrten-veranstaltungen/oeffentliche-fahrten.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train du lapin de Pâques 2027",
+     "r": "Parcours auprès de l’organisateur",
+     "x": "Train spécial à la rencontre du lapin de Pâques le lundi de Pâques. Parcours, horaires et prix suivront."
+    },
+    "it": {
+     "t": "Treno del coniglio pasquale 2027",
+     "r": "Percorso presso l’organizzatore",
+     "x": "Treno speciale dal coniglio pasquale il lunedì di Pasqua. Percorso, orari e prezzi seguiranno."
+    },
+    "en": {
+     "t": "Easter Bunny trip 2027",
+     "r": "Route from the organiser",
+     "x": "Special train to meet the Easter Bunny on Easter Monday. Route, times and fares to follow."
+    }
+   }
+  },
+  {
+   "id": "mthb-mostindien-express-2027",
+   "o": "mthb",
+   "t": "Mostindien-Express: Nostalgiefahrten am Bodensee 2027",
+   "d": [
+    "2027-04-25",
+    "2027-05-30",
+    "2027-06-27",
+    "2027-07-25",
+    "2027-08-29",
+    "2027-09-26",
+    "2027-10-31"
+   ],
+   "r": "ab Romanshorn: Seelinie bis Ermatingen oder Thurtal bis Märwil, nachmittags Rundfahrt",
+   "th": [
+    "Familie"
+   ],
+   "x": "Am letzten Sonntag des Monats vormittags nach Ermatingen (im Juni und August nach Märwil), nachmittags «Ufer-Fahrt & Höhenluft». Gezogen von einer Dampf- oder Diesellok; Zeiten und Preise folgen.",
+   "b": "https://www.mthb.ch/fahrten-veranstaltungen/oeffentliche-fahrten.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Mostindien-Express : voyages nostalgiques au lac de Constance 2027",
+     "r": "depuis Romanshorn : ligne du lac jusqu’à Ermatingen ou vallée de la Thur jusqu’à Märwil, circuit l’après-midi",
+     "x": "Le dernier dimanche du mois, le matin vers Ermatingen (en juin et en août vers Märwil), l’après-midi circuit «Ufer-Fahrt & Höhenluft». Traction par locomotive à vapeur ou diesel ; horaires et prix suivront."
+    },
+    "it": {
+     "t": "Mostindien-Express: viaggi nostalgici sul lago di Costanza 2027",
+     "r": "da Romanshorn: linea del lago fino a Ermatingen o valle della Thur fino a Märwil, giro nel pomeriggio",
+     "x": "L’ultima domenica del mese, al mattino verso Ermatingen (in giugno e agosto verso Märwil), nel pomeriggio il giro «Ufer-Fahrt & Höhenluft». Trazione con locomotiva a vapore o diesel; orari e prezzi seguiranno."
+    },
+    "en": {
+     "t": "Mostindien-Express: nostalgia trips on Lake Constance 2027",
+     "r": "from Romanshorn: lake line to Ermatingen or Thur valley to Märwil, afternoon circular trip",
+     "x": "On the last Sunday of the month, mornings to Ermatingen (June and August to Märwil), afternoons the «Ufer-Fahrt & Höhenluft» trip. Hauled by a steam or diesel locomotive; times and fares to follow."
+    }
+   }
+  },
+  {
+   "id": "mthb-thurgauer-zug-tagesfahrten-2027",
+   "o": "mthb",
+   "t": "Tagesfahrten mit dem «Thurgauer Zug» 2027",
+   "d": [
+    "2027-05-09",
+    "2027-06-12",
+    "2027-09-11",
+    "2027-10-09"
+   ],
+   "r": "Ziele beim Veranstalter",
+   "x": "Vier Tagesausflüge im historischen Zug: Muttertagsfahrt (9.5.), Vorsommerfahrt (12.6.), Spätsommerfahrt (11.9.) und Herbstfahrt (9.10.). Ziele, Zeiten und Preise folgen.",
+   "b": "https://www.mthb.ch/fahrten-veranstaltungen/oeffentliche-fahrten.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Excursions d’un jour avec le «Thurgauer Zug» 2027",
+     "r": "Destinations auprès de l’organisateur",
+     "x": "Quatre excursions en train historique : fête des Mères (9.5), début de l’été (12.6), fin de l’été (11.9) et automne (9.10). Destinations, horaires et prix suivront."
+    },
+    "it": {
+     "t": "Gite di un giorno con il «Thurgauer Zug» 2027",
+     "r": "Destinazioni presso l’organizzatore",
+     "x": "Quattro gite in treno storico: festa della mamma (9.5), inizio estate (12.6), fine estate (11.9) e autunno (9.10). Destinazioni, orari e prezzi seguiranno."
+    },
+    "en": {
+     "t": "Day trips with the «Thurgauer Zug» 2027",
+     "r": "Destinations from the organiser",
+     "x": "Four day trips by historic train: Mother’s Day (9 May), early summer (12 June), late summer (11 September) and autumn (9 October). Destinations, times and fares to follow."
+    }
+   }
+  },
+  {
+   "id": "mthb-adventsfahrt-einsiedeln-2027",
+   "o": "mthb",
+   "t": "Adventsfahrt zum Einsiedler Weihnachtsmarkt 2027",
+   "d": [
+    "2027-11-27"
+   ],
+   "r": "Thurgau–Einsiedeln (Strecke beim Veranstalter)",
+   "th": [
+    "Advent"
+   ],
+   "x": "Mit dem «Thurgauer Zug» an den Weihnachtsmarkt in Einsiedeln. Zeiten und Preise folgen.",
+   "b": "https://www.mthb.ch/fahrten-veranstaltungen/oeffentliche-fahrten.html",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Voyage de l’Avent au marché de Noël d’Einsiedeln 2027",
+     "r": "Thurgovie–Einsiedeln (parcours auprès de l’organisateur)",
+     "x": "Avec le «Thurgauer Zug» au marché de Noël d’Einsiedeln. Horaires et prix suivront."
+    },
+    "it": {
+     "t": "Viaggio d’Avvento al mercatino di Natale di Einsiedeln 2027",
+     "r": "Turgovia–Einsiedeln (percorso presso l’organizzatore)",
+     "x": "Con il «Thurgauer Zug» al mercatino di Natale di Einsiedeln. Orari e prezzi seguiranno."
+    },
+    "en": {
+     "t": "Advent trip to the Einsiedeln Christmas market 2027",
+     "r": "Thurgau–Einsiedeln (route from the organiser)",
+     "x": "On the «Thurgauer Zug» to the Einsiedeln Christmas market. Times and fares to follow."
+    }
+   }
+  },
+  {
+   "id": "ev-faszination-arlbergbahn-2027",
+   "o": "ev",
+   "t": "Faszination Arlbergbahn",
+   "d": [
+    "2027-02-27"
+   ],
+   "r": "Zürich HB–Winterthur–St. Gallen–Rorschach–Arlberg–Innsbruck und zurück",
+   "tr": "Elektro",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Winterfahrt über den Arlberg mit Speisewagen und Lok Re 421 387 im Rheingold-Farbkleid, rund drei Stunden Aufenthalt in Innsbruck. Die Fahrt ist in Vorbereitung; Zeiten, Preise und Buchung folgen.",
+   "b": "https://www.eurovapor.ch/fahrten-und-mehr/jahresprogramm-2027/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Fascination de la ligne de l’Arlberg",
+     "r": "Zurich HB–Winterthour–Saint-Gall–Rorschach–Arlberg–Innsbruck et retour",
+     "x": "Voyage hivernal par l’Arlberg avec voiture-restaurant et la locomotive Re 421 387 en livrée Rheingold, environ trois heures à Innsbruck. Voyage en préparation ; horaires, prix et réservation suivront."
+    },
+    "it": {
+     "t": "Il fascino della ferrovia dell’Arlberg",
+     "r": "Zurigo HB–Winterthur–San Gallo–Rorschach–Arlberg–Innsbruck e ritorno",
+     "x": "Viaggio invernale attraverso l’Arlberg con carrozza ristorante e locomotiva Re 421 387 in livrea Rheingold, circa tre ore di sosta a Innsbruck. Viaggio in preparazione; orari, prezzi e prenotazione seguiranno."
+    },
+    "en": {
+     "t": "The fascinating Arlberg railway",
+     "r": "Zurich HB–Winterthur–St. Gallen–Rorschach–Arlberg–Innsbruck and back",
+     "x": "Winter trip over the Arlberg with dining car and locomotive Re 421 387 in Rheingold livery, about three hours in Innsbruck. The trip is in preparation; times, fares and booking to follow."
+    }
+   }
+  },
+  {
+   "id": "schbb-dampfbetrieb-2027",
+   "o": "schbb",
+   "t": "Dampfbetrieb der Baumschulbahn 2027",
+   "d": [
+    "2027-04-17",
+    "2027-04-18",
+    "2027-04-24",
+    "2027-04-25",
+    "2027-05-01",
+    "2027-05-02",
+    "2027-05-08",
+    "2027-05-09",
+    "2027-05-15",
+    "2027-05-22",
+    "2027-05-23",
+    "2027-05-29",
+    "2027-05-30",
+    "2027-06-05",
+    "2027-06-06",
+    "2027-06-12",
+    "2027-06-13",
+    "2027-06-19",
+    "2027-06-20",
+    "2027-06-26",
+    "2027-06-27",
+    "2027-08-14",
+    "2027-08-15",
+    "2027-08-21",
+    "2027-08-22",
+    "2027-08-28",
+    "2027-08-29",
+    "2027-09-04",
+    "2027-09-05",
+    "2027-09-11",
+    "2027-09-12",
+    "2027-09-18",
+    "2027-09-25",
+    "2027-09-26",
+    "2027-10-02",
+    "2027-10-03",
+    "2027-10-09",
+    "2027-10-10"
+   ],
+   "r": "Baumschulpark Schinznach Dorf",
+   "tr": "Dampf",
+   "th": [
+    "Familie"
+   ],
+   "x": "Dampfzüge auf 600-mm-Spur durch den Baumschulpark, samstags ab 13.00 und sonntags ab 13.30 Uhr, zu jeder halben und vollen Stunde. Vom 3. Juli bis 8. August fahren stattdessen Dieselzüge, ebenso mittwochnachmittags.",
+   "b": "https://www.zulauf.ch/de/baumschulbahn/fahrplan",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Trains à vapeur de la Baumschulbahn 2027",
+     "r": "Parc de la pépinière, Schinznach-Dorf",
+     "x": "Trains à vapeur à voie de 600 mm dans le parc de la pépinière, le samedi dès 13h00 et le dimanche dès 13h30, toutes les demi-heures. Du 3 juillet au 8 août, des trains diesel les remplacent ; trains diesel aussi le mercredi après-midi."
+    },
+    "it": {
+     "t": "Treni a vapore della Baumschulbahn 2027",
+     "r": "Parco del vivaio, Schinznach-Dorf",
+     "x": "Treni a vapore a scartamento 600 mm nel parco del vivaio, il sabato dalle 13.00 e la domenica dalle 13.30, ogni mezz’ora. Dal 3 luglio all’8 agosto circolano invece treni diesel, così come il mercoledì pomeriggio."
+    },
+    "en": {
+     "t": "Baumschulbahn steam trains 2027",
+     "r": "Tree-nursery park, Schinznach Dorf",
+     "x": "600 mm gauge steam trains through the tree-nursery park, Saturdays from 13.00 and Sundays from 13.30, every half hour. From 3 July to 8 August diesel trains run instead, as they do on Wednesday afternoons."
+    }
+   }
   }
  ]
 }
