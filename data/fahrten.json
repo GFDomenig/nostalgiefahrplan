@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -73,7 +73,7 @@
    "n": "Dampfbahn-Verein Zürcher Oberland",
    "k": "ZH",
    "w": "https://dvzo.ch/oeffentliche-fahrten/",
-   "p": "Bauma–Bäretswil–Hinwil. 2026: Dampf am 1./3. Sonntag Mai–Juli, jeden Sonntag Sept./Okt.; dazwischen Elektro-Baumwoll-Express. Kinder bis 16 gratis.",
+   "p": "Bauma–Bäretswil–Hinwil. 2027: Dampf am 1./3. Sonntag Mai–Juli, jeden Sonntag Sept./Okt.; dazwischen Elektro-Baumwoll-Express. Kinder bis 16 gratis.",
    "geo": [
     [
      47.2985,
@@ -91,13 +91,13 @@
    "hr": false,
    "i18n": {
     "fr": {
-     "p": "Bauma–Bäretswil–Hinwil. 2026 : vapeur les 1er et 3e dimanches de mai à juillet, chaque dimanche en septembre/octobre ; sinon Baumwoll-Express électrique. Gratuit jusqu’à 16 ans."
+     "p": "Bauma–Bäretswil–Hinwil. 2027 : vapeur les 1er et 3e dimanches de mai à juillet, chaque dimanche en septembre/octobre ; sinon Baumwoll-Express électrique. Gratuit jusqu’à 16 ans."
     },
     "it": {
-     "p": "Bauma–Bäretswil–Hinwil. 2026: vapore la 1a e 3a domenica da maggio a luglio, ogni domenica a settembre/ottobre; altrimenti Baumwoll-Express elettrico. Gratis fino a 16 anni."
+     "p": "Bauma–Bäretswil–Hinwil. 2027: vapore la 1a e 3a domenica da maggio a luglio, ogni domenica a settembre/ottobre; altrimenti Baumwoll-Express elettrico. Gratis fino a 16 anni."
     },
     "en": {
-     "p": "Bauma–Bäretswil–Hinwil. 2026: steam on the 1st and 3rd Sundays May–July, every Sunday in September/October; electric Baumwoll-Express in between. Children up to 16 free."
+     "p": "Bauma–Bäretswil–Hinwil. 2027: steam on the 1st and 3rd Sundays May–July, every Sunday in September/October; electric Baumwoll-Express in between. Children up to 16 free."
     }
    }
   },
@@ -1615,7 +1615,8 @@
    "o": "sbbh",
    "t": "Erlebniszug San Gottardo und Furka-Dampfbahn",
    "d": [
-    "2027-07-10"
+    "2027-07-10",
+    "2027-08-14"
    ],
    "h": "11.00",
    "r": "Erstfeld–Göschenen–Realp–Oberwald (oder umgekehrt ab Oberwald)",
@@ -3655,6 +3656,56 @@
      "t": "Baumschulbahn steam trains 2027",
      "r": "Tree-nursery park, Schinznach Dorf",
      "x": "600 mm gauge steam trains through the tree-nursery park, Saturdays from 13.00 and Sundays from 13.30, every half hour. From 3 July to 8 August diesel trains run instead, as they do on Wednesday afternoons."
+    }
+   }
+  },
+  {
+   "id": "dvzo-baumwoll-express-2027",
+   "o": "dvzo",
+   "t": "Baumwoll-Express 2027",
+   "d": [
+    "2027-05-09",
+    "2027-05-23",
+    "2027-05-30",
+    "2027-06-13",
+    "2027-06-27",
+    "2027-07-11",
+    "2027-07-25",
+    "2027-08-01",
+    "2027-08-08",
+    "2027-08-15",
+    "2027-08-22",
+    "2027-08-29"
+   ],
+   "h": "09.55",
+   "r": "Bauma–Neuthal–Bäretswil, einzelne Züge bis Hinwil",
+   "tr": "Elektro",
+   "th": [
+    "Familie"
+   ],
+   "x": "Meist historische Elektrozüge an den Sonntagen ohne Dampfbetrieb, mit offenem Museum und Industriepfad in Neuthal. Kombibillett mit Museumseintritt nur online.",
+   "pr": "Tageskarte CHF 20, Kinder bis 16 in Begleitung gratis; mit Museum CHF 24, Familien CHF 49 (provisorisch)",
+   "b": "https://dvzo.ch/baumwoll-express/",
+   "s": "v",
+   "st": "zug",
+   "i18n": {
+    "fr": {
+     "t": "Baumwoll-Express 2027",
+     "r": "Bauma–Neuthal–Bäretswil, certains trains jusqu’à Hinwil",
+     "x": "Trains électriques le plus souvent historiques, les dimanches sans vapeur, avec musée et sentier industriel ouverts à Neuthal. Billet combiné avec entrée au musée uniquement en ligne.",
+     "pr": "Carte journalière CHF 20, enfants jusqu’à 16 ans accompagnés gratuits ; avec musée CHF 24, familles CHF 49 (provisoire)"
+    },
+    "it": {
+     "t": "Baumwoll-Express 2027",
+     "r": "Bauma–Neuthal–Bäretswil, alcuni treni fino a Hinwil",
+     "x": "Treni elettrici per lo più storici nelle domeniche senza vapore, con museo e sentiero industriale aperti a Neuthal. Biglietto combinato con ingresso al museo solo online.",
+     "pr": "Carta giornaliera CHF 20, bambini fino a 16 anni accompagnati gratis; con museo CHF 24, famiglie CHF 49 (provvisorio)"
+    },
+    "en": {
+     "t": "Baumwoll-Express 2027",
+     "r": "Bauma–Neuthal–Bäretswil, some trains to Hinwil",
+     "x": "Mostly historic electric trains on Sundays without steam, with the museum and industrial trail at Neuthal open. Combined ticket with museum entry online only.",
+     "pr": "Day ticket CHF 20, accompanied children up to 16 free; with museum CHF 24, families CHF 49 (provisional)"
     }
    }
   }
