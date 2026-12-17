@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -3706,6 +3706,75 @@
      "r": "Bauma–Neuthal–Bäretswil, some trains to Hinwil",
      "x": "Mostly historic electric trains on Sundays without steam, with the museum and industrial trail at Neuthal open. Combined ticket with museum entry online only.",
      "pr": "Day ticket CHF 20, accompanied children up to 16 free; with museum CHF 24, families CHF 49 (provisional)"
+    }
+   }
+  },
+  {
+   "id": "oebb-eisenbahntage-balsthal-2027",
+   "o": "oebb",
+   "art": "anlass",
+   "t": "Eisenbahntage Balsthal 2027",
+   "d": [
+    "2027-11-06",
+    "2027-11-07"
+   ],
+   "h": "10.00",
+   "r": "Balsthal: Bahnhof und Clubhaus des Eisenbahnklubs",
+   "th": [
+    "Familie"
+   ],
+   "x": "Bahnfest mit Modell- und Gartenbahn, Börse und Führerstandsfahrten, an beiden Tagen von 10 bis 17 Uhr. Am Samstag Extrafahrten mit dem Roten Pfeil nach Oensingen, am Sonntag Dampfzüge nach Niederbipp.",
+   "pr": "Modell- und Gartenbahn gratis; Dampfzug CHF 18, Kinder 6–16 CHF 9; übrige Fahrten kostenpflichtig",
+   "b": "https://www.eisenbahntage.ch/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Journées ferroviaires de Balsthal 2027",
+     "r": "Balsthal : gare et local du club ferroviaire",
+     "x": "Fête du rail avec trains miniatures et de jardin, bourse et voyages en cabine, les deux jours de 10 h à 17 h. Le samedi, courses spéciales en «Flèche rouge» vers Oensingen ; le dimanche, trains à vapeur vers Niederbipp.",
+     "pr": "Trains miniatures et de jardin gratuits ; train à vapeur CHF 18, enfants 6–16 ans CHF 9 ; autres courses payantes"
+    },
+    "it": {
+     "t": "Giornate ferroviarie di Balsthal 2027",
+     "r": "Balsthal: stazione e sede del club ferroviario",
+     "x": "Festa ferroviaria con modellismo, ferrovia da giardino, borsa e viaggi in cabina, entrambi i giorni dalle 10 alle 17. Sabato corse speciali con la «Freccia rossa» per Oensingen, domenica treni a vapore per Niederbipp.",
+     "pr": "Modellismo e ferrovia da giardino gratis; treno a vapore CHF 18, bambini 6–16 anni CHF 9; altre corse a pagamento"
+    },
+    "en": {
+     "t": "Balsthal Railway Days 2027",
+     "r": "Balsthal: station and railway club house",
+     "x": "Railway festival with model and garden railways, a swap meet and cab rides, both days from 10 am to 5 pm. «Red Arrow» specials to Oensingen on Saturday, steam trains to Niederbipp on Sunday.",
+     "pr": "Model and garden railways free; steam train CHF 18, children aged 6–16 CHF 9; other rides charged"
+    }
+   }
+  },
+  {
+   "id": "oebb-dampffahrt-gotthelf-maerit-2027",
+   "o": "oebb",
+   "t": "Dampffahrt zum Gotthelf-Märit",
+   "d": [
+    "2027-06-12"
+   ],
+   "r": "Strecke beim Veranstalter",
+   "tr": "Dampf",
+   "x": "Dampffahrt der OeBB zum Gotthelf-Märit. Strecke, Zeiten und Preise beim Veranstalter.",
+   "b": "https://oebb.ch/neuigkeiten/Newsmeldung?newsid=277&teaserId=",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Course à vapeur au Gotthelf-Märit",
+     "r": "Parcours auprès de l’organisateur",
+     "x": "Voyage à vapeur de l’OeBB au marché Gotthelf-Märit. Parcours, horaires et prix auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Corsa a vapore al Gotthelf-Märit",
+     "r": "Percorso presso l’organizzatore",
+     "x": "Viaggio a vapore dell’OeBB al mercato Gotthelf-Märit. Percorso, orari e prezzi presso l’organizzatore."
+    },
+    "en": {
+     "t": "Steam trip to the Gotthelf-Märit",
+     "r": "Route from the organiser",
+     "x": "OeBB steam trip to the Gotthelf-Märit market. Route, times and fares from the organiser."
     }
    }
   }
