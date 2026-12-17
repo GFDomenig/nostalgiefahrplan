@@ -3777,6 +3777,40 @@
      "x": "OeBB steam trip to the Gotthelf-Märit market. Route, times and fares from the organiser."
     }
    }
+  },
+  {
+   "id": "rhb-feierabend-express-surselva-2027",
+   "o": "rhb",
+   "t": "Feierabend Express Surselva",
+   "d": [
+    "2027-02-05",
+    "2027-03-05",
+    "2027-04-02",
+    "2027-11-05",
+    "2027-12-03"
+   ],
+   "h": "17.48",
+   "r": "Chur–Ilanz–Disentis/Mustér und zurück",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Abendfahrt durch die Surselva mit Musik und Apéro im offenen Aussichtswagen, Ilanz ab 18.46. Rückfahrt ab Disentis/Mustér 19.50, Chur an 21.20.",
+   "b": "https://www.rhb.ch/de/genussreisen/feierabend-express-surselva/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "r": "Coire–Ilanz–Disentis/Mustér et retour",
+     "x": "Voyage en soirée à travers la Surselva avec musique et apéritif en voiture panoramique ouverte, départ d’Ilanz à 18h46. Retour de Disentis/Mustér à 19h50, arrivée à Coire à 21h20."
+    },
+    "it": {
+     "r": "Coira–Ilanz–Disentis/Mustér e ritorno",
+     "x": "Viaggio serale attraverso la Surselva con musica e aperitivo nella carrozza panoramica aperta, partenza da Ilanz alle 18.46. Ritorno da Disentis/Mustér alle 19.50, arrivo a Coira alle 21.20."
+    },
+    "en": {
+     "r": "Chur–Ilanz–Disentis/Mustér and back",
+     "x": "Evening trip through the Surselva with music and aperitif in the open panoramic car, Ilanz dep. 18.46. Return from Disentis/Mustér at 19.50, Chur arr. 21.20."
+    }
+   }
   }
  ]
 }
