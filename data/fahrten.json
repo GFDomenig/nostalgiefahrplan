@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -2343,26 +2343,24 @@
    "d": [
     "2027-02-14"
    ],
-   "r": "Emmentalbahn (Strecke folgt)",
+   "h": "09.20",
+   "r": "Huttwil–Sumiswald-Grünen–Wasen i.E.",
    "tr": "Dampf",
-   "x": "Dampfzug durch das winterliche Emmental, nachgeholt nach der Verschiebung wegen der Tunnelarbeiten. Zeiten, Preise und Buchung folgen.",
+   "x": "Dampfzug durch das winterliche Emmental, nachgeholt nach der Verschiebung wegen der Tunnelarbeiten. Huttwil ab 9.20 und 11.20, Wasen i.E. ab 13.50, Betriebsschluss um 15 Uhr.",
    "b": "https://emmentalbahn.ch/index.php/fahrplaene",
    "s": "v",
    "i18n": {
     "fr": {
      "t": "Course à vapeur hivernale",
-     "r": "Emmentalbahn (itinéraire à suivre)",
-     "x": "Train à vapeur à travers l’Emmental hivernal, reprogrammé après le report dû aux travaux du tunnel. Horaires, prix et réservation à suivre."
+     "x": "Train à vapeur à travers l’Emmental hivernal, reprogrammé après le report dû aux travaux du tunnel. Départs de Huttwil à 9h20 et 11h20, de Wasen i.E. à 13h50, fin de l’exploitation à 15h."
     },
     "it": {
      "t": "Corsa a vapore invernale",
-     "r": "Emmentalbahn (percorso in arrivo)",
-     "x": "Treno a vapore attraverso l’Emmental invernale, recuperato dopo il rinvio per i lavori al tunnel. Orari, prezzi e prenotazione in arrivo."
+     "x": "Treno a vapore attraverso l’Emmental invernale, recuperato dopo il rinvio per i lavori al tunnel. Partenze da Huttwil alle 9.20 e 11.20, da Wasen i.E. alle 13.50, fine del servizio alle 15."
     },
     "en": {
      "t": "Winter steam trip",
-     "r": "Emmentalbahn (route to follow)",
-     "x": "Steam train through the wintry Emmental, rescheduled after the postponement due to tunnel works. Times, prices and booking to follow."
+     "x": "Steam train through the wintry Emmental, rescheduled after the postponement due to tunnel works. Departures from Huttwil at 9.20 and 11.20, from Wasen i.E. at 13.50; service ends at 3 pm."
     }
    }
   },
@@ -3023,21 +3021,21 @@
    "th": [
     "Familie"
    ],
-   "x": "Die Museumsbahn fährt 2027 an rund einem Sonntag pro Monat, teils mit Themen wie Saisonstart an Ostern, Muttertagsbrunch, Gotthelfmärit Sumiswald (12.6.) oder slowUp (12.9., nur Sumiswald-Grünen–Huttwil). Details und Preise folgen.",
+   "x": "Die Museumsbahn fährt 2027 an rund einem Sonntag pro Monat, teils mit Themen wie Saisonstart an Ostern, Muttertagsbrunch, Gotthelfmärit Sumiswald (12.6., nur Sumiswald-Grünen–Wasen i.E.) oder slowUp (12.9., nur Sumiswald-Grünen–Huttwil). Details und Preise folgen.",
    "b": "https://emmentalbahn.ch/index.php/fahrplaene",
    "s": "v",
    "i18n": {
     "fr": {
      "t": "Journées de circulation publiques 2027",
-     "x": "Le train-musée circule en 2027 environ un dimanche par mois, parfois avec un thème : ouverture de saison à Pâques, brunch de la fête des mères, Gotthelfmärit à Sumiswald (12.6) ou slowUp (12.9, seulement Sumiswald-Grünen–Huttwil). Détails et prix suivront."
+     "x": "Le train-musée circule en 2027 environ un dimanche par mois, parfois avec un thème : ouverture de saison à Pâques, brunch de la fête des mères, Gotthelfmärit à Sumiswald (12.6, seulement Sumiswald-Grünen–Wasen i.E.) ou slowUp (12.9, seulement Sumiswald-Grünen–Huttwil). Détails et prix suivront."
     },
     "it": {
      "t": "Giornate di circolazione pubbliche 2027",
-     "x": "Nel 2027 la ferrovia museo circola circa una domenica al mese, talvolta con un tema: apertura della stagione a Pasqua, brunch per la festa della mamma, Gotthelfmärit a Sumiswald (12.6) o slowUp (12.9, solo Sumiswald-Grünen–Huttwil). Dettagli e prezzi seguiranno."
+     "x": "Nel 2027 la ferrovia museo circola circa una domenica al mese, talvolta con un tema: apertura della stagione a Pasqua, brunch per la festa della mamma, Gotthelfmärit a Sumiswald (12.6, solo Sumiswald-Grünen–Wasen i.E.) o slowUp (12.9, solo Sumiswald-Grünen–Huttwil). Dettagli e prezzi seguiranno."
     },
     "en": {
      "t": "Public operating days 2027",
-     "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
+     "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June, Sumiswald-Grünen–Wasen i.E. only) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
     }
    }
   },
@@ -3809,6 +3807,40 @@
     "en": {
      "r": "Chur–Ilanz–Disentis/Mustér and back",
      "x": "Evening trip through the Surselva with music and aperitif in the open panoramic car, Ilanz dep. 18.46. Return from Disentis/Mustér at 19.50, Chur arr. 21.20."
+    }
+   }
+  },
+  {
+   "id": "oebb-samichlaus-dampffahrt-huttwil-2027",
+   "o": "oebb",
+   "t": "Samichlaus-Dampffahrt nach Huttwil 2027",
+   "d": [
+    "2027-11-28"
+   ],
+   "r": "nach Huttwil (Strecke beim Veranstalter)",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Dampffahrt der OeBB zum Samichlaus nach Huttwil. Strecke, Zeiten und Preise beim Veranstalter.",
+   "b": "https://oebb.ch/neuigkeiten/Newsmeldung?newsid=279&teaserId=",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Course à vapeur de la Saint-Nicolas à Huttwil 2027",
+     "r": "vers Huttwil (parcours auprès de l’organisateur)",
+     "x": "Voyage à vapeur de l’OeBB à Huttwil pour la Saint-Nicolas. Parcours, horaires et prix auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Corsa a vapore di San Nicolao a Huttwil 2027",
+     "r": "per Huttwil (percorso presso l’organizzatore)",
+     "x": "Viaggio a vapore dell’OeBB a Huttwil per San Nicolao. Percorso, orari e prezzi presso l’organizzatore."
+    },
+    "en": {
+     "t": "St Nicholas steam trip to Huttwil 2027",
+     "r": "to Huttwil (route from the organiser)",
+     "x": "OeBB steam trip to Huttwil for St Nicholas. Route, times and fares from the organiser."
     }
    }
   }
