@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-25",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -2343,26 +2343,24 @@
    "d": [
     "2027-02-14"
    ],
-   "r": "Emmentalbahn (Strecke folgt)",
+   "h": "09.20",
+   "r": "Huttwil–Sumiswald-Grünen–Wasen i.E.",
    "tr": "Dampf",
-   "x": "Dampfzug durch das winterliche Emmental, nachgeholt nach der Verschiebung wegen der Tunnelarbeiten. Zeiten, Preise und Buchung folgen.",
+   "x": "Dampfzug durch das winterliche Emmental, nachgeholt nach der Verschiebung wegen der Tunnelarbeiten. Huttwil ab 9.20 und 11.20, Wasen i.E. ab 13.50, Betriebsschluss um 15 Uhr.",
    "b": "https://emmentalbahn.ch/index.php/fahrplaene",
    "s": "v",
    "i18n": {
     "fr": {
      "t": "Course à vapeur hivernale",
-     "r": "Emmentalbahn (itinéraire à suivre)",
-     "x": "Train à vapeur à travers l’Emmental hivernal, reprogrammé après le report dû aux travaux du tunnel. Horaires, prix et réservation à suivre."
+     "x": "Train à vapeur à travers l’Emmental hivernal, reprogrammé après le report dû aux travaux du tunnel. Départs de Huttwil à 9h20 et 11h20, de Wasen i.E. à 13h50, fin de l’exploitation à 15h."
     },
     "it": {
      "t": "Corsa a vapore invernale",
-     "r": "Emmentalbahn (percorso in arrivo)",
-     "x": "Treno a vapore attraverso l’Emmental invernale, recuperato dopo il rinvio per i lavori al tunnel. Orari, prezzi e prenotazione in arrivo."
+     "x": "Treno a vapore attraverso l’Emmental invernale, recuperato dopo il rinvio per i lavori al tunnel. Partenze da Huttwil alle 9.20 e 11.20, da Wasen i.E. alle 13.50, fine del servizio alle 15."
     },
     "en": {
      "t": "Winter steam trip",
-     "r": "Emmentalbahn (route to follow)",
-     "x": "Steam train through the wintry Emmental, rescheduled after the postponement due to tunnel works. Times, prices and booking to follow."
+     "x": "Steam train through the wintry Emmental, rescheduled after the postponement due to tunnel works. Departures from Huttwil at 9.20 and 11.20, from Wasen i.E. at 13.50; service ends at 3 pm."
     }
    }
   },
@@ -3023,21 +3021,21 @@
    "th": [
     "Familie"
    ],
-   "x": "Die Museumsbahn fährt 2027 an rund einem Sonntag pro Monat, teils mit Themen wie Saisonstart an Ostern, Muttertagsbrunch, Gotthelfmärit Sumiswald (12.6.) oder slowUp (12.9., nur Sumiswald-Grünen–Huttwil). Details und Preise folgen.",
+   "x": "Die Museumsbahn fährt 2027 an rund einem Sonntag pro Monat, teils mit Themen wie Saisonstart an Ostern, Muttertagsbrunch, Gotthelfmärit Sumiswald (12.6., nur Sumiswald-Grünen–Wasen i.E.) oder slowUp (12.9., nur Sumiswald-Grünen–Huttwil). Details und Preise folgen.",
    "b": "https://emmentalbahn.ch/index.php/fahrplaene",
    "s": "v",
    "i18n": {
     "fr": {
      "t": "Journées de circulation publiques 2027",
-     "x": "Le train-musée circule en 2027 environ un dimanche par mois, parfois avec un thème : ouverture de saison à Pâques, brunch de la fête des mères, Gotthelfmärit à Sumiswald (12.6) ou slowUp (12.9, seulement Sumiswald-Grünen–Huttwil). Détails et prix suivront."
+     "x": "Le train-musée circule en 2027 environ un dimanche par mois, parfois avec un thème : ouverture de saison à Pâques, brunch de la fête des mères, Gotthelfmärit à Sumiswald (12.6, seulement Sumiswald-Grünen–Wasen i.E.) ou slowUp (12.9, seulement Sumiswald-Grünen–Huttwil). Détails et prix suivront."
     },
     "it": {
      "t": "Giornate di circolazione pubbliche 2027",
-     "x": "Nel 2027 la ferrovia museo circola circa una domenica al mese, talvolta con un tema: apertura della stagione a Pasqua, brunch per la festa della mamma, Gotthelfmärit a Sumiswald (12.6) o slowUp (12.9, solo Sumiswald-Grünen–Huttwil). Dettagli e prezzi seguiranno."
+     "x": "Nel 2027 la ferrovia museo circola circa una domenica al mese, talvolta con un tema: apertura della stagione a Pasqua, brunch per la festa della mamma, Gotthelfmärit a Sumiswald (12.6, solo Sumiswald-Grünen–Wasen i.E.) o slowUp (12.9, solo Sumiswald-Grünen–Huttwil). Dettagli e prezzi seguiranno."
     },
     "en": {
      "t": "Public operating days 2027",
-     "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
+     "x": "In 2027 the museum railway runs on about one Sunday a month, some with a theme: season opening at Easter, Mother’s Day brunch, Gotthelfmärit in Sumiswald (12 June, Sumiswald-Grünen–Wasen i.E. only) or slowUp (12 Sept, Sumiswald-Grünen–Huttwil only). Details and prices to follow."
     }
    }
   },
@@ -3809,6 +3807,687 @@
     "en": {
      "r": "Chur–Ilanz–Disentis/Mustér and back",
      "x": "Evening trip through the Surselva with music and aperitif in the open panoramic car, Ilanz dep. 18.46. Return from Disentis/Mustér at 19.50, Chur arr. 21.20."
+    }
+   }
+  },
+  {
+   "id": "oebb-samichlaus-dampffahrt-huttwil-2027",
+   "o": "oebb",
+   "t": "Samichlaus-Dampffahrt nach Huttwil 2027",
+   "d": [
+    "2027-11-28"
+   ],
+   "r": "nach Huttwil (Strecke beim Veranstalter)",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Dampffahrt der OeBB zum Samichlaus nach Huttwil. Strecke, Zeiten und Preise beim Veranstalter.",
+   "b": "https://oebb.ch/neuigkeiten/Newsmeldung?newsid=279&teaserId=",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Course à vapeur de la Saint-Nicolas à Huttwil 2027",
+     "r": "vers Huttwil (parcours auprès de l’organisateur)",
+     "x": "Voyage à vapeur de l’OeBB à Huttwil pour la Saint-Nicolas. Parcours, horaires et prix auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Corsa a vapore di San Nicolao a Huttwil 2027",
+     "r": "per Huttwil (percorso presso l’organizzatore)",
+     "x": "Viaggio a vapore dell’OeBB a Huttwil per San Nicolao. Percorso, orari e prezzi presso l’organizzatore."
+    },
+    "en": {
+     "t": "St Nicholas steam trip to Huttwil 2027",
+     "r": "to Huttwil (route from the organiser)",
+     "x": "OeBB steam trip to Huttwil for St Nicholas. Route, times and fares from the organiser."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-praettigau-davos-2027",
+   "o": "rhb",
+   "t": "Dampfzug Prättigau/Davos",
+   "d": [
+    "2027-05-08",
+    "2027-05-09"
+   ],
+   "r": "Landquart–Davos Platz–Landquart",
+   "tr": "Dampf",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Dampffahrt mit G 4/5 107 «Albula» durchs Prättigau nach Davos und zurück. Buchung folgt laut RhB laufend.",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur Prättigau/Davos",
+     "r": "Landquart–Davos Platz–Landquart",
+     "x": "Course à vapeur avec la G 4/5 107 «Albula» à travers le Prättigau jusqu’à Davos et retour. Réservation ouverte progressivement selon les RhB."
+    },
+    "it": {
+     "t": "Treno a vapore Prättigau/Davos",
+     "r": "Landquart–Davos Platz–Landquart",
+     "x": "Corsa a vapore con la G 4/5 107 «Albula» attraverso il Prättigau fino a Davos e ritorno. Prenotazione aperta man mano secondo la FR."
+    },
+    "en": {
+     "t": "Prättigau/Davos steam train",
+     "r": "Landquart–Davos Platz–Landquart",
+     "x": "Steam trip with G 4/5 107 «Albula» through the Prättigau to Davos and back. According to RhB, booking opens progressively."
+    }
+   }
+  },
+  {
+   "id": "rhb-nostalgiezug-engadin-2027",
+   "o": "rhb",
+   "t": "Nostalgiezug Engadin",
+   "d": [
+    "2027-07-18"
+   ],
+   "r": "Samedan–Scuol–Samedan",
+   "tr": "Elektro",
+   "x": "Nostalgiefahrt durchs Unterengadin mit der historischen Elektrolok Ge 2/4 222.",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train nostalgique de l’Engadine",
+     "r": "Samedan–Scuol–Samedan",
+     "x": "Voyage nostalgique à travers la Basse-Engadine avec la locomotive électrique historique Ge 2/4 222."
+    },
+    "it": {
+     "t": "Treno nostalgico dell’Engadina",
+     "r": "Samedan–Scuol–Samedan",
+     "x": "Viaggio nostalgico attraverso la Bassa Engadina con la storica locomotiva elettrica Ge 2/4 222."
+    },
+    "en": {
+     "t": "Engadine nostalgic train",
+     "r": "Samedan–Scuol–Samedan",
+     "x": "Nostalgic trip through the Lower Engadine with the historic electric locomotive Ge 2/4 222."
+    }
+   }
+  },
+  {
+   "id": "rhb-nostalgiezug-durch-graubuenden-2027",
+   "o": "rhb",
+   "t": "Nostalgiezug durch Graubünden",
+   "d": [
+    "2027-08-07",
+    "2027-08-08"
+   ],
+   "r": "Landquart–Filisur–Stuls–Wiesen–Davos–Landquart",
+   "tr": "Elektro",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Rundfahrt mit dem «Fliegenden Rhätier» ABe 4/4 501 und offenen Aussichtswagen über Albula- und Landwasserstrecke.",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train nostalgique à travers les Grisons",
+     "r": "Landquart–Filisur–Stuls–Wiesen–Davos–Landquart",
+     "x": "Circuit avec le «Fliegender Rhätier» ABe 4/4 501 et des voitures panoramiques ouvertes sur les lignes de l’Albula et du Landwasser."
+    },
+    "it": {
+     "t": "Treno nostalgico attraverso i Grigioni",
+     "r": "Landquart–Filisur–Stuls–Wiesen–Davos–Landquart",
+     "x": "Giro con il «Fliegender Rhätier» ABe 4/4 501 e carrozze panoramiche aperte sulle linee dell’Albula e del Landwasser."
+    },
+    "en": {
+     "t": "Nostalgic train through Graubünden",
+     "r": "Landquart–Filisur–Stuls–Wiesen–Davos–Landquart",
+     "x": "Round trip with the «Fliegender Rhätier» ABe 4/4 501 and open observation cars over the Albula and Landwasser lines."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-albula-2027",
+   "o": "rhb",
+   "t": "Dampfzug Albula",
+   "d": [
+    "2027-09-11",
+    "2027-10-16"
+   ],
+   "r": "Samedan–Surava–Samedan",
+   "tr": "Dampf",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Dampffahrt über die Albulalinie mit G 3/4 11 «Heidi».",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur de l’Albula",
+     "r": "Samedan–Surava–Samedan",
+     "x": "Course à vapeur sur la ligne de l’Albula avec la G 3/4 11 «Heidi»."
+    },
+    "it": {
+     "t": "Treno a vapore dell’Albula",
+     "r": "Samedan–Surava–Samedan",
+     "x": "Corsa a vapore sulla linea dell’Albula con la G 3/4 11 «Heidi»."
+    },
+    "en": {
+     "t": "Albula steam train",
+     "r": "Samedan–Surava–Samedan",
+     "x": "Steam trip over the Albula line with G 3/4 11 «Heidi»."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-oberengadin-2027",
+   "o": "rhb",
+   "t": "Dampfzug Oberengadin",
+   "d": [
+    "2027-09-12",
+    "2027-10-17"
+   ],
+   "r": "Samedan–St. Moritz–La Punt",
+   "tr": "Dampf",
+   "x": "Dampffahrt durchs Oberengadin mit G 3/4 11 «Heidi».",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur de la Haute-Engadine",
+     "r": "Samedan–Saint-Moritz–La Punt",
+     "x": "Course à vapeur à travers la Haute-Engadine avec la G 3/4 11 «Heidi»."
+    },
+    "it": {
+     "t": "Treno a vapore dell’Alta Engadina",
+     "r": "Samedan–St. Moritz–La Punt",
+     "x": "Corsa a vapore attraverso l’Alta Engadina con la G 3/4 11 «Heidi»."
+    },
+    "en": {
+     "t": "Upper Engadine steam train",
+     "r": "Samedan–St. Moritz–La Punt",
+     "x": "Steam trip through the Upper Engadine with G 3/4 11 «Heidi»."
+    }
+   }
+  },
+  {
+   "id": "rhb-nostalgiezug-cla-ferrovia-2027",
+   "o": "rhb",
+   "t": "Nostalgiezug Clà Ferrovia: ins Farbenland",
+   "d": [
+    "2027-09-19"
+   ],
+   "r": "ab Chur",
+   "tr": "Elektro",
+   "th": [
+    "Familie"
+   ],
+   "x": "Familienfahrt aus der Reihe «Clà Ferrovia» ins Farbenland, gezogen von der Ge 4/4 II 611.",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train nostalgique Clà Ferrovia : au pays des couleurs",
+     "r": "depuis Coire",
+     "x": "Voyage en famille de la série «Clà Ferrovia» au pays des couleurs, tracté par la Ge 4/4 II 611."
+    },
+    "it": {
+     "t": "Treno nostalgico Clà Ferrovia: nel paese dei colori",
+     "r": "da Coira",
+     "x": "Viaggio per famiglie della serie «Clà Ferrovia» nel paese dei colori, trainato dalla Ge 4/4 II 611."
+    },
+    "en": {
+     "t": "Clà Ferrovia nostalgic train: to the Land of Colours",
+     "r": "from Chur",
+     "x": "Family trip from the «Clà Ferrovia» series to the Land of Colours, hauled by Ge 4/4 II 611."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-praettigau-chur-2027",
+   "o": "rhb",
+   "t": "Dampfzug Prättigau/Chur mit Lok 1 «Rhætia»",
+   "d": [
+    "2027-09-25",
+    "2027-09-26"
+   ],
+   "r": "Landquart–Küblis–Davos oder Landquart–Chur",
+   "tr": "Dampf",
+   "x": "Dampffahrt mit der Lok 1 «Rhætia»; laut RhB sind die genauen Einsatzmöglichkeiten noch in Prüfung.",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur Prättigau/Coire avec la loco 1 «Rhætia»",
+     "r": "Landquart–Küblis–Davos ou Landquart–Coire",
+     "x": "Course à vapeur avec la locomotive 1 «Rhætia» ; selon les RhB, les possibilités exactes d’engagement sont encore à l’étude."
+    },
+    "it": {
+     "t": "Treno a vapore Prättigau/Coira con la loco 1 «Rhætia»",
+     "r": "Landquart–Küblis–Davos o Landquart–Coira",
+     "x": "Corsa a vapore con la locomotiva 1 «Rhætia»; secondo la FR le possibilità d’impiego esatte sono ancora in esame."
+    },
+    "en": {
+     "t": "Prättigau/Chur steam train with loco 1 «Rhætia»",
+     "r": "Landquart–Küblis–Davos or Landquart–Chur",
+     "x": "Steam trip with locomotive 1 «Rhætia»; according to RhB, the exact operating options are still being examined."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-cla-ferrovia-lichterland-2027",
+   "o": "rhb",
+   "t": "Dampfzug Clà Ferrovia: ins Lichterland",
+   "d": [
+    "2027-12-04"
+   ],
+   "r": "ab Landquart",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Adventliche Familienfahrt aus der Reihe «Clà Ferrovia» ins Lichterland mit G 4/5 107 «Albula».",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur Clà Ferrovia : au pays des lumières",
+     "r": "depuis Landquart",
+     "x": "Voyage de l’Avent en famille de la série «Clà Ferrovia» au pays des lumières avec la G 4/5 107 «Albula»."
+    },
+    "it": {
+     "t": "Treno a vapore Clà Ferrovia: nel paese delle luci",
+     "r": "da Landquart",
+     "x": "Viaggio d’Avvento per famiglie della serie «Clà Ferrovia» nel paese delle luci con la G 4/5 107 «Albula»."
+    },
+    "en": {
+     "t": "Clà Ferrovia steam train: to the Land of Lights",
+     "r": "from Landquart",
+     "x": "Advent family trip from the «Clà Ferrovia» series to the Land of Lights with G 4/5 107 «Albula»."
+    }
+   }
+  },
+  {
+   "id": "rhb-dampfzug-samiklaus-2027",
+   "o": "rhb",
+   "t": "Dampfzug Samiklaus",
+   "d": [
+    "2027-12-05"
+   ],
+   "r": "ab Landquart",
+   "tr": "Dampf",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Samichlaus-Dampffahrt für Familien mit G 4/5 107 «Albula».",
+   "b": "https://www.rhb.ch/de/nostalgiefahrten/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train à vapeur de la Saint-Nicolas",
+     "r": "depuis Landquart",
+     "x": "Course à vapeur de la Saint-Nicolas pour les familles avec la G 4/5 107 «Albula»."
+    },
+    "it": {
+     "t": "Treno a vapore di San Nicolao",
+     "r": "da Landquart",
+     "x": "Corsa a vapore di San Nicolao per famiglie con la G 4/5 107 «Albula»."
+    },
+    "en": {
+     "t": "St Nicholas steam train",
+     "r": "from Landquart",
+     "x": "St Nicholas steam trip for families with G 4/5 107 «Albula»."
+    }
+   }
+  },
+  {
+   "id": "bc-riviera-belle-epoque-2027",
+   "o": "bc",
+   "t": "Riviera Belle-Epoque",
+   "d": [
+    "2027-05-30",
+    "2027-06-27",
+    "2027-07-25",
+    "2027-08-29",
+    "2027-09-26",
+    "2027-10-31"
+   ],
+   "h": "10.40",
+   "r": "Vevey–Blonay–Chamby (Museum)",
+   "tr": "Dampf",
+   "x": "Einmal im Monat fährt ein Dampfzug mit Salon-Bar von Vevey zum Museum Chamby, zurück (ab Museum 15.05) mit einer nostalgischen Elektrokomposition. Keine Reservation, Billette nur bar am Perron.",
+   "pr": "Vevey–Blonay einfach CHF 24, Kinder 6–16 CHF 12; vergünstigter Museumseintritt",
+   "b": "https://blonay-chamby.ch/de/riviera-belle-epoque-de/",
+   "s": "v",
+   "st": "zug",
+   "i18n": {
+    "fr": {
+     "t": "Riviera Belle-Epoque",
+     "r": "Vevey–Blonay–Chamby (musée)",
+     "x": "Une fois par mois, un train à vapeur avec salon-bar relie Vevey au musée de Chamby ; retour (départ du musée 15h05) avec une composition électrique historique. Pas de réservation, billets uniquement en espèces sur le quai.",
+     "pr": "Vevey–Blonay aller simple CHF 24, enfants 6–16 ans CHF 12 ; entrée au musée à prix réduit"
+    },
+    "it": {
+     "t": "Riviera Belle-Epoque",
+     "r": "Vevey–Blonay–Chamby (museo)",
+     "x": "Una volta al mese un treno a vapore con salone-bar va da Vevey al museo di Chamby; ritorno (partenza dal museo 15.05) con una composizione elettrica storica. Nessuna prenotazione, biglietti solo in contanti sul marciapiede.",
+     "pr": "Vevey–Blonay corsa semplice CHF 24, bambini 6–16 anni CHF 12; ingresso al museo ridotto"
+    },
+    "en": {
+     "t": "Riviera Belle-Epoque",
+     "r": "Vevey–Blonay–Chamby (museum)",
+     "x": "Once a month a steam train with a salon bar runs from Vevey to the Chamby museum; the return (museum dep. 15.05) uses a historic electric set. No reservations, tickets cash only on the platform.",
+     "pr": "Vevey–Blonay single CHF 24, children 6–16 CHF 12; reduced museum admission"
+    }
+   }
+  },
+  {
+   "id": "bc-festival-suisse-de-la-vapeur-2027",
+   "o": "bc",
+   "t": "Festival Suisse de la Vapeur 2027",
+   "d": [
+    "2027-05-15",
+    "2027-05-16",
+    "2027-05-17"
+   ],
+   "r": "Blonay–Chamby",
+   "tr": "Dampf",
+   "x": "Das jährliche Schweizer Dampffestival auf der Museumsbahn Blonay–Chamby. Zeiten und Preise beim Veranstalter.",
+   "b": "https://www.blonay-chamby.ch",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Festival Suisse de la Vapeur 2027",
+     "r": "Blonay–Chamby",
+     "x": "Le festival suisse annuel de la vapeur sur le chemin de fer-musée Blonay–Chamby. Horaires et prix auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Festival svizzero del vapore 2027",
+     "r": "Blonay–Chamby",
+     "x": "L’annuale festival svizzero del vapore sulla ferrovia museo Blonay–Chamby. Orari e prezzi presso l’organizzatore."
+    },
+    "en": {
+     "t": "Swiss Steam Festival 2027",
+     "r": "Blonay–Chamby",
+     "x": "The annual Swiss steam festival on the Blonay–Chamby museum railway. Times and fares from the organiser."
+    }
+   }
+  },
+  {
+   "id": "bc-nuit-des-musees-2027",
+   "o": "bc",
+   "art": "anlass",
+   "t": "La nuit des musées im Museum Chamby",
+   "d": [
+    "2027-05-29"
+   ],
+   "r": "Museum Chamby",
+   "x": "Das Bahnmuseum Blonay–Chamby öffnet zur Museumsnacht.",
+   "b": "https://www.blonay-chamby.ch",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "La nuit des musées au musée de Chamby",
+     "r": "Musée de Chamby",
+     "x": "Le musée ferroviaire Blonay–Chamby ouvre ses portes pour la Nuit des musées."
+    },
+    "it": {
+     "t": "La nuit des musées al museo di Chamby",
+     "r": "Museo di Chamby",
+     "x": "Il museo ferroviario Blonay–Chamby apre per la Notte dei musei."
+    },
+    "en": {
+     "t": "Museum Night at the Chamby museum",
+     "r": "Chamby museum",
+     "x": "The Blonay–Chamby railway museum opens for Museum Night."
+    }
+   }
+  },
+  {
+   "id": "bc-125-jahre-vevey-blonay-chamby-2027",
+   "o": "bc",
+   "art": "anlass",
+   "t": "125 Jahre Vevey–Blonay–Chamby",
+   "d": [
+    "2027-09-04",
+    "2027-09-05"
+   ],
+   "r": "Vevey, Blonay und Chamby",
+   "x": "Jubiläumswochenende zu 125 Jahren Bahnstrecke Vevey–Blonay–Chamby. Programm beim Veranstalter.",
+   "b": "https://www.blonay-chamby.ch",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "125 ans Vevey–Blonay–Chamby",
+     "r": "Vevey, Blonay et Chamby",
+     "x": "Week-end anniversaire des 125 ans de la ligne Vevey–Blonay–Chamby. Programme auprès de l’organisateur."
+    },
+    "it": {
+     "t": "125 anni Vevey–Blonay–Chamby",
+     "r": "Vevey, Blonay e Chamby",
+     "x": "Fine settimana per i 125 anni della linea Vevey–Blonay–Chamby. Programma presso l’organizzatore."
+    },
+    "en": {
+     "t": "125 years Vevey–Blonay–Chamby",
+     "r": "Vevey, Blonay and Chamby",
+     "x": "Anniversary weekend for 125 years of the Vevey–Blonay–Chamby line. Programme from the organiser."
+    }
+   }
+  },
+  {
+   "id": "bc-en-famille-au-musee-2027",
+   "o": "bc",
+   "art": "anlass",
+   "t": "En famille au musée",
+   "d": [
+    "2027-11-07"
+   ],
+   "r": "Museum Chamby",
+   "th": [
+    "Familie"
+   ],
+   "x": "Familientag im Bahnmuseum Blonay–Chamby.",
+   "b": "https://www.blonay-chamby.ch",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "En famille au musée",
+     "r": "Musée de Chamby",
+     "x": "Journée des familles au musée ferroviaire Blonay–Chamby."
+    },
+    "it": {
+     "t": "In famiglia al museo",
+     "r": "Museo di Chamby",
+     "x": "Giornata per le famiglie al museo ferroviario Blonay–Chamby."
+    },
+    "en": {
+     "t": "Family day at the museum",
+     "r": "Chamby museum",
+     "x": "Family day at the Blonay–Chamby railway museum."
+    }
+   }
+  },
+  {
+   "id": "bc-train-du-pere-noel-2027",
+   "o": "bc",
+   "t": "Train du Père Noël",
+   "d": [
+    "2027-12-12"
+   ],
+   "r": "Blonay–Chamby",
+   "th": [
+    "Advent",
+    "Familie"
+   ],
+   "x": "Weihnachtszug mit dem Père Noël auf der Museumsbahn. Zeiten und Preise beim Veranstalter.",
+   "b": "https://www.blonay-chamby.ch",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train du Père Noël",
+     "r": "Blonay–Chamby",
+     "x": "Train de Noël avec le Père Noël sur le chemin de fer-musée. Horaires et prix auprès de l’organisateur."
+    },
+    "it": {
+     "t": "Treno di Babbo Natale",
+     "r": "Blonay–Chamby",
+     "x": "Treno natalizio con Babbo Natale sulla ferrovia museo. Orari e prezzi presso l’organizzatore."
+    },
+    "en": {
+     "t": "Father Christmas train",
+     "r": "Blonay–Chamby",
+     "x": "Christmas train with Father Christmas on the museum railway. Times and fares from the organiser."
+    }
+   }
+  },
+  {
+   "id": "verb-corteo-carnevale-bellinzona-2027",
+   "o": "verb",
+   "t": "Oldtimerzug an den Fasnachtsumzug Bellinzona",
+   "d": [
+    "2027-02-07"
+   ],
+   "h": "12.06",
+   "r": "Luino–Bellinzona",
+   "tr": "Elektro",
+   "x": "Extrazug mit ehemaligen SBB-Leichtstahlwagen an den Rabadan-Umzug; Rückfahrt ab Bellinzona 17.30 (Zeiten provisorisch). Eintritt zum Umzug nicht inbegriffen.",
+   "pr": "€ 30, Kinder 6–12 € 15, Risotto + € 6",
+   "b": "https://verbanoexpress.com/viaggi/corteo-carnevale-bellinzona-2027/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train d’époque au cortège de carnaval de Bellinzone",
+     "r": "Luino–Bellinzone",
+     "x": "Train spécial avec d’anciennes voitures légères des CFF pour le cortège du Rabadan ; retour de Bellinzone à 17h30 (horaires provisoires). Entrée au cortège non comprise.",
+     "pr": "€ 30, enfants 6–12 ans € 15, risotto + € 6"
+    },
+    "it": {
+     "t": "Treno d’epoca al corteo di Carnevale di Bellinzona",
+     "r": "Luino–Bellinzona",
+     "x": "Treno speciale con ex carrozze leggere FFS per il corteo del Rabadan; ritorno da Bellinzona alle 17.30 (orari provvisori). Ingresso al corteo escluso.",
+     "pr": "€ 30, bambini 6–12 anni € 15, risotto + € 6"
+    },
+    "en": {
+     "t": "Vintage train to the Bellinzona carnival parade",
+     "r": "Luino–Bellinzona",
+     "x": "Special train with former SBB lightweight coaches to the Rabadan parade; return from Bellinzona at 17.30 (times provisional). Parade admission not included.",
+     "pr": "€ 30, children 6–12 € 15, risotto + € 6"
+    }
+   }
+  },
+  {
+   "id": "verb-assassinio-sul-verbano-express-2027",
+   "o": "verb",
+   "t": "Krimi-Zug «Assassinio sul Verbano Express»",
+   "d": [
+    "2027-03-13",
+    "2027-04-17",
+    "2027-05-22",
+    "2027-09-25",
+    "2027-10-23"
+   ],
+   "h": "12.43",
+   "r": "Luino–Locarno und zurück",
+   "th": [
+    "Kulinarik"
+   ],
+   "x": "Mittagessen im historischen Zug am Lago Maggiore, Aufenthalt in Locarno und auf der Rückfahrt ein Krimitheater zum Mitraten (Zeiten provisorisch). Verkauf noch nicht eröffnet.",
+   "pr": "€ 80",
+   "b": "https://verbanoexpress.com/viaggi/assassinio-sul-verbano-express-2027/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train polar «Assassinio sul Verbano Express»",
+     "r": "Luino–Locarno et retour",
+     "x": "Repas de midi dans le train historique au bord du lac Majeur, arrêt à Locarno et, au retour, un théâtre policier interactif (horaires provisoires). Vente pas encore ouverte.",
+     "pr": "€ 80"
+    },
+    "it": {
+     "t": "Treno giallo «Assassinio sul Verbano Express»",
+     "r": "Luino–Locarno e ritorno",
+     "x": "Pranzo nel treno storico sul Lago Maggiore, sosta a Locarno e al ritorno un teatro giallo interattivo (orari provvisori). Vendita non ancora aperta.",
+     "pr": "€ 80"
+    },
+    "en": {
+     "t": "Murder-mystery train «Assassinio sul Verbano Express»",
+     "r": "Luino–Locarno and back",
+     "x": "Lunch on the historic train by Lake Maggiore, a stop in Locarno and an interactive murder-mystery play on the way back (times provisional). Sales not yet open.",
+     "pr": "€ 80"
+    }
+   }
+  },
+  {
+   "id": "verb-cascate-del-reno-2027",
+   "o": "verb",
+   "t": "Oldtimerzug an den Rheinfall",
+   "d": [
+    "2027-06-06"
+   ],
+   "h": "07.00",
+   "r": "Luino–Bellinzona–Gotthard-Bergstrecke–Zürich–Neuhausen am Rheinfall/Schaffhausen",
+   "tr": "Elektro",
+   "th": [
+    "Bergstrecke"
+   ],
+   "x": "Tagesausflug im historischen Zug über die Gotthard-Bergstrecke an den Rheinfall, mit Ticino Rail Club und TransRail; Rückfahrt ab Schaffhausen 17.00 (Zeiten provisorisch). Durchführung nur bei genügend Teilnehmenden.",
+   "pr": "€ 65, Kinder 6–12 € 35",
+   "b": "https://verbanoexpress.com/viaggi/cascate-del-reno/",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "Train d’époque aux chutes du Rhin",
+     "r": "Luino–Bellinzone–ligne de faîte du Gothard–Zurich–Neuhausen am Rheinfall/Schaffhouse",
+     "x": "Excursion d’une journée en train historique par la ligne de faîte du Gothard jusqu’aux chutes du Rhin, avec le Ticino Rail Club et TransRail ; retour de Schaffhouse à 17h00 (horaires provisoires). A lieu seulement avec un nombre suffisant de participants.",
+     "pr": "€ 65, enfants 6–12 ans € 35"
+    },
+    "it": {
+     "t": "Treno d’epoca alle cascate del Reno",
+     "r": "Luino–Bellinzona–linea di valico del Gottardo–Zurigo–Neuhausen am Rheinfall/Sciaffusa",
+     "x": "Gita di un giorno in treno storico sulla linea di valico del Gottardo fino alle cascate del Reno, con Ticino Rail Club e TransRail; ritorno da Sciaffusa alle 17.00 (orari provvisori). Si effettua solo con un numero sufficiente di partecipanti.",
+     "pr": "€ 65, bambini 6–12 anni € 35"
+    },
+    "en": {
+     "t": "Vintage train to the Rhine Falls",
+     "r": "Luino–Bellinzona–Gotthard mountain line–Zurich–Neuhausen am Rheinfall/Schaffhausen",
+     "x": "Day trip on a historic train over the Gotthard mountain line to the Rhine Falls, with Ticino Rail Club and TransRail; return from Schaffhausen at 17.00 (times provisional). Runs only with enough participants.",
+     "pr": "€ 65, children 6–12 € 35"
+    }
+   }
+  },
+  {
+   "id": "oebb-roter-pfeil-huttwil-wiehnachtsmaerit-2027",
+   "o": "oebb",
+   "t": "Mit dem Roten Pfeil an den Huttwiler Wiehnachtsmärit",
+   "d": [
+    "2027-11-27"
+   ],
+   "h": "14.20",
+   "r": "Balsthal–Oensingen–Solothurn–Huttwil und zurück",
+   "tr": "Elektro",
+   "th": [
+    "Advent"
+   ],
+   "x": "Nachmittags- und Abendfahrt im Roten Pfeil an den Weihnachtsmarkt in Huttwil, Rückfahrt ab Huttwil 21.40 (genaue Zeiten folgen). Keine Ermässigung mit Halbtax oder GA.",
+   "pr": "CHF 124 ab Balsthal/Oensingen, CHF 119 ab Solothurn",
+   "b": "https://oebb.ch/neuigkeiten/Newsmeldung?newsid=280&teaserId=",
+   "s": "v",
+   "i18n": {
+    "fr": {
+     "t": "En Flèche rouge au marché de Noël de Huttwil",
+     "r": "Balsthal–Oensingen–Soleure–Huttwil et retour",
+     "x": "Voyage de l’après-midi et du soir en Flèche rouge au marché de Noël de Huttwil, retour de Huttwil à 21h40 (horaires exacts à suivre). Pas de réduction avec demi-tarif ou AG.",
+     "pr": "CHF 124 depuis Balsthal/Oensingen, CHF 119 depuis Soleure"
+    },
+    "it": {
+     "t": "Con la Freccia rossa al mercatino di Natale di Huttwil",
+     "r": "Balsthal–Oensingen–Soletta–Huttwil e ritorno",
+     "x": "Viaggio pomeridiano e serale con la Freccia rossa al mercatino di Natale di Huttwil, ritorno da Huttwil alle 21.40 (orari esatti seguiranno). Nessuna riduzione con metà-prezzo o AG.",
+     "pr": "CHF 124 da Balsthal/Oensingen, CHF 119 da Soletta"
+    },
+    "en": {
+     "t": "By Red Arrow to the Huttwil Christmas market",
+     "r": "Balsthal–Oensingen–Solothurn–Huttwil and back",
+     "x": "Afternoon and evening trip in the Red Arrow to the Huttwil Christmas market, return from Huttwil at 21.40 (exact times to follow). No Half Fare or GA discount.",
+     "pr": "CHF 124 from Balsthal/Oensingen, CHF 119 from Solothurn"
     }
    }
   }
