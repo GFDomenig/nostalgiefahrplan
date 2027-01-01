@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25",
+ "stand": "2027-01-01",
  "veranstalter": {
   "dfb": {
    "n": "Dampfbahn Furka-Bergstrecke",
@@ -3557,7 +3557,7 @@
   {
    "id": "ev-faszination-arlbergbahn-2027",
    "o": "ev",
-   "t": "Faszination Arlbergbahn",
+   "t": "Faszination Arlbergstrecke",
    "d": [
     "2027-02-27"
    ],
@@ -3566,26 +3566,32 @@
    "th": [
     "Bergstrecke"
    ],
-   "x": "Winterfahrt über den Arlberg mit Speisewagen und Lok Re 421 387 im Rheingold-Farbkleid, rund drei Stunden Aufenthalt in Innsbruck. Die Fahrt ist in Vorbereitung; Zeiten, Preise und Buchung folgen.",
-   "b": "https://www.eurovapor.ch/fahrten-und-mehr/jahresprogramm-2027/",
+   "x": "Winterfahrt im Extrazug mit Lok Re 4/4 II 11387 über die Arlbergstrecke nach Innsbruck, rund drei Stunden Aufenthalt; wahlweise im Speisewagen mit Mittagessen oder in der 1. Klasse. Zürich HB ab 07.37, zurück 21.35, Buchungsschluss 18. Februar 2027; Durchführung nur bei genügend Teilnehmenden.",
+   "b": "https://www.eurovapor.ch/fahrten-und-mehr/jahresprogramm-2027/faszination-arlbergstrecke-2027/",
    "s": "v",
    "i18n": {
     "fr": {
      "t": "Fascination de la ligne de l’Arlberg",
      "r": "Zurich HB–Winterthour–Saint-Gall–Rorschach–Arlberg–Innsbruck et retour",
-     "x": "Voyage hivernal par l’Arlberg avec voiture-restaurant et la locomotive Re 421 387 en livrée Rheingold, environ trois heures à Innsbruck. Voyage en préparation ; horaires, prix et réservation suivront."
+     "x": "Voyage hivernal en train spécial avec la locomotive Re 4/4 II 11387 par la ligne de l’Arlberg jusqu’à Innsbruck, environ trois heures sur place ; au choix en voiture-restaurant avec repas de midi ou en 1re classe. Départ de Zurich HB à 07h37, retour à 21h35, inscription jusqu’au 18 février 2027 ; le voyage n’a lieu qu’avec un nombre suffisant de participants.",
+     "pr": "CHF 220–265 (pas de réduction AG/demi-tarif)"
     },
     "it": {
-     "t": "Il fascino della ferrovia dell’Arlberg",
+     "t": "Il fascino della linea dell’Arlberg",
      "r": "Zurigo HB–Winterthur–San Gallo–Rorschach–Arlberg–Innsbruck e ritorno",
-     "x": "Viaggio invernale attraverso l’Arlberg con carrozza ristorante e locomotiva Re 421 387 in livrea Rheingold, circa tre ore di sosta a Innsbruck. Viaggio in preparazione; orari, prezzi e prenotazione seguiranno."
+     "x": "Viaggio invernale in treno speciale con la locomotiva Re 4/4 II 11387 sulla linea dell’Arlberg fino a Innsbruck, circa tre ore di sosta; a scelta in carrozza ristorante con pranzo o in 1a classe. Partenza da Zurigo HB alle 07.37, ritorno alle 21.35, iscrizione entro il 18 febbraio 2027; il viaggio si effettua solo con un numero sufficiente di partecipanti.",
+     "pr": "CHF 220–265 (nessuna riduzione AG/metà prezzo)"
     },
     "en": {
-     "t": "The fascinating Arlberg railway",
+     "t": "The fascinating Arlberg line",
      "r": "Zurich HB–Winterthur–St. Gallen–Rorschach–Arlberg–Innsbruck and back",
-     "x": "Winter trip over the Arlberg with dining car and locomotive Re 421 387 in Rheingold livery, about three hours in Innsbruck. The trip is in preparation; times, fares and booking to follow."
+     "x": "Winter trip by special train hauled by locomotive Re 4/4 II 11387 over the Arlberg line to Innsbruck, with about three hours there; choose the dining car with lunch or 1st class. Departs Zurich HB 07:37, back 21:35, booking deadline 18 February 2027; runs only with enough participants.",
+     "pr": "CHF 220–265 (no GA/Half Fare discount)"
     }
-   }
+   },
+   "h": "07.37",
+   "pr": "CHF 220–265 (keine GA/Halbtax-Ermässigung)",
+   "st": "anm"
   },
   {
    "id": "schbb-dampfbetrieb-2027",
